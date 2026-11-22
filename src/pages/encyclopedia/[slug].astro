@@ -1,0 +1,99 @@
+---
+import { getCollection, render } from "astro:content";
+import MainLayout from "../../layouts/MainLayout.astro";
+import { sitePath } from "../../scripts/site-path";
+import {
+  encyclopediaItems,
+  type EncyclopediaItem,
+} from "../../scripts/encyclopedia";
+
+export async function getStaticPaths() {
+  const articles = await getCollection("encyclopedia");
+  const slugs = new Set([
+    ...encyclopediaItems.map((item) => item.slug),
+    ...articles.map((article) => article.data.slug),
+  ]);
+
+  return Array.from(slugs).map((slug) => {
+    const item = encyclopediaItems.find((i) => i.slug === slug);
+    const article = articles.find((a) => a.data.slug === slug);
+
+    const fallbackItem: EncyclopediaItem = {
+      name: article?.data.title || slug,
+      chineseName: article?.data.chineseName || article?.data.title || slug,
+      slug,
+      category: article?.data.category || "國家與地區",
+      region: article?.data.region || "全球",
+      capital: article?.data.capital,
+      description: article?.data.description || "",
+    };
+
+    return {
+      params: { slug },
+      props: { item: item || fallbackItem },
+    };
+  });
+}
+
+interface Props {
+  item: EncyclopediaItem;
+}
+
+const { item } = Astro.props;
+const articles = await getCollection("encyclopedia");
+const article = articles.find((entry) => entry.data.slug === item.slug);
+const rendered = article ? await render(article) : null;
+const Content = rendered?.Content;
+const kickerLabel = `${item.category} · ${item.region}`;
+---
+
+<MainLayout
+  title={`${item.chineseName}（${item.name}） - 地理百科`}
+  description={item.description || `${item.chineseName}的地理位置、重要事實、地理特徵與文化介紹。`}
+>
+  <article class="state-article">
+    <p class="state-kicker">{kickerLabel}</p>
+    <h1>{item.chineseName}</h1>
+    <p class="lead">{item.name}</p>
+    <dl class="state-facts">
+      <div>
+        <dt>類別</dt>
+        <dd>{item.category}</dd>
+      </div>
+      <div>
+        <dt>地理區域</dt>
+        <dd>{item.region}</dd>
+      </div>
+      {
+        item.capital ? (
+          <div>
+            <dt>行政中心 / 主要城市</dt>
+            <dd>{item.capital}</dd>
+          </div>
+        ) : item.area ? (
+          <div>
+            <dt>面積</dt>
+            <dd>{item.area}</dd>
+          </div>
+        ) : (
+          <div>
+            <dt>收錄主題</dt>
+            <dd>地理百科</dd>
+          </div>
+        )
+      }
+    </dl>
+    {
+      Content ? (
+        <div class="state-body">
+          <Content />
+        </div>
+      ) : (
+        <p class="section-intro">
+          此主題的完整百科文章尚在撰寫中。
+        </p>
+      )
+    }
+    <p><a href={sitePath("/encyclopedia/")}>返回地理百科列表</a></p>
+  </article>
+</MainLayout>

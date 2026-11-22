@@ -165,7 +165,8 @@ geowiki/
 │   │   ├── flags/
 │   │   └── maps/
 │   └── data/
-│       └── us-states.json
+│       ├── us-states.json
+│       └── encyclopedia.json
 ├── src/
 │   ├── components/
 │   │   ├── Navbar.astro
@@ -176,7 +177,8 @@ geowiki/
 │   ├── layouts/
 │   │   └── MainLayout.astro
 │   ├── content/
-│   │   └── states/
+│   │   ├── states/
+│   │   └── encyclopedia/
 │   ├── pages/
 │   │   ├── index.astro
 │   │   ├── encyclopedia/
@@ -184,7 +186,10 @@ geowiki/
 │   │   ├── quiz/
 │   │   └── about.astro
 │   ├── scripts/
-│   │   └── state-quiz.ts
+│   │   ├── state-quiz.ts
+│   │   ├── us-states.ts
+│   │   ├── encyclopedia.ts
+│   │   └── site-path.ts
 │   └── styles/
 │       └── global.css
 └── .github/

@@ -7,6 +7,7 @@ GeoWiki is an interactive geography encyclopedia for articles, maps, and quizzes
 ## Main features
 
 - Shared page layout, navigation, and footer
+- Geography encyclopedia with searchable topic articles (including Taiwan)
 - United States state list and shared state article template
 - 50 States Challenge: find all 50 states on an interactive map
 

@@ -27,30 +27,41 @@ const entries = [
 
 const featuredArticles = [
   {
+    title: "臺灣（Taiwan）",
+    description: "位於東亞的島嶼，西隔臺灣海峽與歐亞大陸相望，東臨太平洋，高山縱貫且生態極為豐富。",
+    href: sitePath("/encyclopedia/taiwan/"),
+    linkLabel: "閱讀文章",
+  },
+  {
     title: "七大洲",
     description:
       "地球陸地通常分為亞洲、非洲、北美洲、南美洲、南極洲、歐洲與大洋洲。",
+    href: sitePath("/encyclopedia/"),
+    linkLabel: "前往百科",
   },
   {
     title: "五大洋",
     description: "太平洋、大西洋、印度洋、南冰洋與北冰洋連接世界各地的陸地。",
+    href: sitePath("/encyclopedia/"),
+    linkLabel: "前往百科",
   },
   {
     title: "赤道",
     description: "赤道是緯度 0 度的緯線，把地球分為南半球與北半球。",
+    href: sitePath("/encyclopedia/"),
+    linkLabel: "前往百科",
   },
   {
     title: "本初子午線",
     description: "本初子午線是經度 0 度的基準，通過英國格林威治。",
+    href: sitePath("/encyclopedia/"),
+    linkLabel: "前往百科",
   },
   {
     title: "喜馬拉雅山脈",
     description: "喜馬拉雅山脈位於亞洲，是世界海拔最高的山脈。",
-  },
-  {
-    title: "尼羅河",
-    description:
-      "尼羅河是非洲的主要河流，流向一般是自南向北注入地中海。",
+    href: sitePath("/encyclopedia/"),
+    linkLabel: "前往百科",
   },
 ];
 ---
@@ -84,7 +95,7 @@ const featuredArticles = [
   <section class="home-section" aria-labelledby="featured-title">
     <h2 id="featured-title">精選百科文章</h2>
     <p class="section-intro">
-      以下是地理百科中的基礎主題。個別文章頁尚未建立，這些卡片會先連到百科總覽。
+      探索精選地理專題文章與基礎概念，點擊即可閱讀完整百科內容或前往百科總覽。
     </p>
     <div class="card-grid">
       {
@@ -92,8 +103,8 @@ const featuredArticles = [
           <CategoryCard
             title={article.title}
             description={article.description}
-            href={sitePath("/encyclopedia/")}
-            linkLabel="前往百科"
+            href={article.href}
+            linkLabel={article.linkLabel}
           />
         ))
       }
