@@ -131,15 +131,19 @@ Each state page must use the same reusable template.
 
 ### Interactive Quiz
 Route: /quiz/
+Sub-routes:
+- /quiz/taiwan/ (Taiwan Counties Challenge - 22 administrative divisions)
+- /quiz/us/ (US 50 States Challenge)
 
 Content:
-- Interactive United States map.
-- Random state selection.
-- Answer input.
-- Answer validation.
-- Quiz progress.
-- Correct answer feedback.
+- Interactive map (Taiwan 22 counties/cities or US 50 states).
+- Random region selection.
+- Point and click or keyboard activation.
+- Answer validation and miss feedback.
+- Quiz progress and accuracy tracking.
+- Correct answer feedback with administrative seat/capital details.
 - Restart functionality.
+- Seamless switcher between quizzes.
 
 ### About
 Route: /about/
@@ -164,8 +168,10 @@ geowiki/
 │   ├── images/
 │   │   ├── flags/
 │   │   └── maps/
+│   │       └── blank_taiwan.svg
 │   └── data/
 │       ├── us-states.json
+│       ├── taiwan-counties.json
 │       └── encyclopedia.json
 ├── src/
 │   ├── components/
@@ -173,7 +179,9 @@ geowiki/
 │   │   ├── Footer.astro
 │   │   ├── SearchBar.astro
 │   │   ├── CategoryCard.astro
-│   │   └── StateCard.astro
+│   │   ├── StateCard.astro
+│   │   ├── UsMap.astro
+│   │   └── TaiwanMap.astro
 │   ├── layouts/
 │   │   └── MainLayout.astro
 │   ├── content/
@@ -184,10 +192,15 @@ geowiki/
 │   │   ├── encyclopedia/
 │   │   ├── states/
 │   │   ├── quiz/
+│   │   │   ├── index.astro
+│   │   │   ├── taiwan/
+│   │   │   └── us/
 │   │   └── about.astro
 │   ├── scripts/
 │   │   ├── state-quiz.ts
 │   │   ├── us-states.ts
+│   │   ├── taiwan-quiz.ts
+│   │   ├── taiwan-counties.ts
 │   │   ├── encyclopedia.ts
 │   │   └── site-path.ts
 │   └── styles/

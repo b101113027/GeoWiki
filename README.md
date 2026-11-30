@@ -6,14 +6,19 @@ GeoWiki is an interactive geography encyclopedia for articles, maps, and quizzes
 
 ## Main features
 
-- Shared page layout, navigation, and footer
-- Geography encyclopedia with searchable topic articles (including Taiwan)
+- Shared page layout, responsive navigation, and footer
+- Structured homepage navigation:
+  - **World Geography Exploration**: Explore countries (Taiwan, United States with 50 states)
+  - **Interactive Quizzes**: Taiwan Counties & Cities challenge (22 divisions) and US 50 States challenge
+  - **Featured Encyclopedia Articles**: Earth continents, oceans, and key geographical concepts
+- Geography encyclopedia with searchable topic articles
 - United States state list and shared state article template
-- 50 States Challenge: find all 50 states on an interactive map
+- Interactive Quiz system: point and click challenge on unlabeled maps with accuracy scoring and real-time feedback
 
-## Quiz
+## Quizzes
 
-Open `/quiz/` to play 50 States Challenge. The map has no state names. Click the state named in the prompt, and keep clicking until it is correct. Each miss lowers the accuracy score. Correct states stay marked until Restart.
+- **Taiwan Counties Challenge** (`/quiz/taiwan/`): Explore and identify all 22 administrative divisions of Taiwan (6 special municipalities, 3 cities, 13 counties including Penghu, Kinmen, and Matsu).
+- **50 States Challenge** (`/quiz/us/` or `/quiz/`): Find all 50 US states on an unlabeled SVG map. Click the state requested; each miss lowers accuracy. Correct areas remain marked until Restart.
 
 ## Technology stack
 

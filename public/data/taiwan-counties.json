@@ -1,0 +1,291 @@
+[
+  {
+    "name": "Hsinchu County",
+    "chineseName": "新竹縣",
+    "code": "HSQ",
+    "capital": "竹北市",
+    "aliases": [
+      "新竹縣",
+      "Hsinchu County",
+      "HSQ",
+      "HSC"
+    ],
+    "region": "北部"
+  },
+  {
+    "name": "Hsinchu City",
+    "chineseName": "新竹市",
+    "code": "HSZ",
+    "capital": "北區",
+    "aliases": [
+      "新竹市",
+      "Hsinchu City",
+      "HSZ",
+      "HCC"
+    ],
+    "region": "北部"
+  },
+  {
+    "name": "Keelung",
+    "chineseName": "基隆市",
+    "code": "KEE",
+    "capital": "中正區",
+    "aliases": [
+      "基隆",
+      "Keelung City",
+      "KEE",
+      "KEL"
+    ],
+    "region": "北部"
+  },
+  {
+    "name": "New Taipei",
+    "chineseName": "新北市",
+    "code": "NTP",
+    "capital": "板橋區",
+    "aliases": [
+      "新北",
+      "New Taipei City",
+      "NTP",
+      "NWT"
+    ],
+    "region": "北部"
+  },
+  {
+    "name": "Taipei",
+    "chineseName": "臺北市",
+    "code": "TPE",
+    "capital": "信義區",
+    "aliases": [
+      "台北",
+      "台北市",
+      "臺北",
+      "Taipei City",
+      "TPE"
+    ],
+    "region": "北部"
+  },
+  {
+    "name": "Taoyuan",
+    "chineseName": "桃園市",
+    "code": "TYU",
+    "capital": "桃園區",
+    "aliases": [
+      "桃園",
+      "Taoyuan City",
+      "TYU",
+      "TAO"
+    ],
+    "region": "北部"
+  },
+  {
+    "name": "Changhua",
+    "chineseName": "彰化縣",
+    "code": "CHA",
+    "capital": "彰化市",
+    "aliases": [
+      "彰化",
+      "Changhua County",
+      "CHA",
+      "CHW"
+    ],
+    "region": "中部"
+  },
+  {
+    "name": "Miaoli",
+    "chineseName": "苗栗縣",
+    "code": "MIA",
+    "capital": "苗栗市",
+    "aliases": [
+      "苗栗",
+      "Miaoli County",
+      "MIA",
+      "MAL"
+    ],
+    "region": "中部"
+  },
+  {
+    "name": "Nantou",
+    "chineseName": "南投縣",
+    "code": "NAN",
+    "capital": "南投市",
+    "aliases": [
+      "南投",
+      "Nantou County",
+      "NAN",
+      "NTO"
+    ],
+    "region": "中部"
+  },
+  {
+    "name": "Taichung",
+    "chineseName": "臺中市",
+    "code": "TXG",
+    "capital": "西屯區",
+    "aliases": [
+      "台中",
+      "台中市",
+      "臺中",
+      "Taichung City",
+      "TXG"
+    ],
+    "region": "中部"
+  },
+  {
+    "name": "Yunlin",
+    "chineseName": "雲林縣",
+    "code": "YUN",
+    "capital": "斗六市",
+    "aliases": [
+      "雲林",
+      "Yunlin County",
+      "YUN"
+    ],
+    "region": "中部"
+  },
+  {
+    "name": "Chiayi City",
+    "chineseName": "嘉義市",
+    "code": "CYI",
+    "capital": "東區",
+    "aliases": [
+      "嘉義市",
+      "Chiayi City",
+      "CYI"
+    ],
+    "region": "南部"
+  },
+  {
+    "name": "Chiayi County",
+    "chineseName": "嘉義縣",
+    "code": "CYQ",
+    "capital": "太保市",
+    "aliases": [
+      "嘉義縣",
+      "Chiayi County",
+      "CYQ",
+      "CHY"
+    ],
+    "region": "南部"
+  },
+  {
+    "name": "Kaohsiung",
+    "chineseName": "高雄市",
+    "code": "KHH",
+    "capital": "苓雅區",
+    "aliases": [
+      "高雄",
+      "Kaohsiung City",
+      "KHH",
+      "KH"
+    ],
+    "region": "南部"
+  },
+  {
+    "name": "Pingtung",
+    "chineseName": "屏東縣",
+    "code": "PIF",
+    "capital": "屏東市",
+    "aliases": [
+      "屏東",
+      "Pingtung County",
+      "PIF",
+      "PTH"
+    ],
+    "region": "南部"
+  },
+  {
+    "name": "Tainan",
+    "chineseName": "臺南市",
+    "code": "TNN",
+    "capital": "安平區",
+    "aliases": [
+      "台南",
+      "台南市",
+      "臺南",
+      "Tainan City",
+      "TNN"
+    ],
+    "region": "南部"
+  },
+  {
+    "name": "Hualien",
+    "chineseName": "花蓮縣",
+    "code": "HUA",
+    "capital": "花蓮市",
+    "aliases": [
+      "花蓮",
+      "Hualien County",
+      "HUA",
+      "HUN"
+    ],
+    "region": "東部"
+  },
+  {
+    "name": "Yilan",
+    "chineseName": "宜蘭縣",
+    "code": "ILA",
+    "capital": "宜蘭市",
+    "aliases": [
+      "宜蘭",
+      "Yilan County",
+      "ILA",
+      "ILN"
+    ],
+    "region": "東部"
+  },
+  {
+    "name": "Taitung",
+    "chineseName": "臺東縣",
+    "code": "TTT",
+    "capital": "臺東市",
+    "aliases": [
+      "台東",
+      "台東縣",
+      "臺東",
+      "Taitung County",
+      "TTT"
+    ],
+    "region": "東部"
+  },
+  {
+    "name": "Kinmen",
+    "chineseName": "金門縣",
+    "code": "KIN",
+    "capital": "金城鎮",
+    "aliases": [
+      "金門",
+      "Kinmen County",
+      "KIN",
+      "KMN"
+    ],
+    "region": "離島"
+  },
+  {
+    "name": "Lienchiang",
+    "chineseName": "連江縣",
+    "code": "LIE",
+    "capital": "南竿鄉",
+    "aliases": [
+      "連江",
+      "馬祖",
+      "Lienchiang County",
+      "Matsu",
+      "LIE",
+      "LNN"
+    ],
+    "region": "離島"
+  },
+  {
+    "name": "Penghu",
+    "chineseName": "澎湖縣",
+    "code": "PEN",
+    "capital": "馬公市",
+    "aliases": [
+      "澎湖",
+      "Penghu County",
+      "PEN"
+    ],
+    "region": "離島"
+  }
+]
