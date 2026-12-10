@@ -1,0 +1,49 @@
+---
+import { sitePath } from "../scripts/site-path";
+
+interface Props {
+  current: "taiwan" | "japan" | "uk" | "us";
+}
+
+const { current } = Astro.props;
+
+const quizzes = [
+  {
+    id: "taiwan",
+    href: sitePath("/quiz/taiwan/"),
+    label: "🇹🇼 臺灣縣市地圖測驗 (22 縣市)",
+  },
+  {
+    id: "japan",
+    href: sitePath("/quiz/japan/"),
+    label: "🇯🇵 日本都道府縣地圖測驗 (47 都道府縣)",
+  },
+  {
+    id: "uk",
+    href: sitePath("/quiz/uk/"),
+    label: "🇬🇧 英國構成國與郡區測驗 (40 區)",
+  },
+  {
+    id: "us",
+    href: sitePath("/quiz/us/"),
+    label: "🇺🇸 美國 50 州挑戰 (50 州)",
+  },
+] as const;
+---
+
+<nav class="quiz-nav-switcher" aria-label="測驗地圖切換">
+  {
+    quizzes.map((quiz) => {
+      const isActive = quiz.id === current;
+      return (
+        <a
+          href={quiz.href}
+          class={isActive ? "quiz-nav-link active" : "quiz-nav-link"}
+          aria-current={isActive ? "page" : undefined}
+        >
+          {quiz.label}
+        </a>
+      );
+    })
+  }
+</nav>

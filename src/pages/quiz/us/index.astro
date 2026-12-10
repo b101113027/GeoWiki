@@ -1,17 +1,14 @@
 ---
 import MainLayout from "../../../layouts/MainLayout.astro";
 import UsMap from "../../../components/UsMap.astro";
-import { sitePath } from "../../../scripts/site-path";
+import QuizSwitcher from "../../../components/QuizSwitcher.astro";
 ---
 
 <MainLayout
   title="50 States Challenge"
   description="在沒有州名的美國地圖上點出題目指定的州，點錯要一直找到對的位置。"
 >
-  <div class="quiz-nav-switcher">
-    <a href={sitePath("/quiz/taiwan/")} class="quiz-nav-link">🇹🇼 臺灣縣市地圖測驗 (22 縣市)</a>
-    <a href={sitePath("/quiz/us/")} class="quiz-nav-link active" aria-current="page">🇺🇸 美國 50 州挑戰 (50 州)</a>
-  </div>
+  <QuizSwitcher current="us" />
 
   <div class="quiz-layout" data-quiz>
     <div class="quiz-map-wrap">

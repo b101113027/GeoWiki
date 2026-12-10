@@ -9,5 +9,114 @@
     "area": "36,197 平方公里",
     "population": "約 2,340 萬人（2024 年）",
     "description": "位於東亞的島嶼，西隔臺灣海峽與歐亞大陸相望，東臨太平洋，高山縱貫且生態極為豐富。"
+  },
+  {
+    "name": "Japan",
+    "chineseName": "日本",
+    "slug": "japan",
+    "category": "國家與地區",
+    "region": "東亞",
+    "capital": "東京",
+    "area": "377,975 平方公里",
+    "population": "約 1 億 2,380 萬人（2024 年）",
+    "description": "位於東亞太平洋西岸的島嶼國家，由北海道、本州、四國、九州四大主島與附屬島嶼組成，地處四大板塊交會帶，多山且火山溫泉與季風氣候鮮明。"
+  },
+  {
+    "name": "United Kingdom",
+    "chineseName": "英國",
+    "slug": "united-kingdom",
+    "category": "國家與地區",
+    "region": "西歐（不列顛群島）",
+    "capital": "倫敦",
+    "area": "244,376 平方公里",
+    "population": "約 6,830 萬人（2023 年）",
+    "description": "位於歐洲西北外海的島嶼國家，由英格蘭、蘇格蘭、威爾斯與北愛爾蘭組成，地形呈西北高東南低，深受北大西洋暖流與溫帶海洋性氣候影響。"
+  },
+  {
+    "name": "United States",
+    "chineseName": "美國",
+    "slug": "united-states",
+    "category": "國家與地區",
+    "region": "北美洲",
+    "capital": "華盛頓哥倫比亞特區",
+    "area": "9,833,517 平方公里",
+    "population": "約 3 億 4,010 萬人（2024 年）",
+    "description": "橫跨北美洲中部的聯邦共和國，由 50 個州與聯邦特區組成，地貌涵蓋海岸平原、洛磯山脈、大平原與極地景觀。",
+    "subItems": [
+      {
+        "title": "美國 50 州（50 States）",
+        "description": "瀏覽全美 50 州列表、各州首府、區域分類與專題百科文章。",
+        "path": "/states/",
+        "linkLabel": "探索 50 州"
+      }
+    ]
+  },
+  {
+    "name": "Himalayas",
+    "chineseName": "喜馬拉雅山脈",
+    "slug": "himalayas",
+    "category": "地質與地形",
+    "region": "南亞與東亞交界",
+    "area": "長約 2,400 公里",
+    "description": "位於亞洲的世界最高山脈系統，由印度板塊與歐亞板塊碰撞隆起形成，擁有世界最高峰珠穆朗瑪峰。"
+  },
+  {
+    "name": "Five Oceans",
+    "chineseName": "五大洋",
+    "slug": "five-oceans",
+    "category": "水系與海洋",
+    "region": "全球海洋",
+    "description": "覆蓋地球表面逾七成面積的五個主要大洋：太平洋、大西洋、印度洋、南冰洋與北冰洋。"
+  },
+  {
+    "name": "Nile River",
+    "chineseName": "尼羅河",
+    "slug": "nile-river",
+    "category": "水系與海洋",
+    "region": "非洲東北部",
+    "area": "全長約 6,650 公里",
+    "description": "世界最長的河流之一，發源於東非高原並自南向北流經多個國家，最終注入地中海，孕育了古埃及文明。"
+  },
+  {
+    "name": "Amazon Rainforest",
+    "chineseName": "亞馬遜雨林",
+    "slug": "amazon-rainforest",
+    "category": "氣候與生態",
+    "region": "南美洲亞馬遜盆地",
+    "area": "約 550 萬平方公里（核心雨林區）",
+    "description": "地球面積最大的熱帶雨林，橫跨南美洲九個國家與地區，擁有極為龐大的生物多樣性並調節全球碳循環與水循環。"
+  },
+  {
+    "name": "Monsoon Climate",
+    "chineseName": "季風氣候",
+    "slug": "monsoon-climate",
+    "category": "氣候與生態",
+    "region": "亞洲東部、南部與東南亞為主",
+    "description": "因海陸熱力性質差異與行星風帶季節性移動而形成，具有顯著冬夏風向反轉與雨熱同期特徵的氣候類型。"
+  },
+  {
+    "name": "Seven Continents",
+    "chineseName": "七大洲",
+    "slug": "seven-continents",
+    "category": "地球概論與座標",
+    "region": "全球陸地",
+    "description": "依傳統地理分區，地球主要陸地分為亞洲、非洲、北美洲、南美洲、南極洲、歐洲與大洋洲。"
+  },
+  {
+    "name": "Equator",
+    "chineseName": "赤道",
+    "slug": "equator",
+    "category": "地球概論與座標",
+    "region": "緯度 0°",
+    "area": "周長約 40,075 公里",
+    "description": "地球表面緯度為 0 度的大圓，將地球劃分為北半球與南半球，是太陽輻射最集中、晝夜幾乎全年等長的基準緯線。"
+  },
+  {
+    "name": "Prime Meridian",
+    "chineseName": "本初子午線",
+    "slug": "prime-meridian",
+    "category": "地球概論與座標",
+    "region": "經度 0°",
+    "description": "經度為 0 度的基準子午線，自北極點經英國倫敦格林威治延伸至南極點，將地球分為東半球與西半球並作為國際標準時間參考。"
   }
 ]

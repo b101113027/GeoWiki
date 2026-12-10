@@ -1,0 +1,445 @@
+[
+  {
+    "code": "GB-SCT",
+    "chineseName": "蘇格蘭",
+    "name": "Scotland",
+    "capital": "愛丁堡",
+    "region": "蘇格蘭",
+    "aliases": [
+      "Scotland",
+      "蘇格蘭"
+    ]
+  },
+  {
+    "code": "GB-WLS",
+    "chineseName": "威爾斯",
+    "name": "Wales",
+    "capital": "卡地夫",
+    "region": "威爾斯",
+    "aliases": [
+      "Wales",
+      "威爾斯"
+    ]
+  },
+  {
+    "code": "GB-BD",
+    "chineseName": "貝德福德郡",
+    "name": "Bedfordshire",
+    "capital": "貝德福德",
+    "region": "東英格蘭",
+    "aliases": [
+      "Bedfordshire",
+      "貝德福德"
+    ]
+  },
+  {
+    "code": "GB-BK",
+    "chineseName": "伯克郡",
+    "name": "Berkshire",
+    "capital": "雷丁",
+    "region": "東南英格蘭",
+    "aliases": [
+      "Berkshire",
+      "伯克郡"
+    ]
+  },
+  {
+    "code": "GB-BU",
+    "chineseName": "白金漢郡",
+    "name": "Buckinghamshire",
+    "capital": "艾爾斯伯里",
+    "region": "東南英格蘭",
+    "aliases": [
+      "Buckinghamshire",
+      "白金漢"
+    ]
+  },
+  {
+    "code": "GB-CH",
+    "chineseName": "柴郡",
+    "name": "Cheshire",
+    "capital": "切斯特",
+    "region": "西北英格蘭",
+    "aliases": [
+      "Cheshire",
+      "柴郡"
+    ]
+  },
+  {
+    "code": "GB-CM",
+    "chineseName": "劍橋郡",
+    "name": "Cambridgeshire",
+    "capital": "劍橋",
+    "region": "東英格蘭",
+    "aliases": [
+      "Cambridgeshire",
+      "劍橋郡"
+    ]
+  },
+  {
+    "code": "GB-CO",
+    "chineseName": "康瓦爾郡",
+    "name": "Cornwall",
+    "capital": "特魯羅",
+    "region": "西南英格蘭",
+    "aliases": [
+      "Cornwall",
+      "康瓦爾"
+    ]
+  },
+  {
+    "code": "GB-CU",
+    "chineseName": "坎布里亞郡",
+    "name": "Cumbria",
+    "capital": "卡萊爾",
+    "region": "西北英格蘭",
+    "aliases": [
+      "Cumbria",
+      "坎布里亞"
+    ]
+  },
+  {
+    "code": "GB-DB",
+    "chineseName": "德比郡",
+    "name": "Derbyshire",
+    "capital": "馬特洛克",
+    "region": "東密德蘭",
+    "aliases": [
+      "Derbyshire",
+      "德比郡"
+    ]
+  },
+  {
+    "code": "GB-DH",
+    "chineseName": "達勒姆郡",
+    "name": "Durham",
+    "capital": "達勒姆",
+    "region": "東北英格蘭",
+    "aliases": [
+      "Durham",
+      "County Durham",
+      "達勒姆"
+    ]
+  },
+  {
+    "code": "GB-DS",
+    "chineseName": "多塞特郡",
+    "name": "Dorset",
+    "capital": "多徹斯特",
+    "region": "西南英格蘭",
+    "aliases": [
+      "Dorset",
+      "多塞特"
+    ]
+  },
+  {
+    "code": "GB-DV",
+    "chineseName": "德文郡",
+    "name": "Devon",
+    "capital": "埃克塞特",
+    "region": "西南英格蘭",
+    "aliases": [
+      "Devon",
+      "德文郡"
+    ]
+  },
+  {
+    "code": "GB-EX",
+    "chineseName": "艾塞克斯郡",
+    "name": "Essex",
+    "capital": "切爾姆斯福德",
+    "region": "東英格蘭",
+    "aliases": [
+      "Essex",
+      "艾塞克斯"
+    ]
+  },
+  {
+    "code": "GB-GC",
+    "chineseName": "格洛斯特郡",
+    "name": "Gloucestershire",
+    "capital": "格洛斯特",
+    "region": "西南英格蘭",
+    "aliases": [
+      "Gloucestershire",
+      "格洛斯特"
+    ]
+  },
+  {
+    "code": "GB-GL",
+    "chineseName": "大倫敦",
+    "name": "Greater London",
+    "capital": "倫敦",
+    "region": "倫敦",
+    "aliases": [
+      "Greater London",
+      "London",
+      "大倫敦",
+      "倫敦"
+    ]
+  },
+  {
+    "code": "GB-HA",
+    "chineseName": "漢普郡",
+    "name": "Hampshire",
+    "capital": "溫徹斯特",
+    "region": "東南英格蘭",
+    "aliases": [
+      "Hampshire",
+      "漢普郡"
+    ]
+  },
+  {
+    "code": "GB-HD",
+    "chineseName": "赫里福德郡",
+    "name": "Herefordshire",
+    "capital": "赫里福德",
+    "region": "西密德蘭",
+    "aliases": [
+      "Herefordshire",
+      "赫里福德"
+    ]
+  },
+  {
+    "code": "GB-HT",
+    "chineseName": "赫特福德郡",
+    "name": "Hertfordshire",
+    "capital": "赫特福德",
+    "region": "東英格蘭",
+    "aliases": [
+      "Hertfordshire",
+      "赫特福德"
+    ]
+  },
+  {
+    "code": "GB-KE",
+    "chineseName": "肯特郡",
+    "name": "Kent",
+    "capital": "梅德斯通",
+    "region": "東南英格蘭",
+    "aliases": [
+      "Kent",
+      "肯特郡"
+    ]
+  },
+  {
+    "code": "GB-LA",
+    "chineseName": "蘭開夏郡",
+    "name": "Lancashire",
+    "capital": "普雷斯頓",
+    "region": "西北英格蘭",
+    "aliases": [
+      "Lancashire",
+      "蘭開夏"
+    ]
+  },
+  {
+    "code": "GB-LE",
+    "chineseName": "萊斯特郡",
+    "name": "Leicestershire",
+    "capital": "萊斯特",
+    "region": "東密德蘭",
+    "aliases": [
+      "Leicestershire",
+      "萊斯特"
+    ]
+  },
+  {
+    "code": "GB-LI",
+    "chineseName": "林肯郡",
+    "name": "Lincolnshire",
+    "capital": "林肯",
+    "region": "東密德蘭",
+    "aliases": [
+      "Lincolnshire",
+      "林肯郡"
+    ]
+  },
+  {
+    "code": "GB-NA",
+    "chineseName": "北安普敦郡",
+    "name": "Northamptonshire",
+    "capital": "北安普敦",
+    "region": "東密德蘭",
+    "aliases": [
+      "Northamptonshire",
+      "北安普敦"
+    ]
+  },
+  {
+    "code": "GB-NB",
+    "chineseName": "諾森伯蘭郡",
+    "name": "Northumberland",
+    "capital": "莫珀斯",
+    "region": "東北英格蘭",
+    "aliases": [
+      "Northumberland",
+      "諾森伯蘭"
+    ]
+  },
+  {
+    "code": "GB-NF",
+    "chineseName": "諾福克郡",
+    "name": "Norfolk",
+    "capital": "諾里奇",
+    "region": "東英格蘭",
+    "aliases": [
+      "Norfolk",
+      "諾福克"
+    ]
+  },
+  {
+    "code": "GB-NIR",
+    "chineseName": "北愛爾蘭",
+    "name": "Northern Ireland",
+    "capital": "貝爾法斯特",
+    "region": "北愛爾蘭",
+    "aliases": [
+      "Northern Ireland",
+      "北愛爾蘭"
+    ]
+  },
+  {
+    "code": "GB-NT",
+    "chineseName": "諾丁漢郡",
+    "name": "Nottinghamshire",
+    "capital": "西布里奇福德",
+    "region": "東密德蘭",
+    "aliases": [
+      "Nottinghamshire",
+      "諾丁漢"
+    ]
+  },
+  {
+    "code": "GB-OX",
+    "chineseName": "牛津郡",
+    "name": "Oxfordshire",
+    "capital": "牛津",
+    "region": "東南英格蘭",
+    "aliases": [
+      "Oxfordshire",
+      "牛津郡"
+    ]
+  },
+  {
+    "code": "GB-RT",
+    "chineseName": "拉特蘭郡",
+    "name": "Rutland",
+    "capital": "奧克姆",
+    "region": "東密德蘭",
+    "aliases": [
+      "Rutland",
+      "拉特蘭"
+    ]
+  },
+  {
+    "code": "GB-SF",
+    "chineseName": "薩福克郡",
+    "name": "Suffolk",
+    "capital": "伊普斯威奇",
+    "region": "東英格蘭",
+    "aliases": [
+      "Suffolk",
+      "薩福克"
+    ]
+  },
+  {
+    "code": "GB-SM",
+    "chineseName": "薩默塞特郡",
+    "name": "Somerset",
+    "capital": "湯頓",
+    "region": "西南英格蘭",
+    "aliases": [
+      "Somerset",
+      "薩默塞特"
+    ]
+  },
+  {
+    "code": "GB-SP",
+    "chineseName": "什羅普郡",
+    "name": "Shropshire",
+    "capital": "什魯斯伯里",
+    "region": "西密德蘭",
+    "aliases": [
+      "Shropshire",
+      "什羅普"
+    ]
+  },
+  {
+    "code": "GB-SR",
+    "chineseName": "薩里郡",
+    "name": "Surrey",
+    "capital": "吉爾福德",
+    "region": "東南英格蘭",
+    "aliases": [
+      "Surrey",
+      "薩里郡"
+    ]
+  },
+  {
+    "code": "GB-ST",
+    "chineseName": "斯塔福德郡",
+    "name": "Staffordshire",
+    "capital": "斯塔福德",
+    "region": "西密德蘭",
+    "aliases": [
+      "Staffordshire",
+      "斯塔福德"
+    ]
+  },
+  {
+    "code": "GB-SX",
+    "chineseName": "薩塞克斯郡",
+    "name": "Sussex",
+    "capital": "奇切斯特 / 劉易斯",
+    "region": "東南英格蘭",
+    "aliases": [
+      "Sussex",
+      "薩塞克斯"
+    ]
+  },
+  {
+    "code": "GB-WL",
+    "chineseName": "威爾特郡",
+    "name": "Wiltshire",
+    "capital": "特羅布里奇",
+    "region": "西南英格蘭",
+    "aliases": [
+      "Wiltshire",
+      "威爾特"
+    ]
+  },
+  {
+    "code": "GB-WO",
+    "chineseName": "伍斯特郡",
+    "name": "Worcestershire",
+    "capital": "伍斯特",
+    "region": "西密德蘭",
+    "aliases": [
+      "Worcestershire",
+      "伍斯特"
+    ]
+  },
+  {
+    "code": "GB-WR",
+    "chineseName": "華威郡",
+    "name": "Warwickshire",
+    "capital": "華威",
+    "region": "西密德蘭",
+    "aliases": [
+      "Warwickshire",
+      "華威郡"
+    ]
+  },
+  {
+    "code": "GB-YK",
+    "chineseName": "約克郡",
+    "name": "Yorkshire",
+    "capital": "約克",
+    "region": "約克郡與亨伯",
+    "aliases": [
+      "Yorkshire",
+      "約克郡"
+    ]
+  }
+]

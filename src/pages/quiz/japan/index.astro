@@ -1,0 +1,107 @@
+---
+import MainLayout from "../../../layouts/MainLayout.astro";
+import JapanMap from "../../../components/JapanMap.astro";
+import QuizSwitcher from "../../../components/QuizSwitcher.astro";
+---
+
+<MainLayout
+  title="日本 47 都道府縣地圖測驗"
+  description="在沒有地名的日本地圖上點出指定的都道府縣，挑戰你對日本 47 個都道府縣地理位置的熟悉度。"
+>
+  <QuizSwitcher current="japan" />
+
+  <div class="quiz-layout" data-quiz>
+    <div class="quiz-map-wrap">
+      <JapanMap />
+      <p class="map-note">
+        左上方虛線分隔線區域為沖繩縣插圖。地圖上不標示都道府縣名稱，直接點選你認為的位置。
+      </p>
+      <p class="map-credit">
+        日本都道府縣地圖輪廓採用
+        <a href="https://github.com/geolonia/japanese-prefectures">Geolonia japanese-prefectures</a>（MIT License）。
+      </p>
+    </div>
+
+    <section class="quiz-panel" aria-labelledby="quiz-title">
+      <h1 id="quiz-title">日本 47 都道府縣地圖測驗</h1>
+      <p class="section-intro">
+        挑戰全日本 47 個都道府縣（1 都、1 道、2 府、43 縣）。畫面上會隨機出現一個都道府縣，請在地圖上點出它的正確位置。點錯不會換題，要一直點到正確為止；點錯越多，正確率越低。
+      </p>
+
+      <div class="quiz-progress-block">
+        <p id="quiz-count">0 / 47</p>
+        <div
+          id="quiz-bar"
+          class="quiz-bar"
+          role="progressbar"
+          aria-label="完成進度"
+          aria-valuemin="0"
+          aria-valuemax="47"
+          aria-valuenow="0"
+        >
+          <span id="quiz-bar-fill"></span>
+        </div>
+      </div>
+
+      <div id="quiz-play">
+        <p class="quiz-label">目前題目</p>
+        <p id="quiz-prompt" class="quiz-prompt">
+          <span id="quiz-prompt-zh"></span>
+          <span id="quiz-prompt-en"></span>
+          <span id="quiz-prompt-code"></span>
+        </p>
+        <p id="quiz-feedback" class="quiz-feedback" aria-live="polite"></p>
+      </div>
+
+      <div id="quiz-done" class="quiz-done" hidden>
+        <h2>全部完成</h2>
+        <p id="quiz-done-summary"></p>
+      </div>
+    </section>
+
+    <div class="quiz-side">
+      <dl class="quiz-stats">
+        <div>
+          <dt>剩餘</dt>
+          <dd id="quiz-remaining">47</dd>
+        </div>
+        <div>
+          <dt>完成比例</dt>
+          <dd id="quiz-percent">0%</dd>
+        </div>
+        <div>
+          <dt>答對</dt>
+          <dd id="quiz-correct">0</dd>
+        </div>
+        <div>
+          <dt>答錯</dt>
+          <dd id="quiz-wrong">0</dd>
+        </div>
+        <div>
+          <dt>正確率</dt>
+          <dd id="quiz-accuracy">—</dd>
+        </div>
+        <div>
+          <dt>時間</dt>
+          <dd id="quiz-time">0:00</dd>
+        </div>
+      </dl>
+
+      <div class="quiz-legend">
+        <span><i class="swatch swatch-open"></i>未完成</span>
+        <span><i class="swatch swatch-done"></i>已完成</span>
+      </div>
+
+      <button id="quiz-restart" class="quiz-button quiz-button-secondary" type="button">
+        重新開始
+      </button>
+    </div>
+  </div>
+</MainLayout>
+
+<script>
+  import { startJapanQuiz } from "../../../scripts/japan-quiz";
+  import { japanPrefectures } from "../../../scripts/japan-prefectures";
+
+  startJapanQuiz(japanPrefectures);
+</script>

@@ -133,10 +133,12 @@ Each state page must use the same reusable template.
 Route: /quiz/
 Sub-routes:
 - /quiz/taiwan/ (Taiwan Counties Challenge - 22 administrative divisions)
+- /quiz/japan/ (Japan Prefectures Challenge - 47 prefectures)
+- /quiz/uk/ (United Kingdom Nations & Counties Challenge - 40 areas)
 - /quiz/us/ (US 50 States Challenge)
 
 Content:
-- Interactive map (Taiwan 22 counties/cities or US 50 states).
+- Interactive map (Taiwan 22 counties/cities, Japan 47 prefectures, UK 40 nations & counties, or US 50 states).
 - Random region selection.
 - Point and click or keyboard activation.
 - Answer validation and miss feedback.
@@ -168,10 +170,14 @@ geowiki/
 │   ├── images/
 │   │   ├── flags/
 │   │   └── maps/
-│   │       └── blank_taiwan.svg
+│   │       ├── blank_taiwan.svg
+│   │       ├── blank_japan.svg
+│   │       └── blank_uk.svg
 │   └── data/
 │       ├── us-states.json
 │       ├── taiwan-counties.json
+│       ├── japan-prefectures.json
+│       ├── uk-regions.json
 │       └── encyclopedia.json
 ├── src/
 │   ├── components/
@@ -180,8 +186,11 @@ geowiki/
 │   │   ├── SearchBar.astro
 │   │   ├── CategoryCard.astro
 │   │   ├── StateCard.astro
+│   │   ├── QuizSwitcher.astro
 │   │   ├── UsMap.astro
-│   │   └── TaiwanMap.astro
+│   │   ├── TaiwanMap.astro
+│   │   ├── JapanMap.astro
+│   │   └── UkMap.astro
 │   ├── layouts/
 │   │   └── MainLayout.astro
 │   ├── content/
@@ -194,13 +203,20 @@ geowiki/
 │   │   ├── quiz/
 │   │   │   ├── index.astro
 │   │   │   ├── taiwan/
+│   │   │   ├── japan/
+│   │   │   ├── uk/
 │   │   │   └── us/
 │   │   └── about.astro
 │   ├── scripts/
+│   │   ├── map-quiz.ts
 │   │   ├── state-quiz.ts
 │   │   ├── us-states.ts
 │   │   ├── taiwan-quiz.ts
 │   │   ├── taiwan-counties.ts
+│   │   ├── japan-quiz.ts
+│   │   ├── japan-prefectures.ts
+│   │   ├── uk-quiz.ts
+│   │   ├── uk-regions.ts
 │   │   ├── encyclopedia.ts
 │   │   └── site-path.ts
 │   └── styles/

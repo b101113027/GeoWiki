@@ -94,6 +94,22 @@ const kickerLabel = `${item.category} · ${item.region}`;
         </p>
       )
     }
+    {
+      item.subItems && item.subItems.length > 0 && (
+        <section class="home-section" aria-label="延伸探索子分類">
+          <h2>延伸地理探索</h2>
+          <div class="card-grid">
+            {item.subItems.map((sub) => (
+              <a class="category-card" href={sitePath(sub.path)}>
+                <h3>{sub.title}</h3>
+                <p>{sub.description}</p>
+                <span>{sub.linkLabel}</span>
+              </a>
+            ))}
+          </div>
+        </section>
+      )
+    }
     <p><a href={sitePath("/encyclopedia/")}>返回地理百科列表</a></p>
   </article>
 </MainLayout>
