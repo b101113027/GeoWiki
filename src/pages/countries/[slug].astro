@@ -1,0 +1,284 @@
+---
+import MainLayout from "../../layouts/MainLayout.astro";
+import worldCountriesRaw from "../../../public/data/world-countries.json";
+import { sitePath } from "../../scripts/site-path";
+import {
+  CONTINENT_LIST,
+  formatArea,
+  formatDensity,
+  formatExactNumber,
+  formatPopulation,
+  type WorldCountry,
+} from "../../scripts/world-countries";
+
+export function getStaticPaths() {
+  const list = worldCountriesRaw as WorldCountry[];
+  return list.map((country) => ({
+    params: { slug: country.slug },
+    props: { country },
+  }));
+}
+
+interface Props {
+  country: WorldCountry;
+}
+
+const { country } = Astro.props;
+const continentMeta = CONTINENT_LIST.find((c) => c.id === country.continent);
+const targetQuizPath = country.quizPath || continentMeta?.quizPath || "/quiz/";
+const targetQuizLabel = country.quizPath
+  ? `挑戰${country.chineseName}行政區測驗`
+  : `挑戰${country.continentZh}國家地圖測驗`;
+
+const FEATURED_BANNER_SLUGS = new Set([
+  "taiwan",
+  "japan",
+  "south-korea",
+  "united-kingdom",
+  "united-states",
+  "canada",
+  "brazil",
+  "south-africa",
+  "australia",
+]);
+const bannerImagePath = FEATURED_BANNER_SLUGS.has(country.slug)
+  ? sitePath(`/images/countries/${country.slug}.jpg`)
+  : null;
+---
+
+<MainLayout
+  title={`${country.chineseName}（${country.name}） - 國家百科`}
+  description={`${country.chineseName}（${country.name}）完整地理百科：國旗、首都 ${country.capital}、面積、人口、自然地形、氣候、文化宗教、世界遺產與著名地標。`}
+  breadcrumbs={[
+    { label: "地理百科", href: sitePath("/encyclopedia/") },
+    { label: "184 國國家百科", href: sitePath("/countries/") },
+    { label: country.chineseName },
+  ]}
+  backHref={sitePath("/countries/")}
+  backLabel="返回國家目錄"
+>
+  <article data-country-code={country.code}>
+    <header class={`country-hero-card${bannerImagePath ? " has-hero-bg" : ""}`}>
+      {
+        bannerImagePath && (
+          <img
+            class="hero-backdrop-img"
+            src={bannerImagePath}
+            alt=""
+            aria-hidden="true"
+            loading="eager"
+          />
+        )
+      }
+      <div class="country-hero-identity">
+        <span
+          class={`fi fi-${country.code.toLowerCase()} fi-hero`}
+          role="img"
+          aria-label={`${country.chineseName}國旗`}
+        />
+        <div>
+          <p class="state-kicker">
+            {country.continentZh} · {country.subregion} · ISO {country.code}
+          </p>
+          <h1>{country.chineseName}</h1>
+          <p class="country-hero-subtitle">{country.name}</p>
+        </div>
+      </div>
+
+      <div class="country-hero-actions">
+        <a class="primary-btn" href={sitePath(`/explore/?country=${country.code}`)}>
+          在地圖中定位
+        </a>
+        <a class="secondary-btn" href={sitePath(`/compare/?a=${country.code}`)}>
+          加入國家比較
+        </a>
+        <a class="secondary-btn" href={sitePath(targetQuizPath)}>
+          {targetQuizLabel}
+        </a>
+        {
+          country.encyclopediaSlug && (
+            <a
+              class="secondary-btn"
+              href={sitePath(`/encyclopedia/${country.encyclopediaSlug}/`)}
+            >
+              閱讀深入專文
+            </a>
+          )
+        }
+      </div>
+    </header>
+
+    <!-- 1. 基本資料 -->
+    <dl class="country-facts-grid" aria-label="國家基本資料">
+      <div class="country-fact-tile">
+        <dt>首都</dt>
+        <dd>{country.capital}</dd>
+      </div>
+      <div class="country-fact-tile">
+        <dt>所屬洲別</dt>
+        <dd>{country.continentZh}（{country.continentName}）</dd>
+      </div>
+      <div class="country-fact-tile">
+        <dt>國土面積</dt>
+        <dd>{formatArea(country.areaKm2)}</dd>
+      </div>
+      <div class="country-fact-tile">
+        <dt>人口總數（{country.dataYear} 年）</dt>
+        <dd title={formatExactNumber(country.population)}>
+          {formatPopulation(country.population)}人
+        </dd>
+      </div>
+      <div class="country-fact-tile">
+        <dt>人口密度</dt>
+        <dd>{formatDensity(country.populationDensity)}</dd>
+      </div>
+      <div class="country-fact-tile">
+        <dt>貨幣</dt>
+        <dd>{country.currency}</dd>
+      </div>
+      <div class="country-fact-tile">
+        <dt>官方 / 主要語言</dt>
+        <dd>{country.languages.join("、")}</dd>
+      </div>
+      <div class="country-fact-tile">
+        <dt>標準時區與當地時間</dt>
+        <dd>
+          {country.timezone}
+          <span
+            id="country-local-clock"
+            data-utc-offset={country.utcOffsetHours}
+            style="font-weight: 500; font-size: 0.88rem; display: block;"
+          >
+            --:--
+          </span>
+        </dd>
+      </div>
+    </dl>
+
+    <div class="country-sections-grid">
+      <!-- 2. 國家簡介與歷史背景 -->
+      <section class="country-profile-card is-full">
+        <h2>國家簡介與歷史脈絡</h2>
+        <p>{country.summary}</p>
+        <p><strong>歷史背景：</strong>{country.historyBrief}</p>
+      </section>
+
+      <!-- 3. 自然地理 -->
+      <section class="country-profile-card">
+        <h2>自然地理</h2>
+        <div class="country-kv-list">
+          <div class="country-kv-row">
+            <strong>地形特色：</strong>
+            <span>{country.terrainSummary}</span>
+          </div>
+          <div class="country-kv-row">
+            <strong>氣候類型（{country.climateZone}）：</strong>
+            <span>{country.climateSummary}</span>
+          </div>
+          <div class="country-kv-row">
+            <strong>主要河流與水系：</strong>
+            <ul class="country-tag-list">
+              {country.majorRivers.map((river) => <li>{river}</li>)}
+            </ul>
+          </div>
+          <div class="country-kv-row">
+            <strong>主要山脈與高地：</strong>
+            <ul class="country-tag-list">
+              {country.majorMountains.map((mt) => <li>{mt}</li>)}
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. 人文地理 -->
+      <section class="country-profile-card">
+        <h2>人文地理</h2>
+        <div class="country-kv-list">
+          <div class="country-kv-row">
+            <strong>主要城市：</strong>
+            <ul class="country-tag-list">
+              {country.majorCities.map((city) => <li>{city}</li>)}
+            </ul>
+          </div>
+          <div class="country-kv-row">
+            <strong>人口分布：</strong>
+            <span>{country.populationDistribution}</span>
+          </div>
+          <div class="country-kv-row">
+            <strong>文化特色：</strong>
+            <span>{country.cultureNotes}</span>
+          </div>
+          <div class="country-kv-row">
+            <strong>語言與宗教資訊：</strong>
+            <span>
+              語言涵蓋 {country.languages.join("、")}；主要宗教信仰分布為{" "}
+              {country.religions.join("、")}。
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. 延伸資訊：著名地標、世界遺產、地理紀錄 -->
+      <section class="country-profile-card is-full">
+        <h2>延伸地理與文化資產</h2>
+        <div>
+          <strong>著名地標：</strong>
+          <ul class="country-landmark-list" style="margin-top: 0.5rem;">
+            {
+              country.landmarks.map((lm) => (
+                <li class="country-landmark-item">
+                  <strong>{lm.name}</strong>
+                  <span>{lm.desc}</span>
+                </li>
+              ))
+            }
+          </ul>
+        </div>
+
+        <div class="country-kv-row" style="margin-top: 0.4rem;">
+          <strong>UNESCO 世界遺產代表：</strong>
+          <ul class="country-tag-list">
+            {country.worldHeritage.map((wh) => <li>{wh}</li>)}
+          </ul>
+        </div>
+
+        <div class="country-kv-row" style="margin-top: 0.4rem;">
+          <strong>特殊地理紀錄：</strong>
+          <ul style="margin: 0.35rem 0 0; padding-left: 1.25rem;">
+            {country.geoRecords.map((rec) => <li>{rec}</li>)}
+          </ul>
+        </div>
+
+        <div class="country-kv-row" style="margin-top: 0.4rem;">
+          <strong>地理冷知識：</strong>
+          <span>{country.trivia}</span>
+        </div>
+      </section>
+    </div>
+
+    <footer class="country-source-footer">
+      統計資料基準年：{country.dataYear} 年 · 資料來源：{country.source}、UNESCO World Heritage Centre。精確人口約 {formatExactNumber(country.population)} 人。
+    </footer>
+  </article>
+
+  <script>
+    import { recordCountryExplored } from "../../scripts/achievements";
+    import { formatLocalTime } from "../../scripts/world-countries";
+
+    const article = document.querySelector<HTMLElement>("article[data-country-code]");
+    const code = article?.dataset.countryCode;
+    if (code) {
+      recordCountryExplored(code);
+    }
+
+    const clockEl = document.getElementById("country-local-clock");
+    if (clockEl) {
+      const offset = Number(clockEl.getAttribute("data-utc-offset") || "0");
+      const updateClock = () => {
+        clockEl.textContent = `當地參考時間：${formatLocalTime(offset)}`;
+      };
+      updateClock();
+      window.setInterval(updateClock, 30000);
+    }
+  </script>
+</MainLayout>

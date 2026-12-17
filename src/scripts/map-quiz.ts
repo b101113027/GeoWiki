@@ -178,6 +178,13 @@ export function startMapQuiz<T extends QuizRegionItem>(
       wrongCount,
       accuracy ?? 0,
     );
+    import("./achievements").then(({ recordQuizCompletion }) => {
+      recordQuizCompletion({
+        mode: "region-map",
+        accuracy: accuracy ?? 0,
+        bestStreak: items.length,
+      });
+    });
   };
 
   const markMiss = (shape: SVGElement) => {

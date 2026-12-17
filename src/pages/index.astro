@@ -21,6 +21,17 @@ import { sitePath } from "../scripts/site-path";
       rel="stylesheet"
     />
     <title>GeoWiki — Explore the World, One Fact at a Time.</title>
+    <script is:inline>
+      (function () {
+        try {
+          var saved = localStorage.getItem("geowiki-theme");
+          var prefersDark =
+            window.matchMedia &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches;
+          document.documentElement.setAttribute("data-theme", saved || (prefersDark ? "dark" : "light"));
+        } catch (e) {}
+      })();
+    </script>
   </head>
   <body class="start-body">
     <div class="start-screen">

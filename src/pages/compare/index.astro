@@ -1,0 +1,76 @@
+---
+import MainLayout from "../../layouts/MainLayout.astro";
+import { sitePath } from "../../scripts/site-path";
+---
+
+<MainLayout
+  title="國家地理比較"
+  description="並排比較全球 184 個國家的國土面積、人口總數、人口密度、首都、貨幣、語言、氣候類型與時區。"
+  breadcrumbs={[{ label: "國家比較" }]}
+  backHref={sitePath("/home/")}
+>
+  <section class="hero">
+    <h1>國家地理資料比較</h1>
+    <p class="lead">
+      自選全球任兩個主權國家，透過比例長條圖與完整地理統計對照表，直觀了解兩國規模、人口分布與自然人文條件差異。
+    </p>
+  </section>
+
+  <section class="compare-controls-panel" aria-label="選擇比較國家">
+    <div class="compare-selectors-row">
+      <div class="compare-select-field">
+        <label for="compare-select-a">國家 A（深藍）</label>
+        <select id="compare-select-a"></select>
+      </div>
+
+      <button type="button" id="compare-swap-btn" class="secondary-btn" title="交換兩國順序">
+        ⇄ 互換
+      </button>
+
+      <div class="compare-select-field">
+        <label for="compare-select-b">國家 B（金黃）</label>
+        <select id="compare-select-b"></select>
+      </div>
+    </div>
+
+    <div class="compare-presets">
+      <span style="font-size: 0.88rem; color: var(--color-muted); font-weight: 600;">快速對照組合：</span>
+      <button type="button" class="filter-tab-btn" data-compare-preset="TW,JP">臺灣 vs 日本</button>
+      <button type="button" class="filter-tab-btn" data-compare-preset="US,CA">美國 vs 加拿大</button>
+      <button type="button" class="filter-tab-btn" data-compare-preset="BR,AU">巴西 vs 澳大利亞</button>
+      <button type="button" class="filter-tab-btn" data-compare-preset="EG,ZA">埃及 vs 南非</button>
+      <button type="button" class="filter-tab-btn" data-compare-preset="DE,FR">德國 vs 法國</button>
+    </div>
+  </section>
+
+  <div id="compare-loading" class="loading-banner" role="status">
+    <span class="spinner-ring" aria-hidden="true"></span>
+    <span>正在載入國家比較資料庫...</span>
+  </div>
+
+  <div id="compare-error" class="error-banner" hidden role="alert">
+    無法讀取國家比較資料，請重新整理頁面。
+  </div>
+
+  <div id="compare-results-wrap" hidden>
+    <div id="compare-bars-grid" class="compare-bars-grid" aria-label="比例統計長條圖"></div>
+
+    <div class="compare-table-wrap">
+      <table class="compare-table" aria-label="國家詳細欄位對照表">
+        <thead>
+          <tr>
+            <th scope="col">比較項目</th>
+            <th scope="col" id="compare-th-a">國家 A</th>
+            <th scope="col" id="compare-th-b">國家 B</th>
+          </tr>
+        </thead>
+        <tbody id="compare-table-body"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script>
+    import { initCountryCompare } from "../../scripts/country-compare";
+    initCountryCompare();
+  </script>
+</MainLayout>

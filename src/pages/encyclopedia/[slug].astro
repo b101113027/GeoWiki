@@ -2,11 +2,13 @@
 import { getCollection, render } from "astro:content";
 import MainLayout from "../../layouts/MainLayout.astro";
 import CountryAtlas from "../../components/CountryAtlas.astro";
+import worldCountriesRaw from "../../../public/data/world-countries.json";
 import { sitePath } from "../../scripts/site-path";
 import {
   encyclopediaItems,
   type EncyclopediaItem,
 } from "../../scripts/encyclopedia";
+import type { WorldCountry } from "../../scripts/world-countries";
 
 export async function getStaticPaths() {
   const articles = await getCollection("encyclopedia");
@@ -46,16 +48,83 @@ const article = articles.find((entry) => entry.data.slug === item.slug);
 const rendered = article ? await render(article) : null;
 const Content = rendered?.Content;
 const kickerLabel = `${item.category} · ${item.region}`;
+const matchedWorldCountry = (worldCountriesRaw as WorldCountry[]).find(
+  (c) => c.encyclopediaSlug === item.slug || c.slug === item.slug
+);
+const FEATURED_BANNER_SLUGS = new Set([
+  "taiwan",
+  "japan",
+  "south-korea",
+  "united-kingdom",
+  "united-states",
+  "canada",
+  "brazil",
+  "south-africa",
+  "australia",
+]);
+const bannerImagePath = FEATURED_BANNER_SLUGS.has(item.slug)
+  ? sitePath(`/images/countries/${item.slug}.jpg`)
+  : null;
 ---
 
 <MainLayout
   title={`${item.chineseName}（${item.name}） - 地理百科`}
   description={item.description || `${item.chineseName}的地理位置、地理小知識、地理特徵與文化介紹。`}
+  breadcrumbs={[
+    { label: "地理百科", href: sitePath("/encyclopedia/") },
+    { label: item.chineseName },
+  ]}
+  backHref={sitePath("/encyclopedia/")}
 >
   <article class="state-article">
-    <p class="state-kicker">{kickerLabel}</p>
-    <h1>{item.chineseName}</h1>
-    <p class="lead">{item.name}</p>
+    {
+      bannerImagePath ? (
+        <header class="article-hero-banner">
+          <img
+            class="hero-backdrop-img"
+            src={bannerImagePath}
+            alt=""
+            aria-hidden="true"
+            loading="eager"
+          />
+          <p class="state-kicker">{kickerLabel}</p>
+          <h1>{item.chineseName}</h1>
+          <p class="lead">{item.name}</p>
+          {matchedWorldCountry && (
+            <div class="country-hero-actions" style="margin-top: var(--space-sm);">
+              <a class="primary-btn" href={sitePath(`/countries/${matchedWorldCountry.slug}/`)}>
+                檢視{matchedWorldCountry.chineseName}標準化國家百科
+              </a>
+              <a class="secondary-btn" href={sitePath(`/explore/?country=${matchedWorldCountry.code}`)}>
+                在世界地圖中定位
+              </a>
+              <a class="secondary-btn" href={sitePath(`/compare/?a=${matchedWorldCountry.code}`)}>
+                加入國家比較
+              </a>
+            </div>
+          )}
+        </header>
+      ) : (
+        <>
+          <p class="state-kicker">{kickerLabel}</p>
+          <h1>{item.chineseName}</h1>
+          <p class="lead">{item.name}</p>
+          {matchedWorldCountry && (
+            <div class="country-hero-actions" style="margin-top: var(--space-sm);">
+              <a class="primary-btn" href={sitePath(`/countries/${matchedWorldCountry.slug}/`)}>
+                檢視{matchedWorldCountry.chineseName}標準化國家百科
+              </a>
+              <a class="secondary-btn" href={sitePath(`/explore/?country=${matchedWorldCountry.code}`)}>
+                在世界地圖中定位
+              </a>
+              <a class="secondary-btn" href={sitePath(`/compare/?a=${matchedWorldCountry.code}`)}>
+                加入國家比較
+              </a>
+            </div>
+          )}
+        </>
+      )
+    }
     <dl class="state-facts">
       <div>
         <dt>類別</dt>

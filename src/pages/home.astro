@@ -248,9 +248,114 @@ const featuredArticles = [
 
 <MainLayout
   title="GeoWiki"
-  description="GeoWiki 是互動式地理百科，用文章、地圖與測驗探索世界與各國地理知識。"
+  description="GeoWiki 是互動式世界地理百科與學習平台，整合世界互動地圖、184 國標準化百科、國家比較工具與多元地理測驗。"
 >
-  <WorldGlobe />
+  <section class="dashboard-top" aria-label="探索儀表板">
+    <div>
+      <p class="dashboard-kicker">GeoWiki 2.0 · 互動式世界地理百科</p>
+      <h1>探索世界，從一個地理事實開始</h1>
+      <p class="lead">
+        整合互動式世界地圖、全球 184 國標準化百科、雙國數據並排比較與多元地圖測驗，打造清晰的數位地理圖鑑。
+      </p>
+      <form class="dashboard-search-form" action={sitePath("/search/")} method="get" role="search">
+        <input
+          class="dashboard-search-input"
+          type="search"
+          name="q"
+          placeholder="搜尋國家、首都、城市、山脈、地標或美國 50 州..."
+          aria-label="全站地理搜尋"
+        />
+        <button type="submit" class="primary-btn">全站搜尋</button>
+      </form>
+    </div>
+
+    <div class="dashboard-metrics" aria-label="資料庫收錄統計">
+      <div class="dashboard-metric-tile">
+        <span class="dashboard-metric-value">184</span>
+        <span class="dashboard-metric-label">世界國家標準百科</span>
+      </div>
+      <div class="dashboard-metric-tile">
+        <span class="dashboard-metric-value">5</span>
+        <span class="dashboard-metric-label">世界地圖切換圖層</span>
+      </div>
+      <div class="dashboard-metric-tile">
+        <span class="dashboard-metric-value">15+6</span>
+        <span class="dashboard-metric-label">分區地圖與綜合測驗模式</span>
+      </div>
+      <div class="dashboard-metric-tile">
+        <span class="dashboard-metric-value">50</span>
+        <span class="dashboard-metric-label">美國各州專題百科與挑戰</span>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="核心功能入口">
+    <div class="dashboard-portal-grid">
+      <a class="portal-card" href={sitePath("/explore/")}>
+        <span class="portal-card-kicker">世界探索</span>
+        <h3>互動式世界地圖</h3>
+        <p>切換政治、地形、氣候、人口密度與時區圖層，點選任意國家檢視即時當地時間與百科摘要。</p>
+        <span class="portal-card-cta">進入世界地圖 &rarr;</span>
+      </a>
+      <a class="portal-card" href={sitePath("/countries/")}>
+        <span class="portal-card-kicker">國家百科</span>
+        <h3>184 國標準百科</h3>
+        <p>依七大洲與國名查詢各國國旗、基本統計、自然山河、人文宗教、世界遺產與著名地標。</p>
+        <span class="portal-card-cta">瀏覽全部國家 &rarr;</span>
+      </a>
+      <a class="portal-card" href={sitePath("/compare/")}>
+        <span class="portal-card-kicker">數據分析</span>
+        <h3>國家資料比較</h3>
+        <p>自選全球任兩個國家，以比例長條圖與統計對照表比較面積、人口、密度、氣候與時區。</p>
+        <span class="portal-card-cta">開始國家比較 &rarr;</span>
+      </a>
+      <a class="portal-card" href={sitePath("/quiz/challenge/")}>
+        <span class="portal-card-kicker">挑戰競技場</span>
+        <h3>多元地理測驗</h3>
+        <p>世界地圖、國旗辨識、世界首都、配對、七大洲與冷知識 6 種模式，含難度分級與錯題檢討。</p>
+        <span class="portal-card-cta">開啟互動挑戰 &rarr;</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="dashboard-insights-row" aria-label="每日冷知識與學習成就">
+    <article class="insight-panel" id="daily-trivia-card">
+      <div class="insight-panel-header">
+        <h2>每日地理冷知識</h2>
+        <button type="button" id="daily-trivia-next" class="secondary-btn">換一則冷知識</button>
+      </div>
+      <p id="daily-trivia-country" class="trivia-country-line">載入今日精選國家中...</p>
+      <p id="daily-trivia-text" class="trivia-body-line">正在從世界資料庫讀取今日地理知識...</p>
+      <div class="trivia-actions">
+        <a id="daily-trivia-link" class="primary-btn" href={sitePath("/countries/")}>
+          探索該國完整資料
+        </a>
+        <a class="world-globe-secondary-link" href={sitePath("/quiz/challenge/?mode=trivia")}>
+          挑戰冷知識測驗 &rarr;
+        </a>
+      </div>
+    </article>
+
+    <article class="insight-panel">
+      <div class="insight-panel-header">
+        <h2>學習成就與徽章</h2>
+        <a class="world-globe-secondary-link" href={sitePath("/quiz/challenge/")}>前往測驗累積 &rarr;</a>
+      </div>
+      <p id="dashboard-progress-summary" class="world-globe-card-meta">
+        已探索 0 國 · 完成 0 場測驗
+      </p>
+      <div id="dashboard-badges" class="badges-mini-grid"></div>
+    </article>
+  </section>
+
+  <div style="margin-top: var(--space-xl);">
+    <WorldGlobe />
+  </div>
+
+  <script>
+    import { initDashboardWidgets } from "../scripts/daily-trivia";
+    initDashboardWidgets();
+  </script>
 
   <!-- 1. 世界地理探索（國家與洲兩大類別） -->
   <section class="home-section" aria-labelledby="world-exploration-title">

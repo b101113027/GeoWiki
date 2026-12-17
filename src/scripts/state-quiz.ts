@@ -172,6 +172,13 @@ export function startStateQuiz(states: readonly UsState[]): void {
     done.hidden = false;
     const accuracy = accuracyPercent(correctCount, wrongCount);
     doneSummary.textContent = `你完成了全部 ${states.length} 州，用時 ${timeEl.textContent}，答對 ${correctCount} 次、答錯 ${wrongCount} 次，正確率 ${accuracy ?? 0}%。`;
+    import("./achievements").then(({ recordQuizCompletion }) => {
+      recordQuizCompletion({
+        mode: "us-states",
+        accuracy: accuracy ?? 0,
+        bestStreak: states.length,
+      });
+    });
   };
 
   const markMiss = (shape: SVGPathElement) => {

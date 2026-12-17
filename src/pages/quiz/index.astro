@@ -102,14 +102,67 @@ const continentQuizCategories = [
 
 <MainLayout
   title="互動測驗"
-  description="GeoWiki 互動地理測驗：涵蓋各國一級行政區地圖測驗，以及亞洲、非洲、北美洲、南美洲、歐洲與大洋洲六大洲國家地圖挑戰。"
+  description="GeoWiki 互動地理測驗：涵蓋世界國家地圖、國旗、首都、配對、七大洲與冷知識測驗，並完整保留各國一級行政區與六大洲地圖測驗。"
+  breadcrumbs={[{ label: "互動測驗" }]}
+  backHref={sitePath("/home/")}
 >
   <section class="hero">
     <h1>互動測驗</h1>
     <p class="lead">Interactive Geography Challenges</p>
     <p>
-      透過無標記的地圖進行互動測驗，從各國一級行政區到世界各大洲的國家版圖，在探索中加深地理記憶。請選擇想挑戰的地圖測驗：
+      體驗全新六種全球地理綜合測驗（含難度分級、即時連勝統計與錯題檢討），或挑戰各國一級行政區與六大洲無標記地圖測驗。
     </p>
+  </section>
+
+  <section class="home-section" aria-labelledby="quiz-arena-heading">
+    <div class="home-subsection-header">
+      <h2 id="quiz-arena-heading">世界地理綜合挑戰（6 種新模式 · 三級難度 · 錯題檢討）</h2>
+      <span class="home-subsection-count">共 6 種模式</span>
+    </div>
+    <div class="card-grid">
+      <CategoryCard
+        title="世界國家地圖挑戰"
+        description="在無標記 Natural Earth 世界地圖中點出指定國家（含島國定位點），提供簡單、普通、困難三級挑戰。"
+        href={sitePath("/quiz/challenge/?mode=world-map")}
+        linkLabel="開始世界地圖挑戰"
+        heading="h3"
+      />
+      <CategoryCard
+        title="國旗辨識測驗"
+        description="觀察高清向量國旗並選出對應國家名稱，涵蓋全球 184 個主權國家的旗幟設計。"
+        href={sitePath("/quiz/challenge/?mode=flags")}
+        linkLabel="開始國旗辨識"
+        heading="h3"
+      />
+      <CategoryCard
+        title="世界首都測驗"
+        description="測試全球各國首都知識，困難模式更會納入同洲鄰近國家城市作為干擾選項。"
+        href={sitePath("/quiz/challenge/?mode=capitals")}
+        linkLabel="開始首都測驗"
+        heading="h3"
+      />
+      <CategoryCard
+        title="國家與首都配對"
+        description="每回合呈現 5 組國家與打亂的首都列表，點選建立正確地理配對，考驗記憶連結。"
+        href={sitePath("/quiz/challenge/?mode=matching")}
+        linkLabel="開始配對挑戰"
+        heading="h3"
+      />
+      <CategoryCard
+        title="七大洲分類測驗"
+        description="根據國名與首都線索迅速判斷該國所屬的大洲，建立完整的世界區域板塊概念。"
+        href={sitePath("/quiz/challenge/?mode=continents")}
+        linkLabel="開始大洲分類"
+        heading="h3"
+      />
+      <CategoryCard
+        title="世界地理冷知識測驗"
+        description="結合各國代表地標、貨幣與世界特殊地理紀錄的趣味知識測驗，挑戰後可檢視錯題與百科詳情。"
+        href={sitePath("/quiz/challenge/?mode=trivia")}
+        linkLabel="開始冷知識測驗"
+        heading="h3"
+      />
+    </div>
   </section>
 
   <section class="home-section" aria-labelledby="quiz-countries-heading">

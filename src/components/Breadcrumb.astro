@@ -1,0 +1,60 @@
+---
+import { sitePath } from "../scripts/site-path";
+
+export interface BreadcrumbItem {
+  label: string;
+  href?: string;
+}
+
+interface Props {
+  items: BreadcrumbItem[];
+  backHref?: string;
+  backLabel?: string;
+}
+
+const {
+  items,
+  backHref = sitePath("/home/"),
+  backLabel = "返回上一頁",
+} = Astro.props;
+---
+
+<nav class="breadcrumb-bar" aria-label="麵包屑導覽">
+  <ol class="breadcrumb-list">
+    <li><a href={sitePath("/home/")}>首頁</a></li>
+    {
+      items.map((item, idx) => (
+        <li aria-current={idx === items.length - 1 ? "page" : undefined}>
+          <span class="breadcrumb-sep" aria-hidden="true">/</span>
+          {item.href && idx < items.length - 1 ? (
+            <a href={item.href}>{item.label}</a>
+          ) : (
+            <span class="breadcrumb-current">{item.label}</span>
+          )}
+        </li>
+      ))
+    }
+  </ol>
+  <button
+    type="button"
+    class="back-nav-button"
+    data-back-href={backHref}
+  >
+    <span aria-hidden="true">&larr;</span>
+    <span>{backLabel}</span>
+  </button>
+</nav>
+
+<script>
+  const btn = document.querySelector(".back-nav-button") as HTMLButtonElement | null;
+  if (btn) {
+    btn.addEventListener("click", () => {
+      const fallback = btn.getAttribute("data-back-href") || "/";
+      if (window.history.length > 1 && document.referrer.startsWith(window.location.origin)) {
+        window.history.back();
+      } else {
+        window.location.assign(fallback);
+      }
+    });
+  }
+</script>

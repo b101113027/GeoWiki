@@ -1,7 +1,60 @@
 ---
 import MainLayout from "../layouts/MainLayout.astro";
+import { sitePath } from "../scripts/site-path";
 ---
 
-<MainLayout title="關於" description="關於 GeoWiki。">
-  <h1>關於</h1>
+<MainLayout
+  title="關於本站"
+  description="認識 GeoWiki 2.0 互動式世界地理百科平台的設計理念、收錄範圍、資料來源與靜態地圖技術架構。"
+  breadcrumbs={[{ label: "關於本站" }]}
+  backHref={sitePath("/home/")}
+>
+  <section class="hero">
+    <p class="dashboard-kicker">GeoWiki 2.0</p>
+    <h1>關於 GeoWiki</h1>
+    <p class="lead">
+      Explore the World, One Fact at a Time — 專為地理探索與自主學習打造的互動式數位世界圖鑑。
+    </p>
+  </section>
+
+  <div class="country-sections-grid" style="margin-top: var(--space-lg);">
+    <section class="country-profile-card">
+      <h2>計畫目標與平台架構</h2>
+      <p>
+        GeoWiki 結合靜態網站生成的高速瀏覽體驗與純前端互動式向量地圖，提供五大核心能力：
+      </p>
+      <ul style="margin: 0; padding-left: 1.25rem;">
+        <li><strong>世界互動地圖探索：</strong>整合 Natural Earth 世界邊界與政治、地形、氣候、人口密度、時區五大圖層。</li>
+        <li><strong>184 國標準化百科：</strong>統一收錄世界各國基本數據、自然山河、人文宗教、世界遺產與著名地標。</li>
+        <li><strong>美國 50 州與多國行政區專題：</strong>完整保留並整合臺、日、韓、英、美、加、巴、南非、澳等專題內容。</li>
+        <li><strong>雙國數據並排比較：</strong>以比例長條圖與統計表格直觀分析面積、人口、密度、氣候與時區差異。</li>
+        <li><strong>多元互動測驗與學習成就：</strong>結合無標記分區地圖測驗與世界綜合挑戰競技場，支援錯題檢討與徽章紀錄。</li>
+      </ul>
+    </section>
+
+    <section class="country-profile-card">
+      <h2>資料來源與更新基準</h2>
+      <p>
+        站內國家統計數據、行政區邊界與自然地理資訊整理自以下公開可靠資料來源（人口與統計基準年以 <strong>2024 年</strong> 為主）：
+      </p>
+      <ul style="margin: 0; padding-left: 1.25rem;">
+        <li><strong>空間地圖與國界圖資：</strong>Natural Earth（<code>world-atlas</code> 110m TopoJSON）與各國公開行政區 SVG 向量圖資。</li>
+        <li><strong>人口與面積統計：</strong>聯合國世界人口展望（UN World Population Prospects 2024）、世界銀行（World Bank Open Data）與各國統計局。</li>
+        <li><strong>國家概況與地理特徵：</strong>CIA World Factbook、維基百科地理標準條目。</li>
+        <li><strong>文化與自然遺產名錄：</strong>聯合國教科文組織世界遺產中心（UNESCO World Heritage Centre）。</li>
+      </ul>
+    </section>
+
+    <section class="country-profile-card is-full">
+      <h2>技術特色與隱私說明</h2>
+      <p>
+        GeoWiki 2.0 採用 Astro 靜態網站生成器與 TypeScript 建置，並透過 D3-Geo 與 TopoJSON Client 於瀏覽器端即時運算地球投影與世界地圖，所有搜尋、國家比較、測驗與進度紀錄皆於本地端執行，無需註冊帳號即可完整使用；深色模式偏好與學習成就徽章保存於瀏覽器 <code>localStorage</code> 中。
+      </p>
+      <div class="country-hero-actions" style="margin-top: 0.5rem;">
+        <a class="primary-btn" href={sitePath("/explore/")}>前往世界互動地圖</a>
+        <a class="secondary-btn" href={sitePath("/countries/")}>瀏覽 184 國百科</a>
+        <a class="secondary-btn" href={sitePath("/quiz/")}>挑戰地理測驗</a>
+      </div>
+    </section>
+  </div>
 </MainLayout>

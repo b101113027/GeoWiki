@@ -1,36 +1,80 @@
 ---
 import { sitePath } from "../scripts/site-path";
 
+const currentPath = Astro.url.pathname;
+
 const links = [
-  { href: sitePath("/home/"), label: "首頁" },
-  { href: sitePath("/encyclopedia/"), label: "地理百科" },
-  { href: sitePath("/quiz/"), label: "互動測驗" },
-  { href: sitePath("/about/"), label: "關於" },
+  { href: sitePath("/home/"), label: "首頁", matchPrefixes: [sitePath("/home/")] },
+  { href: sitePath("/explore/"), label: "世界探索", matchPrefixes: [sitePath("/explore/")] },
+  {
+    href: sitePath("/encyclopedia/"),
+    label: "地理百科",
+    matchPrefixes: [sitePath("/encyclopedia/"), sitePath("/countries/"), sitePath("/states/")],
+  },
+  { href: sitePath("/compare/"), label: "國家比較", matchPrefixes: [sitePath("/compare/")] },
+  { href: sitePath("/quiz/"), label: "互動測驗", matchPrefixes: [sitePath("/quiz/")] },
+  { href: sitePath("/about/"), label: "關於本站", matchPrefixes: [sitePath("/about/")] },
 ];
 
-const currentPath = Astro.url.pathname;
+function isActive(matchPrefixes: string[]): boolean {
+  return matchPrefixes.some((prefix) => currentPath === prefix || currentPath.startsWith(prefix));
+}
 ---
 
 <header class="site-header">
   <div class="site-header-inner">
-    <a class="brand" href={sitePath("/")}>GeoWiki</a>
-    <input class="nav-toggle" id="nav-toggle" type="checkbox" />
-    <label class="nav-toggle-label" for="nav-toggle">選單</label>
-    <nav class="site-nav" aria-label="主要">
-      <ul class="nav-list">
-        {
-          links.map((link) => (
-            <li>
-              <a
-                href={link.href}
-                aria-current={currentPath === link.href ? "page" : undefined}
-              >
-                {link.label}
-              </a>
-            </li>
-          ))
-        }
-      </ul>
-    </nav>
+    <a class="brand" href={sitePath("/home/")}>
+      <svg class="brand-mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="1.8" />
+        <ellipse cx="12" cy="12" rx="4.5" ry="9.5" stroke="currentColor" stroke-width="1.5" />
+        <path d="M2.8 12H21.2M4.5 7.5H19.5M4.5 16.5H19.5" stroke="currentColor" stroke-width="1.4" />
+      </svg>
+      <span>GeoWiki</span>
+    </a>
+
+    <div class="header-controls">
+      <a class="header-search-link" href={sitePath("/search/")} aria-label="全站搜尋">
+        <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+          <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8zM2 8a6 6 0 1110.89 3.476l4.817 4.817a1 1 0 01-1.414 1.414l-4.816-4.816A6 6 0 012 8z" clip-rule="evenodd" />
+        </svg>
+        <span class="header-search-text">搜尋</span>
+      </a>
+
+      <button
+        type="button"
+        id="theme-toggle"
+        class="theme-toggle"
+        aria-label="切換深色或淺色模式"
+        title="切換深色模式"
+      >
+        <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="4" />
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+        </svg>
+        <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" />
+        </svg>
+      </button>
+
+      <input class="nav-toggle" id="nav-toggle" type="checkbox" />
+      <label class="nav-toggle-label" for="nav-toggle">選單</label>
+
+      <nav class="site-nav" aria-label="主要">
+        <ul class="nav-list">
+          {
+            links.map((link) => (
+              <li>
+                <a
+                  href={link.href}
+                  aria-current={isActive(link.matchPrefixes) ? "page" : undefined}
+                >
+                  {link.label}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </nav>
+    </div>
   </div>
 </header>

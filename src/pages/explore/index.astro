@@ -1,0 +1,50 @@
+---
+import MainLayout from "../../layouts/MainLayout.astro";
+import WorldExplorerMap from "../../components/WorldExplorerMap.astro";
+import { sitePath } from "../../scripts/site-path";
+---
+
+<MainLayout
+  title="世界互動地圖探索"
+  description="支援七大洲篩選、中英文搜尋與政治、地形、氣候、人口密度、時區五大圖層的世界互動地圖，點擊國家即時查看資訊與百科。"
+  breadcrumbs={[{ label: "世界探索" }]}
+  backHref={sitePath("/home/")}
+>
+  <section class="hero">
+    <h1>世界互動地圖探索</h1>
+    <p class="lead">
+      點擊世界各國（含島國定位點）即可即時檢視國家數據、當地時間與百科入口，並可切換政治、地形、氣候分布、人口密度與世界時區五種互動圖層。
+    </p>
+  </section>
+
+  <WorldExplorerMap />
+
+  <section class="explorer-extra-grid" aria-label="世界時區查詢與著名地標">
+    <article class="country-profile-card">
+      <h2>世界主要時區即時查詢</h2>
+      <p class="section-intro" style="margin-bottom: 0.4rem;">
+        以下依標準時區（UTC 位移）顯示全球各洲代表國家即時當地參考時間，亦可於上方地圖切換「世界時區圖」並點選任意國查詢。
+      </p>
+      <div id="explorer-tz-board" class="tz-clock-list"></div>
+    </article>
+
+    <article class="country-profile-card">
+      <h2>世界著名地標精選</h2>
+      <div class="filter-tabs-row" role="tablist" aria-label="地標洲別篩選">
+        <button type="button" class="filter-tab-btn is-active" data-landmark-continent="all">全部</button>
+        <button type="button" class="filter-tab-btn" data-landmark-continent="asia">亞洲</button>
+        <button type="button" class="filter-tab-btn" data-landmark-continent="europe">歐洲</button>
+        <button type="button" class="filter-tab-btn" data-landmark-continent="africa">非洲</button>
+        <button type="button" class="filter-tab-btn" data-landmark-continent="north-america">北美洲</button>
+        <button type="button" class="filter-tab-btn" data-landmark-continent="south-america">南美洲</button>
+        <button type="button" class="filter-tab-btn" data-landmark-continent="oceania">大洋洲</button>
+      </div>
+      <div id="explorer-landmarks-grid" class="landmark-cards-grid"></div>
+    </article>
+  </section>
+
+  <script>
+    import { initWorldExplorer } from "../../scripts/world-explorer";
+    initWorldExplorer();
+  </script>
+</MainLayout>

@@ -1,0 +1,62 @@
+---
+import MainLayout from "../../layouts/MainLayout.astro";
+import { sitePath } from "../../scripts/site-path";
+---
+
+<MainLayout
+  title="全站搜尋"
+  description="跨國家、首都、城市、洲別、地形山脈、著名地標、美國五十州與地理百科的全站中英文搜尋。"
+  breadcrumbs={[{ label: "全站搜尋" }]}
+  backHref={sitePath("/home/")}
+>
+  <section class="hero">
+    <h1>全站地理搜尋</h1>
+    <p class="lead">
+      支援中文與英文關鍵字，即時搜尋 184 個國家、首都與主要城市、七大洲、地形山河、地標遺產、美國 50 州及百科專題。
+    </p>
+  </section>
+
+  <form id="global-search-form" class="dashboard-search-form" role="search">
+    <input
+      id="global-search-input"
+      class="dashboard-search-input"
+      type="search"
+      name="q"
+      placeholder="輸入國家、首都、城市、山脈、地標或中文/英文名稱（例如：東京、Alps、Brazil、富士）"
+      autocomplete="off"
+    />
+    <button type="submit" class="primary-btn">搜尋</button>
+  </form>
+
+  <div class="countries-filter-bar">
+    <div class="filter-tabs-row" role="tablist" aria-label="搜尋結果分類">
+      <button type="button" class="filter-tab-btn is-active" data-search-tab="all">全部條目</button>
+      <button type="button" class="filter-tab-btn" data-search-tab="country">國家與城市</button>
+      <button type="button" class="filter-tab-btn" data-search-tab="encyclopedia">百科文章與洲別</button>
+      <button type="button" class="filter-tab-btn" data-search-tab="state">美國各州</button>
+      <button type="button" class="filter-tab-btn" data-search-tab="terrain">地形與地標</button>
+    </div>
+  </div>
+
+  <div id="global-search-loading" class="loading-banner" role="status">
+    <span class="spinner-ring" aria-hidden="true"></span>
+    <span>正在索引世界地理資料庫...</span>
+  </div>
+
+  <div id="global-search-error" class="error-banner" hidden role="alert">
+    資料載入失敗，請檢查網路連線或重新整理頁面後再試。
+  </div>
+
+  <p id="global-search-status" class="section-intro"></p>
+
+  <div id="global-search-empty" class="empty-state-box" hidden>
+    <span>找不到與「<strong id="global-search-empty-query"></strong>」相符的地理資料，請嘗試縮短關鍵字或切換中英文名稱。</span>
+  </div>
+
+  <div id="global-search-results" class="search-results-grid"></div>
+
+  <script>
+    import { initGlobalSearch } from "../../scripts/global-search";
+    initGlobalSearch();
+  </script>
+</MainLayout>

@@ -21,11 +21,28 @@ const groupedCategories = encyclopediaCategories.map((category) => ({
 <MainLayout
   title="地理百科"
   description="GeoWiki 地理百科：依國家與地區、各大洲、地質與地形、水系與海洋、氣候與生態及地球概論與座標分類探索世界。"
+  breadcrumbs={[{ label: "地理百科" }]}
+  backHref={sitePath("/home/")}
 >
   <h1>地理百科</h1>
   <p class="section-intro">
-    依「國家與地區」、「各大洲」、「地質與地形」、「水系與海洋」、「氣候與生態」及補充收錄全球基準概念的「地球概論與座標」六大分類整理。可直接使用搜尋列或點選下方分類快速前往閱讀。
+    收錄專題地理文章（涵蓋國家與地區、各大洲、地質地形、水系海洋、氣候生態與地球座標基準），並提供全球 184 國標準化國家百科全書與美國 50 州專題索引。
   </p>
+
+  <div class="dashboard-insights-row" style="margin-top: 0; margin-bottom: var(--space-lg);">
+    <a class="portal-card" href={sitePath("/countries/")}>
+      <span class="portal-card-kicker">國家資料庫</span>
+      <h3>世界 184 國標準化國家百科</h3>
+      <p>依七大洲篩選或搜尋世界各國國旗、首都、人口面積、自然山河與世界遺產。</p>
+      <span class="portal-card-cta">進入 184 國目錄 &rarr;</span>
+    </a>
+    <a class="portal-card" href={sitePath("/states/")}>
+      <span class="portal-card-kicker">北美分區專題</span>
+      <h3>美國 50 州完整百科目錄</h3>
+      <p>依美國人口普查四大區域分類檢視全美 50 州縮寫、首府與深度介紹文章。</p>
+      <span class="portal-card-cta">瀏覽美國 50 州 &rarr;</span>
+    </a>
+  </div>
 
   <SearchBar
     id="encyclopedia-search"

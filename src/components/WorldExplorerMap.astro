@@ -1,0 +1,143 @@
+---
+import ZoomableMapStage from "./ZoomableMapStage.astro";
+---
+
+<section class="explorer-shell" aria-label="世界互動地圖探索器">
+  <div class="explorer-toolbar">
+    <div class="explorer-toolbar-row">
+      <div class="filter-tabs-row" role="tablist" aria-label="地圖圖層切換">
+        <button type="button" class="filter-tab-btn is-active" data-layer="political">
+          政治地圖
+        </button>
+        <button type="button" class="filter-tab-btn" data-layer="terrain">
+          地形地圖
+        </button>
+        <button type="button" class="filter-tab-btn" data-layer="climate">
+          氣候分布圖
+        </button>
+        <button type="button" class="filter-tab-btn" data-layer="population">
+          人口密度圖
+        </button>
+        <button type="button" class="filter-tab-btn" data-layer="timezone">
+          世界時區圖
+        </button>
+      </div>
+
+      <div class="explorer-search-box">
+        <input
+          id="explorer-country-search"
+          class="dashboard-search-input"
+          type="search"
+          placeholder="搜尋國家或首都快速定位..."
+          autocomplete="off"
+          aria-label="搜尋地圖中的國家"
+          style="width: 100%;"
+        />
+        <div id="explorer-search-results" class="explorer-search-results" hidden></div>
+      </div>
+    </div>
+
+    <div class="explorer-toolbar-row">
+      <div class="filter-tabs-row" role="tablist" aria-label="依七大洲篩選">
+        <button type="button" class="filter-tab-btn is-active" data-explorer-continent="all">
+          全球 (184)
+        </button>
+        <button type="button" class="filter-tab-btn" data-explorer-continent="asia">亞洲</button>
+        <button type="button" class="filter-tab-btn" data-explorer-continent="europe">歐洲</button>
+        <button type="button" class="filter-tab-btn" data-explorer-continent="africa">非洲</button>
+        <button type="button" class="filter-tab-btn" data-explorer-continent="north-america">北美洲</button>
+        <button type="button" class="filter-tab-btn" data-explorer-continent="south-america">南美洲</button>
+        <button type="button" class="filter-tab-btn" data-explorer-continent="oceania">大洋洲</button>
+      </div>
+      <span id="explorer-layer-caption" class="home-subsection-count">
+        目前圖層：政治地圖（依洲別著色）
+      </span>
+    </div>
+  </div>
+
+  <div id="explorer-loading" class="loading-banner" role="status">
+    <span class="spinner-ring" aria-hidden="true"></span>
+    <span>正在繪製世界地理向量圖層與 184 國資料...</span>
+  </div>
+
+  <div id="explorer-error" class="error-banner" hidden role="alert">
+    世界地圖資料載入失敗，請重新整理頁面後再試。
+  </div>
+
+  <div class="explorer-main-grid">
+    <div class="explorer-map-panel">
+      <ZoomableMapStage>
+        <svg
+          id="world-explorer-svg"
+          class="world-explorer-svg"
+          viewBox="0 0 960 500"
+          role="img"
+          aria-label="世界各國互動式地圖"
+        >
+          <g id="explorer-tz-layer"></g>
+          <g id="explorer-land-bg"></g>
+          <g id="explorer-countries-layer"></g>
+          <g id="explorer-micro-layer"></g>
+          <g id="explorer-terrain-pins"></g>
+        </svg>
+      </ZoomableMapStage>
+      <div id="explorer-tooltip" class="country-atlas-tooltip" hidden>
+        <strong id="explorer-tooltip-title"></strong>
+        <span id="explorer-tooltip-sub"></span>
+      </div>
+      <div id="explorer-legend" class="explorer-legend" aria-label="圖例說明"></div>
+    </div>
+
+    <aside class="explorer-detail-card" aria-live="polite" id="explorer-detail-panel">
+      <div class="explorer-detail-head">
+        <span id="explorer-detail-flag" class="fi fi-tw fi-card" aria-hidden="true"></span>
+        <div>
+          <p id="explorer-detail-kicker" class="state-kicker" style="margin: 0;">點擊地圖國家查看詳情</p>
+          <h2 id="explorer-detail-title">臺灣（Taiwan）</h2>
+        </div>
+      </div>
+
+      <p id="explorer-detail-summary">正在讀取國家地理資料...</p>
+
+      <dl class="explorer-detail-stats">
+        <div>
+          <dt>首都</dt>
+          <dd id="explorer-stat-capital">-</dd>
+        </div>
+        <div>
+          <dt>國土面積</dt>
+          <dd id="explorer-stat-area">-</dd>
+        </div>
+        <div>
+          <dt>人口數</dt>
+          <dd id="explorer-stat-pop">-</dd>
+        </div>
+        <div>
+          <dt>人口密度</dt>
+          <dd id="explorer-stat-density">-</dd>
+        </div>
+        <div>
+          <dt>氣候類型</dt>
+          <dd id="explorer-stat-climate">-</dd>
+        </div>
+        <div>
+          <dt>當地參考時間</dt>
+          <dd id="explorer-stat-time">-</dd>
+        </div>
+        <div>
+          <dt>貨幣</dt>
+          <dd id="explorer-stat-currency">-</dd>
+        </div>
+        <div>
+          <dt>主要語言</dt>
+          <dd id="explorer-stat-lang">-</dd>
+        </div>
+      </dl>
+
+      <div class="country-hero-actions">
+        <a id="explorer-link-wiki" class="primary-btn" href="#">閱讀完整國家百科</a>
+        <a id="explorer-link-compare" class="secondary-btn" href="#">加入國家比較</a>
+      </div>
+    </aside>
+  </div>
+</section>

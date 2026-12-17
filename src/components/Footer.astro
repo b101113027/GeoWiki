@@ -6,9 +6,18 @@ const year = new Date().getFullYear();
 
 <footer class="site-footer">
   <div class="site-footer-inner">
-    <p>GeoWiki</p>
-    <p>Explore the World, One Fact at a Time.</p>
-    <p><a href={sitePath("/about/")}>關於本站</a></p>
-    <p>&copy; {year}</p>
+    <div class="footer-brand-col">
+      <p class="footer-title">GeoWiki 2.0</p>
+      <p class="footer-tagline">Explore the World, One Fact at a Time.</p>
+    </div>
+    <nav class="footer-links" aria-label="頁尾導覽">
+      <a href={sitePath("/explore/")}>世界互動地圖</a>
+      <a href={sitePath("/countries/")}>184 國百科</a>
+      <a href={sitePath("/compare/")}>國家比較</a>
+      <a href={sitePath("/quiz/")}>地理測驗</a>
+      <a href={sitePath("/search/")}>全站搜尋</a>
+      <a href={sitePath("/about/")}>關於與資料來源</a>
+    </nav>
+    <p class="footer-copy">&copy; {year} GeoWiki</p>
   </div>
 </footer>

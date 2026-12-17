@@ -1,0 +1,132 @@
+---
+import MainLayout from "../../layouts/MainLayout.astro";
+import SearchBar from "../../components/SearchBar.astro";
+import worldCountriesRaw from "../../../public/data/world-countries.json";
+import { sitePath } from "../../scripts/site-path";
+import {
+  CONTINENT_LIST,
+  formatArea,
+  formatPopulation,
+  type WorldCountry,
+} from "../../scripts/world-countries";
+
+const countries = [...(worldCountriesRaw as WorldCountry[])].sort((a, b) =>
+  a.chineseName.localeCompare(b.chineseName, "zh-Hant")
+);
+---
+
+<MainLayout
+  title="世界 184 國國家百科"
+  description="依七大洲與國名查詢世界 184 個主權國家的標準化地理百科：國旗、首都、面積、人口、自然地形、人文特色與地標。"
+  breadcrumbs={[
+    { label: "地理百科", href: sitePath("/encyclopedia/") },
+    { label: "184 國國家百科" },
+  ]}
+  backHref={sitePath("/encyclopedia/")}
+>
+  <section class="hero">
+    <h1>世界 184 國國家百科</h1>
+    <p class="lead">
+      收錄全球 6 個有人定居大洲共 184 個國家的統一標準化地理檔案，點擊任一國家即可檢視基本統計、自然地理、人文宗教、世界遺產與延伸紀錄。
+    </p>
+  </section>
+
+  <SearchBar
+    id="countries-search"
+    placeholder="搜尋國名、英文名稱、首都或主要城市（例如：日本、Tokyo、Cairo、瑞士）"
+  />
+
+  <div class="countries-filter-bar">
+    <div class="filter-tabs-row" role="tablist" aria-label="依洲別篩選國家">
+      <button type="button" class="filter-tab-btn is-active" data-continent-filter="all">
+        全部 ({countries.length})
+      </button>
+      {
+        CONTINENT_LIST.map((cont) => {
+          const count = countries.filter((c) => c.continent === cont.id).length;
+          return (
+            <button type="button" class="filter-tab-btn" data-continent-filter={cont.id}>
+              {cont.zh} ({count})
+            </button>
+          );
+        })
+      }
+    </div>
+    <span id="countries-visible-count" class="home-subsection-count">
+      顯示 {countries.length} / {countries.length} 國
+    </span>
+  </div>
+
+  <div id="countries-empty" class="empty-state-box" hidden>
+    <span>找不到符合目前篩選條件的國家，請清除關鍵字或切換洲別。</span>
+  </div>
+
+  <div id="countries-grid" class="countries-directory-grid">
+    {
+      countries.map((country) => (
+        <a
+          class="country-dir-card"
+          href={sitePath(`/countries/${country.slug}/`)}
+          data-continent={country.continent}
+          data-search={`${country.chineseName} ${country.name} ${country.code} ${country.capital} ${country.subregion} ${country.majorCities.join(" ")}`.toLowerCase()}
+        >
+          <div class="country-dir-head">
+            <span class={`fi fi-${country.code.toLowerCase()} fi-card`} aria-hidden="true" />
+            <div class="country-dir-titles">
+              <h2>{country.chineseName}</h2>
+              <div class="country-dir-en">{country.name} · {country.continentZh}</div>
+            </div>
+          </div>
+          <p class="country-dir-meta">
+            首都：{country.capital}
+          </p>
+          <p class="country-dir-meta">
+            面積 {formatArea(country.areaKm2)} · 人口 {formatPopulation(country.population)}
+          </p>
+        </a>
+      ))
+    }
+  </div>
+
+  <script>
+    const input = document.getElementById("countries-search") as HTMLInputElement | null;
+    const tabs = Array.from(document.querySelectorAll<HTMLButtonElement>("[data-continent-filter]"));
+    const cards = Array.from(document.querySelectorAll<HTMLAnchorElement>("#countries-grid .country-dir-card"));
+    const countEl = document.getElementById("countries-visible-count");
+    const emptyEl = document.getElementById("countries-empty");
+
+    let activeContinent = "all";
+
+    function applyFilter() {
+      const q = (input?.value || "").trim().toLowerCase();
+      let visible = 0;
+
+      for (const card of cards) {
+        const cont = card.dataset.continent || "";
+        const search = card.dataset.search || "";
+        const matchCont = activeContinent === "all" || cont === activeContinent;
+        const matchText = !q || search.includes(q);
+        const show = matchCont && matchText;
+        card.hidden = !show;
+        if (show) visible++;
+      }
+
+      if (countEl) {
+        countEl.textContent = `顯示 ${visible} / ${cards.length} 國`;
+      }
+      if (emptyEl) {
+        emptyEl.hidden = visible > 0;
+      }
+    }
+
+    tabs.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        activeContinent = tab.dataset.continentFilter || "all";
+        tabs.forEach((t) => t.classList.toggle("is-active", t === tab));
+        applyFilter();
+      });
+    });
+
+    input?.addEventListener("input", applyFilter);
+  </script>
+</MainLayout>

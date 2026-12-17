@@ -1,17 +1,25 @@
 ---
+import "flag-icons/css/flag-icons.min.css";
 import "../styles/global.css";
 import Navbar from "../components/Navbar.astro";
 import Footer from "../components/Footer.astro";
+import Breadcrumb, { type BreadcrumbItem } from "../components/Breadcrumb.astro";
 import { sitePath } from "../scripts/site-path";
 
 interface Props {
   title: string;
   description?: string;
+  breadcrumbs?: BreadcrumbItem[];
+  backHref?: string;
+  backLabel?: string;
 }
 
 const {
   title,
   description = "Explore the World, One Fact at a Time.",
+  breadcrumbs,
+  backHref,
+  backLabel,
 } = Astro.props;
 
 const pageTitle = title === "GeoWiki" ? title : `${title} | GeoWiki`;
@@ -31,12 +39,43 @@ const pageTitle = title === "GeoWiki" ? title : `${title} | GeoWiki`;
       rel="stylesheet"
     />
     <title>{pageTitle}</title>
+    <script is:inline>
+      (function () {
+        try {
+          var saved = localStorage.getItem("geowiki-theme");
+          var prefersDark =
+            window.matchMedia &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches;
+          var theme = saved || (prefersDark ? "dark" : "light");
+          document.documentElement.setAttribute("data-theme", theme);
+        } catch (e) {}
+      })();
+    </script>
   </head>
   <body>
     <Navbar />
     <main>
+      {
+        breadcrumbs && breadcrumbs.length > 0 && (
+          <Breadcrumb items={breadcrumbs} backHref={backHref} backLabel={backLabel} />
+        )
+      }
       <slot />
     </main>
     <Footer />
+    <script is:inline>
+      (function () {
+        var btn = document.getElementById("theme-toggle");
+        if (!btn) return;
+        btn.addEventListener("click", function () {
+          var current = document.documentElement.getAttribute("data-theme") || "light";
+          var next = current === "dark" ? "light" : "dark";
+          document.documentElement.setAttribute("data-theme", next);
+          try {
+            localStorage.setItem("geowiki-theme", next);
+          } catch (e) {}
+        });
+      })();
+    </script>
   </body>
 </html>

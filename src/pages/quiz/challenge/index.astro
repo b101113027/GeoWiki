@@ -1,0 +1,157 @@
+---
+import MainLayout from "../../../layouts/MainLayout.astro";
+import ZoomableMapStage from "../../../components/ZoomableMapStage.astro";
+import { sitePath } from "../../../scripts/site-path";
+---
+
+<MainLayout
+  title="多元世界地理挑戰測驗"
+  description="世界國家地圖挑戰、國旗辨識、世界首都、國家首都配對、七大洲分類與地理冷知識測驗，支援簡單/普通/困難三級難度與錯題檢討。"
+  breadcrumbs={[
+    { label: "互動測驗", href: sitePath("/quiz/") },
+    { label: "多元地理挑戰" },
+  ]}
+  backHref={sitePath("/quiz/")}
+>
+  <section class="hero">
+    <h1>多元世界地理挑戰競技場</h1>
+    <p class="lead">
+      切換六種全球測驗模式與三種難度分級，即時記錄正確率、作答時間、連續答對紀錄，並在結算提供錯題檢討與百科連結。
+    </p>
+  </section>
+
+  <section class="challenge-setup-panel" aria-label="測驗模式與難度設定">
+    <div>
+      <strong style="display: block; margin-bottom: 0.4rem; color: var(--color-primary);">選擇測驗模式</strong>
+      <div class="filter-tabs-row" role="tablist" aria-label="測驗模式">
+        <button type="button" class="filter-tab-btn" data-quiz-mode="world-map">世界國家地圖挑戰</button>
+        <button type="button" class="filter-tab-btn is-active" data-quiz-mode="flags">國旗辨識測驗</button>
+        <button type="button" class="filter-tab-btn" data-quiz-mode="capitals">世界首都測驗</button>
+        <button type="button" class="filter-tab-btn" data-quiz-mode="matching">國家與首都配對</button>
+        <button type="button" class="filter-tab-btn" data-quiz-mode="continents">七大洲分類測驗</button>
+        <button type="button" class="filter-tab-btn" data-quiz-mode="trivia">世界地理冷知識</button>
+      </div>
+    </div>
+
+    <div class="explorer-toolbar-row">
+      <div class="filter-tabs-row" role="group" aria-label="難度選擇">
+        <span style="align-self: center; font-weight: 700; color: var(--color-primary); margin-right: 0.25rem;">難度：</span>
+        <button type="button" class="filter-tab-btn" data-quiz-diff="easy">簡單（常見國家 · 含線索）</button>
+        <button type="button" class="filter-tab-btn is-active" data-quiz-diff="normal">普通（全球精選 100 國）</button>
+        <button type="button" class="filter-tab-btn" data-quiz-diff="hard">困難（184 國全範圍 · 同洲干擾項）</button>
+      </div>
+
+      <button type="button" id="challenge-restart-btn" class="primary-btn">開始測驗</button>
+    </div>
+  </section>
+
+  <div id="challenge-loading" class="loading-banner" role="status">
+    <span class="spinner-ring" aria-hidden="true"></span>
+    <span>正在準備測驗題庫與世界地圖...</span>
+  </div>
+
+  <div id="challenge-error" class="error-banner" hidden role="alert">
+    題庫載入失敗，請重新整理頁面。
+  </div>
+
+  <div id="challenge-arena" hidden>
+    <div class="challenge-stats-bar" aria-label="即時測驗統計">
+      <div class="challenge-stat-tile">
+        <span>進度</span>
+        <strong id="stat-progress">1 / 12</strong>
+      </div>
+      <div class="challenge-stat-tile">
+        <span>正確率</span>
+        <strong id="stat-accuracy">100%</strong>
+      </div>
+      <div class="challenge-stat-tile">
+        <span>作答時間</span>
+        <strong id="stat-time">0:00</strong>
+      </div>
+      <div class="challenge-stat-tile">
+        <span>目前連勝</span>
+        <strong id="stat-streak">0 題</strong>
+      </div>
+      <div class="challenge-stat-tile">
+        <span>歷史最高連勝</span>
+        <strong id="stat-best-streak">0 題</strong>
+      </div>
+    </div>
+
+    <section id="challenge-ready-card" class="challenge-stage-card">
+      <p class="state-kicker">準備就緒 · 點擊下方按鈕開始計時作答</p>
+      <h2 id="challenge-ready-title" style="margin-bottom: 0.4rem;">國旗辨識測驗 · 普通難度</h2>
+      <p id="challenge-ready-desc" class="lead">
+        可自由切換上方測驗模式與難度分級，確認設定後點擊「開始測驗」正式計時挑戰。
+      </p>
+      <div class="country-hero-actions" style="margin-top: var(--space-md);">
+        <button type="button" id="challenge-ready-start-btn" class="primary-btn">
+          開始測驗 &rarr;
+        </button>
+      </div>
+    </section>
+
+    <section id="challenge-play-card" class="challenge-stage-card" aria-live="polite" hidden>
+      <p id="challenge-question-kicker" class="state-kicker"></p>
+      <h2 id="challenge-question-prompt" style="margin-bottom: 0.35rem;"></h2>
+      <p id="challenge-question-hint" class="section-intro" style="margin-bottom: 0.75rem;"></p>
+
+      <div id="challenge-flag-stage" class="challenge-flag-stage" hidden></div>
+
+      <div id="challenge-map-stage" hidden style="margin: var(--space-sm) 0;">
+        <ZoomableMapStage>
+          <svg
+            id="challenge-world-svg"
+            class="world-explorer-svg continent-map"
+            viewBox="0 0 960 500"
+            role="img"
+            aria-label="無標記世界測驗地圖"
+          >
+            <g id="challenge-map-bg"></g>
+            <g id="challenge-map-countries"></g>
+            <g id="challenge-map-micro"></g>
+          </svg>
+        </ZoomableMapStage>
+      </div>
+
+      <div id="challenge-options-grid" class="challenge-options-grid" hidden></div>
+
+      <div id="challenge-matching-grid" class="challenge-matching-grid" hidden>
+        <div id="challenge-match-left" class="challenge-match-col" aria-label="國家列表"></div>
+        <div id="challenge-match-right" class="challenge-match-col" aria-label="首都列表"></div>
+      </div>
+
+      <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-sm); margin-top: var(--space-md);">
+        <p id="challenge-feedback" class="quiz-feedback" style="margin: 0; flex: 1;">請作答此題。</p>
+        <button type="button" id="challenge-next-btn" class="primary-btn" hidden>
+          下一題 &rarr;
+        </button>
+      </div>
+    </section>
+
+    <section id="challenge-done-card" class="challenge-stage-card" hidden>
+      <h2>測驗完成與成績統計</h2>
+      <p id="challenge-done-summary" class="lead" style="margin-bottom: var(--space-sm);"></p>
+      <p id="challenge-badge-unlock" class="quiz-feedback is-correct" hidden></p>
+
+      <div style="margin-top: var(--space-md);">
+        <h3>錯題檢討</h3>
+        <p id="challenge-review-empty" class="section-intro">
+          太棒了！本局零失誤，沒有任何需要複習的錯題。
+        </p>
+        <div id="challenge-review-list" class="challenge-review-list"></div>
+      </div>
+
+      <div class="country-hero-actions" style="margin-top: var(--space-lg);">
+        <button type="button" id="challenge-finish-restart" class="primary-btn">再挑戰一次</button>
+        <a class="secondary-btn" href={sitePath("/quiz/")}>返回測驗總覽</a>
+        <a class="secondary-btn" href={sitePath("/explore/")}>前往世界互動地圖</a>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    import { initMultiQuiz } from "../../../scripts/multi-quiz";
+    initMultiQuiz();
+  </script>
+</MainLayout>
