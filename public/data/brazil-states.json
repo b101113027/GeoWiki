@@ -1,0 +1,218 @@
+[
+  {
+    "name": "Acre",
+    "chineseName": "阿克雷州",
+    "code": "AC",
+    "capital": "里奧布蘭科（Rio Branco）",
+    "aliases": ["Acre", "AC", "阿克雷"],
+    "region": "北部"
+  },
+  {
+    "name": "Alagoas",
+    "chineseName": "阿拉戈斯州",
+    "code": "AL",
+    "capital": "馬塞約（Maceió）",
+    "aliases": ["Alagoas", "AL", "阿拉戈斯"],
+    "region": "東北部"
+  },
+  {
+    "name": "Amapá",
+    "chineseName": "阿馬帕州",
+    "code": "AP",
+    "capital": "馬卡帕（Macapá）",
+    "aliases": ["Amapa", "Amapá", "AP", "阿馬帕"],
+    "region": "北部"
+  },
+  {
+    "name": "Amazonas",
+    "chineseName": "亞馬遜州",
+    "code": "AM",
+    "capital": "瑪瑙斯（Manaus）",
+    "aliases": ["Amazonas", "AM", "亞馬遜"],
+    "region": "北部"
+  },
+  {
+    "name": "Bahia",
+    "chineseName": "巴伊亞州",
+    "code": "BA",
+    "capital": "薩爾瓦多（Salvador）",
+    "aliases": ["Bahia", "BA", "巴伊亞"],
+    "region": "東北部"
+  },
+  {
+    "name": "Ceará",
+    "chineseName": "塞阿臘州",
+    "code": "CE",
+    "capital": "福塔雷薩（Fortaleza）",
+    "aliases": ["Ceara", "Ceará", "CE", "塞阿臘"],
+    "region": "東北部"
+  },
+  {
+    "name": "Distrito Federal",
+    "chineseName": "聯邦特區",
+    "code": "DF",
+    "capital": "巴西利亞（Brasília）",
+    "aliases": ["Distrito Federal", "Federal District", "DF", "Brasilia", "Brasília", "聯邦特區", "巴西利亞特區"],
+    "region": "中西部"
+  },
+  {
+    "name": "Espírito Santo",
+    "chineseName": "聖埃斯皮里圖州",
+    "code": "ES",
+    "capital": "維多利亞（Vitória）",
+    "aliases": ["Espirito Santo", "Espírito Santo", "ES", "聖埃斯皮里圖"],
+    "region": "東南部"
+  },
+  {
+    "name": "Goiás",
+    "chineseName": "戈亞斯州",
+    "code": "GO",
+    "capital": "戈亞尼亞（Goiânia）",
+    "aliases": ["Goias", "Goiás", "GO", "戈亞斯"],
+    "region": "中西部"
+  },
+  {
+    "name": "Maranhão",
+    "chineseName": "馬拉尼昂州",
+    "code": "MA",
+    "capital": "聖路易斯（São Luís）",
+    "aliases": ["Maranhao", "Maranhão", "MA", "馬拉尼昂"],
+    "region": "東北部"
+  },
+  {
+    "name": "Mato Grosso",
+    "chineseName": "馬托格羅索州",
+    "code": "MT",
+    "capital": "庫亞巴（Cuiabá）",
+    "aliases": ["Mato Grosso", "MT", "馬托格羅索"],
+    "region": "中西部"
+  },
+  {
+    "name": "Mato Grosso do Sul",
+    "chineseName": "南馬托格羅索州",
+    "code": "MS",
+    "capital": "大坎普（Campo Grande）",
+    "aliases": ["Mato Grosso do Sul", "MS", "南馬托格羅索"],
+    "region": "中西部"
+  },
+  {
+    "name": "Minas Gerais",
+    "chineseName": "米納斯吉拉斯州",
+    "code": "MG",
+    "capital": "貝洛奧里藏特（Belo Horizonte）",
+    "aliases": ["Minas Gerais", "MG", "米納斯吉拉斯"],
+    "region": "東南部"
+  },
+  {
+    "name": "Pará",
+    "chineseName": "帕拉州",
+    "code": "PA",
+    "capital": "貝倫（Belém）",
+    "aliases": ["Para", "Pará", "PA", "帕拉"],
+    "region": "北部"
+  },
+  {
+    "name": "Paraíba",
+    "chineseName": "帕拉伊巴州",
+    "code": "PB",
+    "capital": "若昂佩索阿（João Pessoa）",
+    "aliases": ["Paraiba", "Paraíba", "PB", "帕拉伊巴"],
+    "region": "東北部"
+  },
+  {
+    "name": "Paraná",
+    "chineseName": "巴拉那州",
+    "code": "PR",
+    "capital": "庫里奇巴（Curitiba）",
+    "aliases": ["Parana", "Paraná", "PR", "巴拉那"],
+    "region": "南部"
+  },
+  {
+    "name": "Pernambuco",
+    "chineseName": "伯南布哥州",
+    "code": "PE",
+    "capital": "勒西菲（Recife）",
+    "aliases": ["Pernambuco", "PE", "伯南布哥"],
+    "region": "東北部"
+  },
+  {
+    "name": "Piauí",
+    "chineseName": "皮奧伊州",
+    "code": "PI",
+    "capital": "特雷西納（Teresina）",
+    "aliases": ["Piaui", "Piauí", "PI", "皮奧伊"],
+    "region": "東北部"
+  },
+  {
+    "name": "Rio de Janeiro",
+    "chineseName": "里約熱內盧州",
+    "code": "RJ",
+    "capital": "里約熱內盧（Rio de Janeiro）",
+    "aliases": ["Rio de Janeiro", "RJ", "里約熱內盧", "里約州"],
+    "region": "東南部"
+  },
+  {
+    "name": "Rio Grande do Norte",
+    "chineseName": "北里奧格蘭德州",
+    "code": "RN",
+    "capital": "納塔爾（Natal）",
+    "aliases": ["Rio Grande do Norte", "RN", "北里奧格蘭德"],
+    "region": "東北部"
+  },
+  {
+    "name": "Rio Grande do Sul",
+    "chineseName": "南里奧格蘭德州",
+    "code": "RS",
+    "capital": "阿雷格里港（Porto Alegre）",
+    "aliases": ["Rio Grande do Sul", "RS", "南里奧格蘭德"],
+    "region": "南部"
+  },
+  {
+    "name": "Rondônia",
+    "chineseName": "朗多尼亞州",
+    "code": "RO",
+    "capital": "波多韋柳（Porto Velho）",
+    "aliases": ["Rondonia", "Rondônia", "RO", "朗多尼亞"],
+    "region": "北部"
+  },
+  {
+    "name": "Roraima",
+    "chineseName": "羅賴馬州",
+    "code": "RR",
+    "capital": "博阿維斯塔（Boa Vista）",
+    "aliases": ["Roraima", "RR", "羅賴馬"],
+    "region": "北部"
+  },
+  {
+    "name": "Santa Catarina",
+    "chineseName": "聖卡塔琳娜州",
+    "code": "SC",
+    "capital": "佛羅里亞諾波利斯（Florianópolis）",
+    "aliases": ["Santa Catarina", "SC", "聖卡塔琳娜"],
+    "region": "南部"
+  },
+  {
+    "name": "São Paulo",
+    "chineseName": "聖保羅州",
+    "code": "SP",
+    "capital": "聖保羅（São Paulo）",
+    "aliases": ["Sao Paulo", "São Paulo", "SP", "聖保羅"],
+    "region": "東南部"
+  },
+  {
+    "name": "Sergipe",
+    "chineseName": "塞爾希培州",
+    "code": "SE",
+    "capital": "阿拉卡茹（Aracaju）",
+    "aliases": ["Sergipe", "SE", "塞爾希培"],
+    "region": "東北部"
+  },
+  {
+    "name": "Tocantins",
+    "chineseName": "托坎廷斯州",
+    "code": "TO",
+    "capital": "帕爾馬斯（Palmas）",
+    "aliases": ["Tocantins", "TO", "托坎廷斯"],
+    "region": "北部"
+  }
+]

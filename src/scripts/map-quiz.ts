@@ -202,6 +202,14 @@ export function startMapQuiz<T extends QuizRegionItem>(
       return;
     }
 
+    if (completed.has(item.code)) {
+      setFeedback(
+        `「${item.chineseName}（${item.name}）」已經作答過了，不會計入答錯。請繼續尋找「${current.chineseName}」。`,
+        "neutral",
+      );
+      return;
+    }
+
     wrongCount += 1;
     renderStats();
     markMiss(shape);
@@ -233,6 +241,7 @@ export function startMapQuiz<T extends QuizRegionItem>(
   map.addEventListener("click", (event) => {
     const shape = shapeFromEvent(event);
     if (!shape) return;
+    if (event.detail > 0) shape.blur();
     const item = itemForShape(shape);
     if (!item) return;
     guess(item, shape);

@@ -1,0 +1,130 @@
+[
+  {
+    "name": "Canada",
+    "chineseName": "加拿大",
+    "code": "CA",
+    "capital": "渥太華（Ottawa）",
+    "aliases": ["Canada", "CA", "加拿大"],
+    "region": "北美北部"
+  },
+  {
+    "name": "United States",
+    "chineseName": "美國",
+    "code": "US",
+    "capital": "華盛頓哥倫比亞特區（Washington, D.C.）",
+    "aliases": ["United States", "United States of America", "USA", "US", "美國"],
+    "region": "北美北部"
+  },
+  {
+    "name": "Mexico",
+    "chineseName": "墨西哥",
+    "code": "MX",
+    "capital": "墨西哥城（Mexico City）",
+    "aliases": ["Mexico", "MX", "墨西哥"],
+    "region": "北美北部"
+  },
+  {
+    "name": "Guatemala",
+    "chineseName": "瓜地馬拉",
+    "code": "GT",
+    "capital": "瓜地馬拉市（Guatemala City）",
+    "aliases": ["Guatemala", "GT", "瓜地馬拉"],
+    "region": "中美洲"
+  },
+  {
+    "name": "Belize",
+    "chineseName": "貝里斯",
+    "code": "BZ",
+    "capital": "貝爾莫潘（Belmopan）",
+    "aliases": ["Belize", "BZ", "貝里斯"],
+    "region": "中美洲"
+  },
+  {
+    "name": "Honduras",
+    "chineseName": "宏都拉斯",
+    "code": "HN",
+    "capital": "德古西加巴（Tegucigalpa）",
+    "aliases": ["Honduras", "HN", "宏都拉斯"],
+    "region": "中美洲"
+  },
+  {
+    "name": "El Salvador",
+    "chineseName": "薩爾瓦多",
+    "code": "SV",
+    "capital": "聖薩爾瓦多（San Salvador）",
+    "aliases": ["El Salvador", "SV", "薩爾瓦多"],
+    "region": "中美洲"
+  },
+  {
+    "name": "Nicaragua",
+    "chineseName": "尼加拉瓜",
+    "code": "NI",
+    "capital": "馬納瓜（Managua）",
+    "aliases": ["Nicaragua", "NI", "尼加拉瓜"],
+    "region": "中美洲"
+  },
+  {
+    "name": "Costa Rica",
+    "chineseName": "哥斯大黎加",
+    "code": "CR",
+    "capital": "聖荷西（San José）",
+    "aliases": ["Costa Rica", "CR", "哥斯大黎加"],
+    "region": "中美洲"
+  },
+  {
+    "name": "Panama",
+    "chineseName": "巴拿馬",
+    "code": "PA",
+    "capital": "巴拿馬市（Panama City）",
+    "aliases": ["Panama", "PA", "巴拿馬"],
+    "region": "中美洲"
+  },
+  {
+    "name": "Bahamas",
+    "chineseName": "巴哈馬",
+    "code": "BS",
+    "capital": "拿索（Nassau）",
+    "aliases": ["Bahamas", "The Bahamas", "BS", "巴哈馬"],
+    "region": "加勒比海"
+  },
+  {
+    "name": "Cuba",
+    "chineseName": "古巴",
+    "code": "CU",
+    "capital": "哈瓦那（Havana）",
+    "aliases": ["Cuba", "CU", "古巴"],
+    "region": "加勒比海"
+  },
+  {
+    "name": "Jamaica",
+    "chineseName": "牙買加",
+    "code": "JM",
+    "capital": "京斯敦（Kingston）",
+    "aliases": ["Jamaica", "JM", "牙買加"],
+    "region": "加勒比海"
+  },
+  {
+    "name": "Haiti",
+    "chineseName": "海地",
+    "code": "HT",
+    "capital": "太子港（Port-au-Prince）",
+    "aliases": ["Haiti", "HT", "海地"],
+    "region": "加勒比海"
+  },
+  {
+    "name": "Dominican Republic",
+    "chineseName": "多明尼加",
+    "code": "DO",
+    "capital": "聖多明哥（Santo Domingo）",
+    "aliases": ["Dominican Republic", "DO", "多明尼加"],
+    "region": "加勒比海"
+  },
+  {
+    "name": "Trinidad and Tobago",
+    "chineseName": "千里達及托巴哥",
+    "code": "TT",
+    "capital": "西班牙港（Port of Spain）",
+    "aliases": ["Trinidad and Tobago", "TT", "千里達及托巴哥"],
+    "region": "加勒比海"
+  }
+]

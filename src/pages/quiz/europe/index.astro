@@ -1,0 +1,106 @@
+---
+import MainLayout from "../../../layouts/MainLayout.astro";
+import EuropeMap from "../../../components/EuropeMap.astro";
+import QuizSwitcher from "../../../components/QuizSwitcher.astro";
+---
+
+<MainLayout
+  title="歐洲國家地圖測驗"
+  description="在沒有國名標記的歐洲地圖上點出指定的國家，挑戰你對歐洲 39 個國家地理位置的熟悉度。"
+>
+  <QuizSwitcher current="europe" />
+
+  <div class="quiz-layout" data-quiz>
+    <div class="quiz-map-wrap">
+      <EuropeMap />
+      <p class="map-note">
+        涵蓋北歐、西歐、南歐與中東歐共 39 個主權國家；地中海島國馬爾他已標示圓點以便點選（因地圖比例較小，安道爾、摩納哥、列支敦斯登、聖馬利諾與梵蒂岡未單獨納入；土耳其與高加索三國收錄於亞洲測驗）。
+      </p>
+      <p class="map-credit">
+        地圖輪廓採用 Natural Earth / world-atlas（Public Domain）世界國家邊界資料繪製。
+      </p>
+    </div>
+
+    <section class="quiz-panel" aria-labelledby="quiz-title">
+      <h1 id="quiz-title">歐洲國家地圖測驗</h1>
+      <p class="section-intro">
+        挑戰歐洲 39 個主權國家的地理位置。畫面上會隨機出現一個國家，請在地圖上點出它的正確位置；點錯不會換題，要一直點到正確區域為止。
+      </p>
+
+      <div class="quiz-progress-block">
+        <p id="quiz-count">0 / 39</p>
+        <div
+          id="quiz-bar"
+          class="quiz-bar"
+          role="progressbar"
+          aria-label="完成進度"
+          aria-valuemin="0"
+          aria-valuemax="39"
+          aria-valuenow="0"
+        >
+          <span id="quiz-bar-fill"></span>
+        </div>
+      </div>
+
+      <div id="quiz-play">
+        <p class="quiz-label">目前題目</p>
+        <p id="quiz-prompt" class="quiz-prompt">
+          <span id="quiz-prompt-zh"></span>
+          <span id="quiz-prompt-en"></span>
+          <span id="quiz-prompt-code"></span>
+        </p>
+        <p id="quiz-feedback" class="quiz-feedback" aria-live="polite"></p>
+      </div>
+
+      <div id="quiz-done" class="quiz-done" hidden>
+        <h2>全部完成</h2>
+        <p id="quiz-done-summary"></p>
+      </div>
+    </section>
+
+    <div class="quiz-side">
+      <dl class="quiz-stats">
+        <div>
+          <dt>剩餘</dt>
+          <dd id="quiz-remaining">39</dd>
+        </div>
+        <div>
+          <dt>完成比例</dt>
+          <dd id="quiz-percent">0%</dd>
+        </div>
+        <div>
+          <dt>答對</dt>
+          <dd id="quiz-correct">0</dd>
+        </div>
+        <div>
+          <dt>答錯</dt>
+          <dd id="quiz-wrong">0</dd>
+        </div>
+        <div>
+          <dt>正確率</dt>
+          <dd id="quiz-accuracy">—</dd>
+        </div>
+        <div>
+          <dt>時間</dt>
+          <dd id="quiz-time">0:00</dd>
+        </div>
+      </dl>
+
+      <div class="quiz-legend">
+        <span><i class="swatch swatch-open"></i>未完成</span>
+        <span><i class="swatch swatch-done"></i>已完成</span>
+      </div>
+
+      <button id="quiz-restart" class="quiz-button quiz-button-secondary" type="button">
+        重新開始
+      </button>
+    </div>
+  </div>
+</MainLayout>
+
+<script>
+  import { startEuropeQuiz } from "../../../scripts/europe-quiz";
+  import { europeCountries } from "../../../scripts/europe-countries";
+
+  startEuropeQuiz(europeCountries);
+</script>

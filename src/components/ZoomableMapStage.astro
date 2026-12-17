@@ -1,0 +1,41 @@
+---
+---
+
+<div class="map-zoom-stage" data-map-zoom>
+  <slot />
+  <div class="map-zoom-footer">
+    <span class="map-zoom-hint">滾輪、雙指或按鈕可縮放地圖，放大後可拖曳移動</span>
+    <div class="world-globe-controls" role="group" aria-label="地圖縮放控制">
+      <div class="world-globe-zoom-group" role="group" aria-label="地圖縮放">
+        <button
+          class="world-globe-ctrl-btn world-globe-zoom-btn"
+          data-map-zoom-out
+          type="button"
+          aria-label="縮小地圖"
+          title="縮小地圖"
+        >
+          −
+        </button>
+        <span class="world-globe-zoom-level" data-map-zoom-level aria-live="off">100%</span>
+        <button
+          class="world-globe-ctrl-btn world-globe-zoom-btn"
+          data-map-zoom-in
+          type="button"
+          aria-label="放大地圖"
+          title="放大地圖"
+        >
+          +
+        </button>
+      </div>
+      <button class="world-globe-ctrl-btn" data-map-zoom-reset type="button">
+        重設視角
+      </button>
+    </div>
+  </div>
+</div>
+
+<script>
+  import { initAllZoomableMaps } from "../scripts/map-zoom";
+
+  initAllZoomableMaps();
+</script>

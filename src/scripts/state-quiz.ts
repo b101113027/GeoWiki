@@ -193,6 +193,14 @@ export function startStateQuiz(states: readonly UsState[]): void {
       return;
     }
 
+    if (completed.has(state.code)) {
+      setFeedback(
+        `「${state.chineseName}（${state.name}）」已經作答過了，不會計入答錯。請繼續尋找「${current.chineseName}」。`,
+        "neutral",
+      );
+      return;
+    }
+
     wrongCount += 1;
     renderStats();
     markMiss(shape);
@@ -224,6 +232,7 @@ export function startStateQuiz(states: readonly UsState[]): void {
   map.addEventListener("click", (event) => {
     const shape = shapeFromEvent(event);
     if (!shape) return;
+    if (event.detail > 0) shape.blur();
     const state = stateForShape(shape);
     if (!state) return;
     guess(state, shape);

@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Western Australia",
+    "chineseName": "西澳州",
+    "code": "WA",
+    "capital": "伯斯（Perth）",
+    "aliases": [
+      "Western Australia",
+      "WA",
+      "西澳",
+      "西澳大利亞州"
+    ],
+    "region": "西部"
+  },
+  {
+    "name": "Northern Territory",
+    "chineseName": "北領地",
+    "code": "NT",
+    "capital": "達爾文（Darwin）",
+    "aliases": [
+      "Northern Territory",
+      "NT",
+      "北領地",
+      "北部領地"
+    ],
+    "region": "北部"
+  },
+  {
+    "name": "South Australia",
+    "chineseName": "南澳州",
+    "code": "SA",
+    "capital": "阿得雷德（Adelaide）",
+    "aliases": [
+      "South Australia",
+      "SA",
+      "南澳",
+      "南澳大利亞州"
+    ],
+    "region": "中南部"
+  },
+  {
+    "name": "Queensland",
+    "chineseName": "昆士蘭州",
+    "code": "QLD",
+    "capital": "布里斯本（Brisbane）",
+    "aliases": [
+      "Queensland",
+      "QLD",
+      "昆士蘭"
+    ],
+    "region": "東北部"
+  },
+  {
+    "name": "New South Wales",
+    "chineseName": "新南威爾斯州",
+    "code": "NSW",
+    "capital": "雪梨（Sydney）",
+    "aliases": [
+      "New South Wales",
+      "NSW",
+      "新南威爾斯"
+    ],
+    "region": "東南部"
+  },
+  {
+    "name": "Victoria",
+    "chineseName": "維多利亞州",
+    "code": "VIC",
+    "capital": "墨爾本（Melbourne）",
+    "aliases": [
+      "Victoria",
+      "VIC",
+      "維多利亞"
+    ],
+    "region": "東南部"
+  },
+  {
+    "name": "Tasmania",
+    "chineseName": "塔斯馬尼亞州",
+    "code": "TAS",
+    "capital": "荷巴特（Hobart）",
+    "aliases": [
+      "Tasmania",
+      "TAS",
+      "塔斯馬尼亞"
+    ],
+    "region": "南部島嶼"
+  },
+  {
+    "name": "Australian Capital Territory",
+    "chineseName": "澳洲首都領地",
+    "code": "ACT",
+    "capital": "坎培拉（Canberra）",
+    "aliases": [
+      "Australian Capital Territory",
+      "ACT",
+      "首都領地",
+      "坎培拉"
+    ],
+    "region": "東南部"
+  }
+]

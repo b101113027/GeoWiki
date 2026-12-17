@@ -22,6 +22,25 @@
     "description": "位於東亞太平洋西岸的島嶼國家，由北海道、本州、四國、九州四大主島與附屬島嶼組成，地處四大板塊交會帶，多山且火山溫泉與季風氣候鮮明。"
   },
   {
+    "name": "South Korea",
+    "chineseName": "韓國",
+    "slug": "south-korea",
+    "category": "國家與地區",
+    "region": "東亞",
+    "capital": "首爾",
+    "area": "100,222 平方公里",
+    "population": "約 5,175 萬人（2024 年）",
+    "description": "位於朝鮮半島南半部的東亞國家，三面環海、地勢東高西低，全國劃分為 17 個特別市、廣域市與道。",
+    "subItems": [
+      {
+        "title": "韓國 17 道市地圖測驗",
+        "description": "在無標記地圖上挑戰找出韓國 17 個一級行政區（特別市、廣域市、特別自治市與道）的位置。",
+        "path": "/quiz/korea/",
+        "linkLabel": "開始韓國挑戰"
+      }
+    ]
+  },
+  {
     "name": "United Kingdom",
     "chineseName": "英國",
     "slug": "united-kingdom",
@@ -48,6 +67,200 @@
         "description": "瀏覽全美 50 州列表、各州首府、區域分類與專題百科文章。",
         "path": "/states/",
         "linkLabel": "探索 50 州"
+      }
+    ]
+  },
+  {
+    "name": "Canada",
+    "chineseName": "加拿大",
+    "slug": "canada",
+    "category": "國家與地區",
+    "region": "北美洲",
+    "capital": "渥太華",
+    "area": "9,984,670 平方公里",
+    "population": "36,991,981 人（2021 年普查）",
+    "description": "全球總面積第二大的國家，橫跨北美洲北部並三面環海，全國劃分為 10 個省與 3 個地區。",
+    "subItems": [
+      {
+        "title": "加拿大 13 省區地圖測驗",
+        "description": "在無標記地圖上挑戰找出加拿大 10 個省與 3 個地區的位置。",
+        "path": "/quiz/canada/",
+        "linkLabel": "開始加拿大挑戰"
+      }
+    ]
+  },
+  {
+    "name": "Brazil",
+    "chineseName": "巴西",
+    "slug": "brazil",
+    "category": "國家與地區",
+    "region": "南美洲",
+    "capital": "巴西利亞",
+    "area": "8,510,418 平方公里",
+    "population": "203,080,756 人（2022 年普查）",
+    "description": "南美洲面積與人口最大的聯邦制國家，涵蓋亞馬遜盆地與巴西高原，全國劃分為 26 個州與 1 個聯邦特區。",
+    "subItems": [
+      {
+        "title": "巴西 27 州與聯邦特區測驗",
+        "description": "在無標記地圖上挑戰找出巴西 26 個州與聯邦特區（Distrito Federal）的位置。",
+        "path": "/quiz/brazil/",
+        "linkLabel": "開始巴西挑戰"
+      }
+    ]
+  },
+  {
+    "name": "South Africa",
+    "chineseName": "南非",
+    "slug": "south-africa",
+    "category": "國家與地區",
+    "region": "南部非洲",
+    "capital": "普勒托利亞／開普敦／布隆泉",
+    "area": "1,220,813 平方公里",
+    "population": "62,027,503 人（2022 年普查）",
+    "description": "位於非洲最南端、同時瀕臨印度洋與大西洋的國家，採三首都制，全國劃分為 9 個省。",
+    "subItems": [
+      {
+        "title": "南非 9 省地圖測驗",
+        "description": "在無標記地圖上挑戰找出南非全部 9 個省分的位置。",
+        "path": "/quiz/south-africa/",
+        "linkLabel": "開始南非挑戰"
+      }
+    ]
+  },
+  {
+    "name": "Australia",
+    "chineseName": "澳大利亞",
+    "slug": "australia",
+    "category": "國家與地區",
+    "region": "大洋洲",
+    "capital": "坎培拉",
+    "area": "7,688,287 平方公里",
+    "population": "約 2,720 萬人（2024 年）",
+    "description": "獨佔澳洲大陸的南半球島嶼國家，由 6 個州與 2 個大陸領地組成，擁有大分水嶺、西部高原、大堡礁與獨特的孤立生態系。",
+    "subItems": [
+      {
+        "title": "澳大利亞州與領地地圖測驗",
+        "description": "在無標記地圖上挑戰找出澳洲 6 個州與 2 個大陸領地的位置。",
+        "path": "/quiz/australia/",
+        "linkLabel": "開始澳洲挑戰"
+      }
+    ]
+  },
+  {
+    "name": "Asia",
+    "chineseName": "亞洲",
+    "slug": "asia",
+    "category": "各大洲",
+    "region": "東半球與北半球為主",
+    "area": "約 4,458 萬平方公里",
+    "population": "約 48 億人（2024 年）",
+    "description": "地球上面積最大、人口最多的大洲，涵蓋青藏高原、喜馬拉雅山脈與東亞至西亞廣闊地理帶。",
+    "subItems": [
+      {
+        "title": "亞洲國家地圖測驗",
+        "description": "在無標記地圖上挑戰找出亞洲 49 個國家與地區的位置。",
+        "path": "/quiz/asia/",
+        "linkLabel": "開始亞洲測驗"
+      }
+    ]
+  },
+  {
+    "name": "Africa",
+    "chineseName": "非洲",
+    "slug": "africa",
+    "category": "各大洲",
+    "region": "橫跨南北半球",
+    "area": "約 3,037 萬平方公里",
+    "population": "約 15 億人（2024 年）",
+    "description": "世界面積與人口第二大的大洲，橫跨赤道與南北回歸線，擁有撒哈拉沙漠、尼羅河與東非大裂谷。",
+    "subItems": [
+      {
+        "title": "非洲國家地圖測驗",
+        "description": "在無標記地圖上挑戰找出非洲全部 54 個主權國家的位置。",
+        "path": "/quiz/africa/",
+        "linkLabel": "開始非洲測驗"
+      }
+    ]
+  },
+  {
+    "name": "North America",
+    "chineseName": "北美洲",
+    "slug": "north-america",
+    "category": "各大洲",
+    "region": "北半球與西半球為主",
+    "area": "約 2,471 萬平方公里",
+    "population": "約 6.05 億人（2024 年）",
+    "description": "世界第三大洲，涵蓋加拿大、美國、墨西哥、中美洲地峽與加勒比海群島，擁有北美五大湖與落磯山脈。",
+    "subItems": [
+      {
+        "title": "北美洲國家地圖測驗",
+        "description": "在無標記地圖上挑戰找出北美洲 16 個國家的位置。",
+        "path": "/quiz/north-america/",
+        "linkLabel": "開始北美洲測驗"
+      }
+    ]
+  },
+  {
+    "name": "South America",
+    "chineseName": "南美洲",
+    "slug": "south-america",
+    "category": "各大洲",
+    "region": "南半球與西半球為主",
+    "area": "約 1,784 萬平方公里",
+    "population": "約 4.36 億人（2024 年）",
+    "description": "世界第四大洲，西側綿延安第斯山脈，中部與東部擁有廣闊亞馬遜雨林流域與巴西高原。",
+    "subItems": [
+      {
+        "title": "南美洲國家地圖測驗",
+        "description": "在無標記地圖上挑戰找出南美洲全部 12 個主權國家的位置。",
+        "path": "/quiz/south-america/",
+        "linkLabel": "開始南美洲測驗"
+      }
+    ]
+  },
+  {
+    "name": "Antarctica",
+    "chineseName": "南極洲",
+    "slug": "antarctica",
+    "category": "各大洲",
+    "region": "南極圈與南半球高緯區",
+    "area": "約 1,420 萬平方公里",
+    "population": "無常住居民（國際科學研究駐站）",
+    "description": "環繞南極點分布的大洲，逾 98% 地表覆蓋厚重冰蓋，為全球最大的天然冰河與極地科學研究區域。"
+  },
+  {
+    "name": "Europe",
+    "chineseName": "歐洲",
+    "slug": "europe",
+    "category": "各大洲",
+    "region": "北半球與歐亞大陸西端",
+    "area": "約 1,018 萬平方公里",
+    "population": "約 7.45 億人（2024 年）",
+    "description": "位於歐亞大陸西端、海岸線最曲折的大洲，多半島與內海，擁有阿爾卑斯山脈與廣闊中歐東歐平原。",
+    "subItems": [
+      {
+        "title": "歐洲國家地圖測驗",
+        "description": "在無標記地圖上挑戰找出歐洲 39 個主權國家的位置。",
+        "path": "/quiz/europe/",
+        "linkLabel": "開始歐洲測驗"
+      }
+    ]
+  },
+  {
+    "name": "Oceania",
+    "chineseName": "大洋洲",
+    "slug": "oceania",
+    "category": "各大洲",
+    "region": "南半球與太平洋區域",
+    "area": "約 853 萬平方公里",
+    "population": "約 4,600 萬人（2024 年）",
+    "description": "面積最小的大洲，涵蓋澳大利亞大陸、紐西蘭、巴布亞新幾內亞及太平洋三大島群。",
+    "subItems": [
+      {
+        "title": "大洋洲國家地圖測驗",
+        "description": "在無標記地圖上挑戰找出大洋洲全部 14 個主權國家的位置。",
+        "path": "/quiz/oceania/",
+        "linkLabel": "開始大洋洲測驗"
       }
     ]
   },

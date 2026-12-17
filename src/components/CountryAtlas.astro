@@ -1,0 +1,510 @@
+---
+import TaiwanMap from "./TaiwanMap.astro";
+import JapanMap from "./JapanMap.astro";
+import UkMap from "./UkMap.astro";
+import UsMap from "./UsMap.astro";
+import AustraliaMap from "./AustraliaMap.astro";
+import KoreaMap from "./KoreaMap.astro";
+import BrazilMap from "./BrazilMap.astro";
+import CanadaMap from "./CanadaMap.astro";
+import SouthAfricaMap from "./SouthAfricaMap.astro";
+import AsiaMap from "./AsiaMap.astro";
+import AfricaMap from "./AfricaMap.astro";
+import NorthAmericaMap from "./NorthAmericaMap.astro";
+import SouthAmericaMap from "./SouthAmericaMap.astro";
+import EuropeMap from "./EuropeMap.astro";
+import OceaniaMap from "./OceaniaMap.astro";
+import { taiwanCounties } from "../scripts/taiwan-counties";
+import { japanPrefectures } from "../scripts/japan-prefectures";
+import { ukRegions } from "../scripts/uk-regions";
+import { regionLabels, stateSlug, usStates } from "../scripts/us-states";
+import { australiaStates } from "../scripts/australia-states";
+import { koreaRegions } from "../scripts/korea-regions";
+import { brazilStates } from "../scripts/brazil-states";
+import { canadaRegions } from "../scripts/canada-regions";
+import { southAfricaProvinces } from "../scripts/south-africa-provinces";
+import { asiaCountries } from "../scripts/asia-countries";
+import { africaCountries } from "../scripts/africa-countries";
+import { northAmericaCountries } from "../scripts/north-america-countries";
+import { southAmericaCountries } from "../scripts/south-america-countries";
+import { europeCountries } from "../scripts/europe-countries";
+import { oceaniaCountries } from "../scripts/oceania-countries";
+import { sitePath } from "../scripts/site-path";
+import type { CountryAtlasConfig, CountryAtlasItem } from "../scripts/country-atlas";
+
+interface Props {
+  slug: string;
+}
+
+interface AtlasSpec {
+  heading: string;
+  intro: string;
+  mapNote: string;
+  mapCredit: string;
+  quizPath: string;
+  quizLabel: string;
+  totalLabel: string;
+  items: CountryAtlasItem[];
+  config: CountryAtlasConfig;
+}
+
+const { slug } = Astro.props;
+
+const specs: Record<string, AtlasSpec> = {
+  taiwan: {
+    heading: "行政區劃地圖",
+    intro: "將滑鼠停在或點擊地圖上的縣市，即可顯示該縣市名稱、行政中心與地理分區。",
+    mapNote: "左上方虛線方框為金門縣與馬祖（連江縣）插圖。",
+    mapCredit: "地圖輪廓採用公有領域（CC0）臺灣行政區向量邊界。",
+    quizPath: "/quiz/taiwan/",
+    quizLabel: "前往臺灣縣市地圖測驗",
+    totalLabel: "22 縣市",
+    items: taiwanCounties.map((c) => ({
+      code: c.code,
+      name: c.name,
+      chineseName: c.chineseName,
+      capital: c.capital,
+      region: c.region,
+    })),
+    config: {
+      mapSelector: ".taiwan-map",
+      shapeSelector: ".county-shape",
+      capitalLabel: "行政中心",
+      codeLabel: "代碼",
+      emptyTitle: "臺灣 22 縣市",
+      emptyHint: "將滑鼠停在地圖上或點擊任一縣市，即可顯示縣市名稱與詳細資料。",
+    },
+  },
+  japan: {
+    heading: "行政區劃地圖",
+    intro: "將滑鼠停在或點擊地圖上的都道府縣，即可顯示名稱、行政中心與所屬地方。",
+    mapNote: "左上方為沖繩縣位置插圖。",
+    mapCredit: "地圖輪廓改編自 geolonia/japanese-prefectures（MIT License）。",
+    quizPath: "/quiz/japan/",
+    quizLabel: "前往日本都道府縣地圖測驗",
+    totalLabel: "47 都道府縣",
+    items: japanPrefectures.map((p) => ({
+      code: p.code,
+      name: p.name,
+      chineseName: p.chineseName,
+      capital: p.capital,
+      region: p.region,
+    })),
+    config: {
+      mapSelector: ".japan-map",
+      shapeSelector: ".prefecture-shape",
+      capitalLabel: "都道府縣廳",
+      codeLabel: "代碼",
+      emptyTitle: "日本 47 都道府縣",
+      emptyHint: "將滑鼠停在地圖上或點擊任一都道府縣，即可顯示名稱與詳細資料。",
+    },
+  },
+  "united-kingdom": {
+    heading: "行政區劃地圖",
+    intro: "將滑鼠停在或點擊地圖上的郡區，即可顯示名稱、行政中心與所屬地理分區。",
+    mapNote: "涵蓋英格蘭 37 區、威爾斯 13 郡、蘇格蘭 33 郡與北愛爾蘭 6 郡（共 89 區）；灰色陸地為愛爾蘭共和國示意背景。",
+    mapCredit: "地圖輪廓改編自 amCharts SVG Maps（CC BY 4.0），蘇格蘭、威爾斯與北愛爾蘭依傳統郡界細分。",
+    quizPath: "/quiz/uk/",
+    quizLabel: "前往英國郡區地圖測驗",
+    totalLabel: "89 個郡區",
+    items: ukRegions.map((r) => ({
+      code: r.code,
+      name: r.name,
+      chineseName: r.chineseName,
+      capital: r.capital,
+      region: r.region,
+    })),
+    config: {
+      mapSelector: ".uk-map",
+      shapeSelector: ".uk-shape",
+      capitalLabel: "郡治 / 行政中心",
+      codeLabel: "代碼",
+      emptyTitle: "英國 89 個郡區",
+      emptyHint: "將滑鼠停在地圖上或點擊任一郡區，即可顯示名稱與詳細資料。",
+    },
+  },
+  "united-states": {
+    heading: "行政區劃地圖",
+    intro: "將滑鼠停在或點擊地圖上的州別，即可顯示州名、州府與所屬地理區域。",
+    mapNote: "左下角為阿拉斯加州與夏威夷州位置插圖。",
+    mapCredit: "地圖輪廓採用 Blank US Map (states only).svg（CC0）。",
+    quizPath: "/quiz/us/",
+    quizLabel: "前往美國 50 州地圖測驗",
+    totalLabel: "50 州",
+    items: usStates.map((s) => ({
+      code: s.code,
+      name: s.name,
+      chineseName: s.chineseName,
+      capital: s.capital,
+      region: `${regionLabels[s.region]}（${s.region}）`,
+      href: sitePath(`/states/${stateSlug(s.name)}/`),
+    })),
+    config: {
+      mapSelector: ".us-map",
+      shapeSelector: ".state-shape",
+      capitalLabel: "州府",
+      codeLabel: "縮寫",
+      emptyTitle: "美國 50 州",
+      emptyHint: "將滑鼠停在地圖上或點擊任一州別，即可顯示州名與詳細資料。",
+    },
+  },
+  australia: {
+    heading: "行政區劃地圖",
+    intro: "將滑鼠停在或點擊地圖上的州或大陸領地，即可顯示名稱、首府與所屬地理分區。",
+    mapNote: "右下方虛線框為澳洲首都領地（ACT）放大插圖。",
+    mapCredit: "地圖輪廓為澳大利亞六州與二大陸領地教學用向量邊界。",
+    quizPath: "/quiz/australia/",
+    quizLabel: "前往澳大利亞地圖測驗",
+    totalLabel: "6 州與 2 領地",
+    items: australiaStates.map((a) => ({
+      code: a.code,
+      name: a.name,
+      chineseName: a.chineseName,
+      capital: a.capital,
+      region: a.region,
+    })),
+    config: {
+      mapSelector: ".australia-map",
+      shapeSelector: ".au-shape",
+      capitalLabel: "首府",
+      codeLabel: "代碼",
+      emptyTitle: "澳大利亞 8 個州與領地",
+      emptyHint: "將滑鼠停在地圖上或點擊任一州或領地，即可顯示名稱與詳細資料。",
+    },
+  },
+  "south-korea": {
+    heading: "行政區劃地圖",
+    intro: "將滑鼠停在或點擊地圖上的特別市、廣域市或道，即可顯示名稱、行政中心與所屬地理分區。",
+    mapNote: "涵蓋首爾特別市、6 個廣域市、世宗特別自治市、6 個道與 3 個特別自治道（共 17 個一級行政區）。",
+    mapCredit: "地圖輪廓依韓國統計廳（KOSTAT）一級行政區邊界資料（southkorea-maps，Apache-2.0）繪製。",
+    quizPath: "/quiz/korea/",
+    quizLabel: "前往韓國 17 道市地圖測驗",
+    totalLabel: "17 道市",
+    items: koreaRegions.map((k) => ({
+      code: k.code,
+      name: k.name,
+      chineseName: k.chineseName,
+      capital: k.capital,
+      region: k.region,
+    })),
+    config: {
+      mapSelector: ".korea-map",
+      shapeSelector: ".korea-shape",
+      capitalLabel: "行政中心",
+      codeLabel: "代碼",
+      emptyTitle: "韓國 17 個一級行政區",
+      emptyHint: "將滑鼠停在地圖上或點擊任一行政區，即可顯示名稱與詳細資料。",
+    },
+  },
+  brazil: {
+    heading: "行政區劃地圖",
+    intro: "將滑鼠停在或點擊地圖上的州或聯邦特區，即可顯示名稱、首府與所屬地理大區。",
+    mapNote: "右下方虛線框為巴西利亞所在的聯邦特區（Distrito Federal）放大插圖。",
+    mapCredit: "地圖輪廓依巴西地理與統計局（IBGE）聯邦單位邊界資料繪製。",
+    quizPath: "/quiz/brazil/",
+    quizLabel: "前往巴西 27 州與聯邦特區測驗",
+    totalLabel: "27 個聯邦單位",
+    items: brazilStates.map((b) => ({
+      code: b.code,
+      name: b.name,
+      chineseName: b.chineseName,
+      capital: b.capital,
+      region: b.region,
+    })),
+    config: {
+      mapSelector: ".brazil-map",
+      shapeSelector: ".brazil-shape",
+      capitalLabel: "首府",
+      codeLabel: "代碼",
+      emptyTitle: "巴西 27 個聯邦單位",
+      emptyHint: "將滑鼠停在地圖上或點擊任一州或聯邦特區，即可顯示名稱與詳細資料。",
+    },
+  },
+  canada: {
+    heading: "行政區劃地圖",
+    intro: "將滑鼠停在或點擊地圖上的省或地區，即可顯示名稱、首府與所屬地理分區。",
+    mapNote: "右下方虛線框為愛德華王子島省（PEI）放大插圖。",
+    mapCredit: "地圖輪廓依加拿大聯邦一級行政區邊界資料繪製。",
+    quizPath: "/quiz/canada/",
+    quizLabel: "前往加拿大 13 省區測驗",
+    totalLabel: "10 省與 3 地區",
+    items: canadaRegions.map((c) => ({
+      code: c.code,
+      name: c.name,
+      chineseName: c.chineseName,
+      capital: c.capital,
+      region: c.region,
+    })),
+    config: {
+      mapSelector: ".canada-map",
+      shapeSelector: ".canada-shape",
+      capitalLabel: "首府",
+      codeLabel: "代碼",
+      emptyTitle: "加拿大 13 個省與地區",
+      emptyHint: "將滑鼠停在地圖上或點擊任一省或地區，即可顯示名稱與詳細資料。",
+    },
+  },
+  "south-africa": {
+    heading: "行政區劃地圖",
+    intro: "將滑鼠停在或點擊地圖上的省分，即可顯示省名、省會與所屬地理分區。",
+    mapNote: "涵蓋南非全部 9 個省分；東部內陸空缺區域為內陸鄰國賴索托。",
+    mapCredit: "地圖輪廓依南非省級行政區邊界資料繪製。",
+    quizPath: "/quiz/south-africa/",
+    quizLabel: "前往南非 9 省測驗",
+    totalLabel: "9 個省分",
+    items: southAfricaProvinces.map((p) => ({
+      code: p.code,
+      name: p.name,
+      chineseName: p.chineseName,
+      capital: p.capital,
+      region: p.region,
+    })),
+    config: {
+      mapSelector: ".south-africa-map",
+      shapeSelector: ".south-africa-shape",
+      capitalLabel: "省會",
+      codeLabel: "代碼",
+      emptyTitle: "南非 9 個省分",
+      emptyHint: "將滑鼠停在地圖上或點擊任一省分，即可顯示名稱與詳細資料。",
+    },
+  },
+  asia: {
+    heading: "行政區劃地圖",
+    intro: "將滑鼠停在或點擊地圖上的國家與地區，即可顯示國名、首都與所屬亞洲地理分區。",
+    mapNote: "涵蓋東亞、東南亞、南亞、中亞與西亞共 49 個國家與地區；左下角附有「黎凡特放大」與「波斯灣放大」插圖。",
+    mapCredit: "地圖輪廓採用 Natural Earth / world-atlas（Public Domain）世界國家邊界資料繪製。",
+    quizPath: "/quiz/asia/",
+    quizLabel: "前往亞洲國家地圖測驗",
+    totalLabel: "49 國與地區",
+    items: asiaCountries.map((c) => ({
+      code: c.code,
+      name: c.name,
+      chineseName: c.chineseName,
+      capital: c.capital,
+      region: c.region,
+    })),
+    config: {
+      mapSelector: ".asia-map",
+      shapeSelector: ".asia-shape",
+      capitalLabel: "首都／行政中心",
+      codeLabel: "代碼",
+      emptyTitle: "亞洲 49 個國家與地區",
+      emptyHint: "將滑鼠停在地圖上或點擊任一國家或地區，即可顯示名稱與詳細資料。",
+    },
+  },
+  africa: {
+    heading: "行政區劃地圖",
+    intro: "將滑鼠停在或點擊地圖上的非洲國家，即可顯示國名、首都與所屬地理分區。",
+    mapNote: "涵蓋非洲全部 54 個聯合國會員國；大西洋與印度洋島國已加上圓點以便點選。",
+    mapCredit: "地圖輪廓採用 Natural Earth / world-atlas（Public Domain）世界國家邊界資料繪製。",
+    quizPath: "/quiz/africa/",
+    quizLabel: "前往非洲國家地圖測驗",
+    totalLabel: "54 國",
+    items: africaCountries.map((c) => ({
+      code: c.code,
+      name: c.name,
+      chineseName: c.chineseName,
+      capital: c.capital,
+      region: c.region,
+    })),
+    config: {
+      mapSelector: ".africa-map",
+      shapeSelector: ".africa-shape",
+      capitalLabel: "首都",
+      codeLabel: "代碼",
+      emptyTitle: "非洲 54 個主權國家",
+      emptyHint: "將滑鼠停在地圖上或點擊任一國家，即可顯示名稱與詳細資料。",
+    },
+  },
+  "north-america": {
+    heading: "行政區劃地圖",
+    intro: "將滑鼠停在或點擊地圖上的國家，即可顯示國名、首都與所屬地理分區。",
+    mapNote: "涵蓋北美洲、中美洲地峽與主要加勒比海 16 個國家（東加勒比海部分迷你島國未單獨標示）。",
+    mapCredit: "地圖輪廓採用 Natural Earth / world-atlas（Public Domain）世界國家邊界資料繪製。",
+    quizPath: "/quiz/north-america/",
+    quizLabel: "前往北美洲國家地圖測驗",
+    totalLabel: "16 國",
+    items: northAmericaCountries.map((c) => ({
+      code: c.code,
+      name: c.name,
+      chineseName: c.chineseName,
+      capital: c.capital,
+      region: c.region,
+    })),
+    config: {
+      mapSelector: ".north-america-map",
+      shapeSelector: ".north-america-shape",
+      capitalLabel: "首都",
+      codeLabel: "代碼",
+      emptyTitle: "北美洲 16 個國家",
+      emptyHint: "將滑鼠停在地圖上或點擊任一國家，即可顯示名稱與詳細資料。",
+    },
+  },
+  "south-america": {
+    heading: "行政區劃地圖",
+    intro: "將滑鼠停在或點擊地圖上的南美洲國家，即可顯示國名、首都與所屬地理分區。",
+    mapNote: "涵蓋南美洲全部 12 個主權國家；法屬圭亞那與福克蘭群島等屬地以灰色背景顯示。",
+    mapCredit: "地圖輪廓採用 Natural Earth / world-atlas（Public Domain）世界國家邊界資料繪製。",
+    quizPath: "/quiz/south-america/",
+    quizLabel: "前往南美洲國家地圖測驗",
+    totalLabel: "12 國",
+    items: southAmericaCountries.map((c) => ({
+      code: c.code,
+      name: c.name,
+      chineseName: c.chineseName,
+      capital: c.capital,
+      region: c.region,
+    })),
+    config: {
+      mapSelector: ".south-america-map",
+      shapeSelector: ".south-america-shape",
+      capitalLabel: "首都",
+      codeLabel: "代碼",
+      emptyTitle: "南美洲 12 個主權國家",
+      emptyHint: "將滑鼠停在地圖上或點擊任一國家，即可顯示名稱與詳細資料。",
+    },
+  },
+  europe: {
+    heading: "行政區劃地圖",
+    intro: "將滑鼠停在或點擊地圖上的歐洲國家，即可顯示國名、首都與所屬地理分區。",
+    mapNote: "涵蓋歐洲 39 個主權國家；地中海島國馬爾他已標示圓點（微型城市國家未單獨納入，土耳其與高加索三國收錄於亞洲地圖）。",
+    mapCredit: "地圖輪廓採用 Natural Earth / world-atlas（Public Domain）世界國家邊界資料繪製。",
+    quizPath: "/quiz/europe/",
+    quizLabel: "前往歐洲國家地圖測驗",
+    totalLabel: "39 國",
+    items: europeCountries.map((c) => ({
+      code: c.code,
+      name: c.name,
+      chineseName: c.chineseName,
+      capital: c.capital,
+      region: c.region,
+    })),
+    config: {
+      mapSelector: ".europe-map",
+      shapeSelector: ".europe-shape",
+      capitalLabel: "首都",
+      codeLabel: "代碼",
+      emptyTitle: "歐洲 39 個主權國家",
+      emptyHint: "將滑鼠停在地圖上或點擊任一國家，即可顯示名稱與詳細資料。",
+    },
+  },
+  oceania: {
+    heading: "行政區劃地圖",
+    intro: "將滑鼠停在或點擊地圖上的大洋洲國家，即可顯示國名、首都與所屬島群分區。",
+    mapNote: "涵蓋澳大利亞、紐西蘭及三大島群全部 14 個聯合國會員國；太平洋島國已加上圓點標記。",
+    mapCredit: "地圖輪廓採用 Natural Earth / world-atlas（Public Domain）世界國家邊界資料繪製。",
+    quizPath: "/quiz/oceania/",
+    quizLabel: "前往大洋洲國家地圖測驗",
+    totalLabel: "14 國",
+    items: oceaniaCountries.map((c) => ({
+      code: c.code,
+      name: c.name,
+      chineseName: c.chineseName,
+      capital: c.capital,
+      region: c.region,
+    })),
+    config: {
+      mapSelector: ".oceania-map",
+      shapeSelector: ".oceania-shape",
+      capitalLabel: "首都／行政中心",
+      codeLabel: "代碼",
+      emptyTitle: "大洋洲 14 個主權國家",
+      emptyHint: "將滑鼠停在地圖上或點擊任一國家，即可顯示名稱與詳細資料。",
+    },
+  },
+};
+
+const spec = specs[slug];
+---
+
+{
+  spec && (
+    <section
+      class="country-atlas"
+      data-country-atlas
+      data-atlas-config={JSON.stringify(spec.config)}
+      aria-labelledby="country-atlas-heading"
+    >
+      <script type="application/json" data-atlas-items set:html={JSON.stringify(spec.items)} />
+
+      <div class="country-atlas-header">
+        <div>
+          <h2 id="country-atlas-heading">{spec.heading}</h2>
+          <p class="section-intro">{spec.intro}</p>
+        </div>
+        <span class="country-atlas-total">{spec.totalLabel}</span>
+      </div>
+
+      <div class="country-atlas-layout">
+        <div class="country-atlas-map-wrap" data-atlas-map-wrap>
+          {slug === "taiwan" && <TaiwanMap />}
+          {slug === "japan" && <JapanMap />}
+          {slug === "united-kingdom" && <UkMap />}
+          {slug === "united-states" && <UsMap />}
+          {slug === "australia" && <AustraliaMap />}
+          {slug === "south-korea" && <KoreaMap />}
+          {slug === "brazil" && <BrazilMap />}
+          {slug === "canada" && <CanadaMap />}
+          {slug === "south-africa" && <SouthAfricaMap />}
+          {slug === "asia" && <AsiaMap />}
+          {slug === "africa" && <AfricaMap />}
+          {slug === "north-america" && <NorthAmericaMap />}
+          {slug === "south-america" && <SouthAmericaMap />}
+          {slug === "europe" && <EuropeMap />}
+          {slug === "oceania" && <OceaniaMap />}
+
+          <div class="country-atlas-tooltip" data-atlas-tooltip role="status" aria-live="polite" hidden>
+            <strong data-atlas-tooltip-zh></strong>
+            <span data-atlas-tooltip-en></span>
+          </div>
+
+          <p class="map-note">{spec.mapNote}</p>
+          <p class="map-credit">{spec.mapCredit}</p>
+        </div>
+
+        <aside class="country-atlas-panel" aria-label="行政區名稱資訊">
+          <p class="country-atlas-status" data-atlas-status>探索模式</p>
+          <h3 class="country-atlas-name-zh" data-atlas-name-zh>{spec.config.emptyTitle}</h3>
+          <p class="country-atlas-name-en" data-atlas-name-en hidden></p>
+
+          <p class="country-atlas-hint" data-atlas-hint>{spec.config.emptyHint}</p>
+
+          <dl class="country-atlas-facts" data-atlas-facts hidden>
+            <div>
+              <dt>{spec.config.capitalLabel}</dt>
+              <dd data-atlas-capital></dd>
+            </div>
+            <div>
+              <dt>地理分區</dt>
+              <dd data-atlas-region></dd>
+            </div>
+            <div>
+              <dt>{spec.config.codeLabel}</dt>
+              <dd data-atlas-code></dd>
+            </div>
+          </dl>
+
+          <div class="country-atlas-actions">
+            {slug === "united-states" && (
+              <a class="country-atlas-link" data-atlas-article-link href={sitePath("/states/")} hidden>
+                查看州別詳細介紹
+              </a>
+            )}
+            <button class="quiz-button quiz-button-secondary country-atlas-clear" data-atlas-clear type="button" hidden>
+              清除選取
+            </button>
+            <a class="country-atlas-quiz-link" href={sitePath(spec.quizPath)}>
+              {spec.quizLabel} →
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  )
+}
+
+<script>
+  import { initAllCountryAtlases } from "../scripts/country-atlas";
+
+  initAllCountryAtlases();
+</script>

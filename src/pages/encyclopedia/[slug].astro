@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from "astro:content";
 import MainLayout from "../../layouts/MainLayout.astro";
+import CountryAtlas from "../../components/CountryAtlas.astro";
 import { sitePath } from "../../scripts/site-path";
 import {
   encyclopediaItems,
@@ -49,7 +50,7 @@ const kickerLabel = `${item.category} · ${item.region}`;
 
 <MainLayout
   title={`${item.chineseName}（${item.name}） - 地理百科`}
-  description={item.description || `${item.chineseName}的地理位置、重要事實、地理特徵與文化介紹。`}
+  description={item.description || `${item.chineseName}的地理位置、地理小知識、地理特徵與文化介紹。`}
 >
   <article class="state-article">
     <p class="state-kicker">{kickerLabel}</p>
@@ -83,6 +84,7 @@ const kickerLabel = `${item.category} · ${item.region}`;
         )
       }
     </dl>
+    <CountryAtlas slug={item.slug} />
     {
       Content ? (
         <div class="state-body">

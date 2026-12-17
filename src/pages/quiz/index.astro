@@ -3,7 +3,7 @@ import MainLayout from "../../layouts/MainLayout.astro";
 import CategoryCard from "../../components/CategoryCard.astro";
 import { sitePath } from "../../scripts/site-path";
 
-const quizCategories = [
+const countryQuizCategories = [
   {
     title: "臺灣縣市地圖測驗",
     description: "挑戰全臺 22 縣市（含 6 直轄市、3 市、13 縣，含澎湖、金門、馬祖連江），在無標記地圖上點出正確位置，測試你對臺灣地理位置的熟悉度。",
@@ -17,8 +17,14 @@ const quizCategories = [
     linkLabel: "開始日本測驗",
   },
   {
-    title: "英國構成國與郡區地圖測驗",
-    description: "挑戰英國 40 個構成國與傳統郡區（蘇格蘭、威爾斯、北愛爾蘭、大倫敦與英格蘭 36 郡），在無標記地圖上找出正確位置。",
+    title: "韓國 17 道市地圖測驗",
+    description: "挑戰韓國全境 17 個一級行政區（1 特別市、6 廣域市、1 特別自治市與 9 個道／特別自治道），在無標記地圖上點出正確位置。",
+    href: sitePath("/quiz/korea/"),
+    linkLabel: "開始韓國測驗",
+  },
+  {
+    title: "英國各郡區地圖測驗",
+    description: "挑戰全英國 89 個傳統郡與行政區（英格蘭 37 區、蘇格蘭 33 郡、威爾斯 13 郡及北愛爾蘭 6 郡），在無標記地圖上找出正確位置。",
     href: sitePath("/quiz/uk/"),
     linkLabel: "開始英國測驗",
   },
@@ -28,32 +34,121 @@ const quizCategories = [
     href: sitePath("/quiz/us/"),
     linkLabel: "開始美國測驗",
   },
+  {
+    title: "加拿大 13 省區地圖測驗",
+    description: "挑戰加拿大全境 10 個省與 3 個地區（含愛德華王子島放大框），在無標記地圖上點出正確位置。",
+    href: sitePath("/quiz/canada/"),
+    linkLabel: "開始加拿大測驗",
+  },
+  {
+    title: "巴西 27 州與聯邦特區地圖測驗",
+    description: "挑戰巴西全境 26 個州與 1 個聯邦特區（含巴西利亞聯邦特區放大框），在無標記地圖上點出正確位置。",
+    href: sitePath("/quiz/brazil/"),
+    linkLabel: "開始巴西測驗",
+  },
+  {
+    title: "南非 9 省地圖測驗",
+    description: "挑戰南非全部 9 個省分（涵蓋開普地區、中部高原、北部地區與東部沿海），在無標記地圖上點出正確位置。",
+    href: sitePath("/quiz/south-africa/"),
+    linkLabel: "開始南非測驗",
+  },
+  {
+    title: "澳大利亞州與領地地圖測驗",
+    description: "挑戰澳大利亞 6 個州與 2 個大陸領地（含澳洲首都領地插圖），在無標記地圖上點出正確位置。",
+    href: sitePath("/quiz/australia/"),
+    linkLabel: "開始澳洲測驗",
+  },
+];
+
+const continentQuizCategories = [
+  {
+    title: "亞洲國家地圖測驗",
+    description: "挑戰亞洲 49 個國家與地區（東亞、東南亞、南亞、中亞與西亞，含黎凡特與波斯灣放大框），在無標記地圖上找出正確位置。",
+    href: sitePath("/quiz/asia/"),
+    linkLabel: "開始亞洲測驗",
+  },
+  {
+    title: "非洲國家地圖測驗",
+    description: "挑戰非洲全部 54 個主權國家（涵蓋北非、西非、中非、東非與南部非洲及印度洋、大西洋島國），在無標記地圖上找出正確位置。",
+    href: sitePath("/quiz/africa/"),
+    linkLabel: "開始非洲測驗",
+  },
+  {
+    title: "北美洲國家地圖測驗",
+    description: "挑戰北美洲 16 個國家（涵蓋北美北部、中美洲地峽與主要加勒比海國家），在無標記地圖上找出正確位置。",
+    href: sitePath("/quiz/north-america/"),
+    linkLabel: "開始北美洲測驗",
+  },
+  {
+    title: "南美洲國家地圖測驗",
+    description: "挑戰南美洲全部 12 個主權國家（涵蓋安第斯與西北部、圭亞那與東部及南錐地區），在無標記地圖上找出正確位置。",
+    href: sitePath("/quiz/south-america/"),
+    linkLabel: "開始南美洲測驗",
+  },
+  {
+    title: "歐洲國家地圖測驗",
+    description: "挑戰歐洲 39 個主權國家（涵蓋北歐、西歐、南歐與中東歐各國），在無標記地圖上找出正確位置。",
+    href: sitePath("/quiz/europe/"),
+    linkLabel: "開始歐洲測驗",
+  },
+  {
+    title: "大洋洲國家地圖測驗",
+    description: "挑戰大洋洲全部 14 個主權國家（涵蓋澳大利亞、紐西蘭及美拉尼西亞、密克羅尼西亞與玻里尼西亞各國）。",
+    href: sitePath("/quiz/oceania/"),
+    linkLabel: "開始大洋洲測驗",
+  },
 ];
 ---
 
 <MainLayout
   title="互動測驗"
-  description="GeoWiki 互動地理測驗：挑戰臺灣 22 縣市、日本 47 都道府縣、英國 40 地區與郡區及美國 50 州地圖識別。"
+  description="GeoWiki 互動地理測驗：涵蓋各國一級行政區地圖測驗，以及亞洲、非洲、北美洲、南美洲、歐洲與大洋洲六大洲國家地圖挑戰。"
 >
   <section class="hero">
     <h1>互動測驗</h1>
     <p class="lead">Interactive Geography Challenges</p>
     <p>
-      透過無標記的地圖進行互動測驗，在探索中加深對各國行政區劃、地形與地理位置的記憶。請選擇想挑戰的地圖測驗：
+      透過無標記的地圖進行互動測驗，從各國一級行政區到世界各大洲的國家版圖，在探索中加深地理記憶。請選擇想挑戰的地圖測驗：
     </p>
   </section>
 
-  <div class="card-grid" style="margin-top: var(--space-xl);">
-    {
-      quizCategories.map((item) => (
-        <CategoryCard
-          title={item.title}
-          description={item.description}
-          href={item.href}
-          linkLabel={item.linkLabel}
-          heading="h2"
-        />
-      ))
-    }
-  </div>
+  <section class="home-section" aria-labelledby="quiz-countries-heading">
+    <div class="home-subsection-header">
+      <h2 id="quiz-countries-heading">各國行政區地圖測驗</h2>
+      <span class="home-subsection-count">共 {countryQuizCategories.length} 項</span>
+    </div>
+    <div class="card-grid">
+      {
+        countryQuizCategories.map((item) => (
+          <CategoryCard
+            title={item.title}
+            description={item.description}
+            href={item.href}
+            linkLabel={item.linkLabel}
+            heading="h3"
+          />
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="home-section" aria-labelledby="quiz-continents-heading">
+    <div class="home-subsection-header">
+      <h2 id="quiz-continents-heading">各大洲國家地圖測驗（南極洲除外）</h2>
+      <span class="home-subsection-count">共 {continentQuizCategories.length} 大洲</span>
+    </div>
+    <div class="card-grid">
+      {
+        continentQuizCategories.map((item) => (
+          <CategoryCard
+            title={item.title}
+            description={item.description}
+            href={item.href}
+            linkLabel={item.linkLabel}
+            heading="h3"
+          />
+        ))
+      }
+    </div>
+  </section>
 </MainLayout>

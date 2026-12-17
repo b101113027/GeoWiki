@@ -1,0 +1,377 @@
+---
+import MainLayout from "../layouts/MainLayout.astro";
+import CategoryCard from "../components/CategoryCard.astro";
+import WorldGlobe from "../components/WorldGlobe.astro";
+import { sitePath } from "../scripts/site-path";
+
+// 1. 世界地理探索（以國家分類介紹）
+const countryExploration = [
+  {
+    title: "臺灣（Taiwan）",
+    description: "位於東亞的島嶼，西隔臺灣海峽與歐亞大陸相望，東臨太平洋，高山縱貫且生態極為豐富。",
+    href: sitePath("/encyclopedia/taiwan/"),
+    linkLabel: "閱讀臺灣地理",
+  },
+  {
+    title: "日本（Japan）",
+    description: "位於東亞的群島國家，涵蓋四大主島與 47 都道府縣，位處板塊交會處，擁有富士山、火山溫泉與四季分明的季風氣候。",
+    href: sitePath("/encyclopedia/japan/"),
+    linkLabel: "閱讀日本地理",
+  },
+  {
+    title: "韓國（South Korea）",
+    description: "位於朝鮮半島南半部的東亞國家，三面環海且地勢東高西低，全國劃分為 17 個特別市、廣域市與道。",
+    href: sitePath("/encyclopedia/south-korea/"),
+    linkLabel: "閱讀韓國地理",
+  },
+  {
+    title: "英國（United Kingdom）",
+    description: "位於歐洲西北外海的島嶼國家，由英格蘭、蘇格蘭、威爾斯與北愛爾蘭組成，地形呈西北高東南低且氣候溫和濕潤。",
+    href: sitePath("/encyclopedia/united-kingdom/"),
+    linkLabel: "閱讀英國地理",
+  },
+  {
+    title: "美國（United States）",
+    description: "橫跨北美大陸的聯邦制國家，包含本土 48 州以及阿拉斯加與夏威夷，探索 50 州的地理特徵與首府。",
+    href: sitePath("/states/"),
+    linkLabel: "探索美國 50 州",
+  },
+  {
+    title: "加拿大（Canada）",
+    description: "全球總面積第二大的國家，橫跨北美洲北部並三面環海，全國劃分為 10 個省與 3 個地區。",
+    href: sitePath("/encyclopedia/canada/"),
+    linkLabel: "閱讀加拿大地理",
+  },
+  {
+    title: "巴西（Brazil）",
+    description: "南美洲面積與人口最大的聯邦制國家，涵蓋亞馬遜盆地與巴西高原，全國劃分為 26 個州與 1 個聯邦特區。",
+    href: sitePath("/encyclopedia/brazil/"),
+    linkLabel: "閱讀巴西地理",
+  },
+  {
+    title: "南非（South Africa）",
+    description: "位於非洲最南端、同時瀕臨印度洋與大西洋的國家，採行三首都制度，全國劃分為 9 個省。",
+    href: sitePath("/encyclopedia/south-africa/"),
+    linkLabel: "閱讀南非地理",
+  },
+  {
+    title: "澳大利亞（Australia）",
+    description: "獨佔澳洲大陸的南半球島嶼國家，由 6 個州與 2 個大陸領地組成，涵蓋大分水嶺、大堡礁與廣闊的內陸高原。",
+    href: sitePath("/encyclopedia/australia/"),
+    linkLabel: "閱讀澳洲地理",
+  },
+];
+
+// 1b. 世界地理探索 — 各大洲
+const continentExploration = [
+  {
+    title: "亞洲（Asia）",
+    description: "面積約 4,458 萬平方公里、人口約 48 億人，是地球面積最大與人口最多的大洲，擁有青藏高原與珠穆朗瑪峰。",
+    href: sitePath("/encyclopedia/asia/"),
+    linkLabel: "閱讀亞洲地理",
+  },
+  {
+    title: "非洲（Africa）",
+    description: "面積約 3,037 萬平方公里、橫跨赤道南北兩側，涵蓋撒哈拉沙漠、尼羅河流域與東非大裂谷。",
+    href: sitePath("/encyclopedia/africa/"),
+    linkLabel: "閱讀非洲地理",
+  },
+  {
+    title: "北美洲（North America）",
+    description: "面積約 2,471 萬平方公里，涵蓋加拿大、美國、墨西哥與加勒比群島，擁有落磯山脈與北美五大湖。",
+    href: sitePath("/encyclopedia/north-america/"),
+    linkLabel: "閱讀北美洲地理",
+  },
+  {
+    title: "南美洲（South America）",
+    description: "面積約 1,784 萬平方公里，西側綿延安第斯山脈，中部與東部涵蓋亞馬遜雨林流域與巴西高原。",
+    href: sitePath("/encyclopedia/south-america/"),
+    linkLabel: "閱讀南美洲地理",
+  },
+  {
+    title: "南極洲（Antarctica）",
+    description: "面積約 1,420 萬平方公里，環繞南極點分布並逾 98% 覆蓋冰蓋，為國際科學研究專用極地大陸。",
+    href: sitePath("/encyclopedia/antarctica/"),
+    linkLabel: "閱讀南極洲地理",
+  },
+  {
+    title: "歐洲（Europe）",
+    description: "面積約 1,018 萬平方公里，位於歐亞大陸西端且海岸線極為曲折，擁有多座半島、阿爾卑斯山脈與廣闊平原。",
+    href: sitePath("/encyclopedia/europe/"),
+    linkLabel: "閱讀歐洲地理",
+  },
+  {
+    title: "大洋洲（Oceania）",
+    description: "面積約 853 萬平方公里，涵蓋澳大利亞大陸、紐西蘭、巴布亞新幾內亞與太平洋三大島群。",
+    href: sitePath("/encyclopedia/oceania/"),
+    linkLabel: "閱讀大洋洲地理",
+  },
+];
+
+// 2. 互動測驗（規則與 50 州挑戰相同）
+const countryQuizzes = [
+  {
+    title: "臺灣縣市地圖測驗",
+    description: "挑戰全臺 22 縣市（含 6 直轄市、3 市、13 縣，含澎湖、金門、馬祖連江），在無標記地圖上點出正確位置。",
+    href: sitePath("/quiz/taiwan/"),
+    linkLabel: "開始臺灣挑戰",
+  },
+  {
+    title: "日本 47 都道府縣地圖測驗",
+    description: "挑戰全日本 47 個都道府縣（1 都、1 道、2 府、43 縣），在無標記的日本列島地圖上點出正確位置。",
+    href: sitePath("/quiz/japan/"),
+    linkLabel: "開始日本挑戰",
+  },
+  {
+    title: "韓國 17 道市地圖測驗",
+    description: "挑戰韓國全境 17 個一級行政區（1 特別市、6 廣域市、1 特別自治市與 9 個道／特別自治道），在無標記地圖上點出正確位置。",
+    href: sitePath("/quiz/korea/"),
+    linkLabel: "開始韓國挑戰",
+  },
+  {
+    title: "英國各郡區地圖測驗",
+    description: "挑戰全英國 89 個傳統郡與行政區（英格蘭 37 區、蘇格蘭 33 郡、威爾斯 13 郡及北愛爾蘭 6 郡）位置識別。",
+    href: sitePath("/quiz/uk/"),
+    linkLabel: "開始英國挑戰",
+  },
+  {
+    title: "美國 50 州挑戰",
+    description: "在沒有標記州名的美國地圖上找出指定的州。規則相同，點錯要持續尋找，考驗 50 州輪廓與位置識別。",
+    href: sitePath("/quiz/us/"),
+    linkLabel: "開始美國挑戰",
+  },
+  {
+    title: "加拿大 13 省區地圖測驗",
+    description: "挑戰加拿大全境 10 個省與 3 個地區（含愛德華王子島放大框），在無標記地圖上點出正確位置。",
+    href: sitePath("/quiz/canada/"),
+    linkLabel: "開始加拿大挑戰",
+  },
+  {
+    title: "巴西 27 州與聯邦特區地圖測驗",
+    description: "挑戰巴西全境 26 個州與 1 個聯邦特區（含聯邦特區放大框），在無標記地圖上點出正確位置。",
+    href: sitePath("/quiz/brazil/"),
+    linkLabel: "開始巴西挑戰",
+  },
+  {
+    title: "南非 9 省地圖測驗",
+    description: "挑戰南非全部 9 個省分（含開普地區、中部高地與東部沿海），在無標記地圖上點出正確位置。",
+    href: sitePath("/quiz/south-africa/"),
+    linkLabel: "開始南非挑戰",
+  },
+  {
+    title: "澳大利亞州與領地地圖測驗",
+    description: "挑戰澳大利亞 6 個州與 2 個大陸領地（含澳洲首都領地插圖），在無標記地圖上點出正確位置。",
+    href: sitePath("/quiz/australia/"),
+    linkLabel: "開始澳洲挑戰",
+  },
+];
+
+const continentQuizzes = [
+  {
+    title: "亞洲國家地圖測驗",
+    description: "挑戰亞洲 49 個國家與地區（含東亞、東南亞、南亞、中亞與西亞，附黎凡特與波斯灣放大框）。",
+    href: sitePath("/quiz/asia/"),
+    linkLabel: "開始亞洲挑戰",
+  },
+  {
+    title: "非洲國家地圖測驗",
+    description: "挑戰非洲全部 54 個主權國家（涵蓋五大分區與大西洋、印度洋島國），測試非洲版圖記憶。",
+    href: sitePath("/quiz/africa/"),
+    linkLabel: "開始非洲挑戰",
+  },
+  {
+    title: "北美洲國家地圖測驗",
+    description: "挑戰北美洲 16 個國家（涵蓋北美北部、中美洲地峽與加勒比海主要國家）。",
+    href: sitePath("/quiz/north-america/"),
+    linkLabel: "開始北美洲挑戰",
+  },
+  {
+    title: "南美洲國家地圖測驗",
+    description: "挑戰南美洲全部 12 個主權國家（涵蓋安第斯地區、亞馬遜與圭亞那地區及南錐地區）。",
+    href: sitePath("/quiz/south-america/"),
+    linkLabel: "開始南美洲挑戰",
+  },
+  {
+    title: "歐洲國家地圖測驗",
+    description: "挑戰歐洲 39 個主權國家（涵蓋北歐、西歐、南歐與中東歐各國），在無標記地圖上點出正確位置。",
+    href: sitePath("/quiz/europe/"),
+    linkLabel: "開始歐洲挑戰",
+  },
+  {
+    title: "大洋洲國家地圖測驗",
+    description: "挑戰大洋洲全部 14 個主權國家（涵蓋澳大利亞、紐西蘭與太平洋三大島群各國）。",
+    href: sitePath("/quiz/oceania/"),
+    linkLabel: "開始大洋洲挑戰",
+  },
+];
+
+// 3. 精選百科文章（內容不與世界地理探索重疊）
+const featuredArticles = [
+  {
+    title: "七大洲",
+    description: "地球陸地通常分為亞洲、非洲、北美洲、南美洲、南極洲、歐洲與大洋洲。",
+    href: sitePath("/encyclopedia/seven-continents/"),
+    linkLabel: "閱讀文章",
+  },
+  {
+    title: "五大洋",
+    description: "太平洋、大西洋、印度洋、南冰洋與北冰洋連接世界各地的陸地。",
+    href: sitePath("/encyclopedia/five-oceans/"),
+    linkLabel: "閱讀文章",
+  },
+  {
+    title: "赤道",
+    description: "赤道是緯度 0 度的緯線，把地球分為南半球與北半球。",
+    href: sitePath("/encyclopedia/equator/"),
+    linkLabel: "閱讀文章",
+  },
+  {
+    title: "本初子午線",
+    description: "本初子午線是經度 0 度的基準，通過英國格林威治。",
+    href: sitePath("/encyclopedia/prime-meridian/"),
+    linkLabel: "閱讀文章",
+  },
+  {
+    title: "喜馬拉雅山脈",
+    description: "喜馬拉雅山脈位於亞洲，是世界海拔最高的山脈。",
+    href: sitePath("/encyclopedia/himalayas/"),
+    linkLabel: "閱讀文章",
+  },
+  {
+    title: "尼羅河",
+    description: "世界最長的河流之一，流經非洲東北部多個國家，孕育了古埃及文明。",
+    href: sitePath("/encyclopedia/nile-river/"),
+    linkLabel: "閱讀文章",
+  },
+];
+---
+
+<MainLayout
+  title="GeoWiki"
+  description="GeoWiki 是互動式地理百科，用文章、地圖與測驗探索世界與各國地理知識。"
+>
+  <WorldGlobe />
+
+  <!-- 1. 世界地理探索（國家與洲兩大類別） -->
+  <section class="home-section" aria-labelledby="world-exploration-title">
+    <div class="section-header">
+      <h2 id="world-exploration-title">世界地理探索</h2>
+      <p class="section-intro">
+        分為「國家」與「洲」兩個類別，深入探索個別國家的地理位置與行政分區，並認識地球各大洲的自然地貌與人文特色。
+      </p>
+    </div>
+
+    <div class="home-subsection" aria-labelledby="exploration-countries-title">
+      <div class="home-subsection-header">
+        <h3 id="exploration-countries-title">國家</h3>
+        <span class="home-subsection-count">共 {countryExploration.length} 國</span>
+      </div>
+      <div class="card-grid">
+        {
+          countryExploration.map((country) => (
+            <CategoryCard
+              title={country.title}
+              description={country.description}
+              href={country.href}
+              linkLabel={country.linkLabel}
+              heading="h4"
+            />
+          ))
+        }
+      </div>
+    </div>
+
+    <div class="home-subsection" aria-labelledby="exploration-continents-title">
+      <div class="home-subsection-header">
+        <h3 id="exploration-continents-title">洲</h3>
+        <span class="home-subsection-count">共 {continentExploration.length} 大洲</span>
+      </div>
+      <div class="card-grid">
+        {
+          continentExploration.map((continent) => (
+            <CategoryCard
+              title={continent.title}
+              description={continent.description}
+              href={continent.href}
+              linkLabel={continent.linkLabel}
+              heading="h4"
+            />
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. 互動測驗 -->
+  <section class="home-section" aria-labelledby="interactive-quiz-title">
+    <div class="section-header">
+      <h2 id="interactive-quiz-title">互動測驗</h2>
+      <p class="section-intro">
+        在無地名標記的地圖上隨機點選指定區域或國家，點錯需持續嘗試直到選出正確答案，支援鍵盤與滑鼠點擊。
+      </p>
+    </div>
+
+    <div class="home-subsection" aria-labelledby="quiz-countries-title">
+      <div class="home-subsection-header">
+        <h3 id="quiz-countries-title">各國行政區測驗</h3>
+        <span class="home-subsection-count">共 {countryQuizzes.length} 國</span>
+      </div>
+      <div class="card-grid">
+        {
+          countryQuizzes.map((quiz) => (
+            <CategoryCard
+              title={quiz.title}
+              description={quiz.description}
+              href={quiz.href}
+              linkLabel={quiz.linkLabel}
+              heading="h4"
+            />
+          ))
+        }
+      </div>
+    </div>
+
+    <div class="home-subsection" aria-labelledby="quiz-continents-title">
+      <div class="home-subsection-header">
+        <h3 id="quiz-continents-title">各大洲國家測驗</h3>
+        <span class="home-subsection-count">共 {continentQuizzes.length} 大洲</span>
+      </div>
+      <div class="card-grid">
+        {
+          continentQuizzes.map((quiz) => (
+            <CategoryCard
+              title={quiz.title}
+              description={quiz.description}
+              href={quiz.href}
+              linkLabel={quiz.linkLabel}
+              heading="h4"
+            />
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. 精選百科文章 -->
+  <section class="home-section" aria-labelledby="featured-title">
+    <div class="section-header">
+      <h2 id="featured-title">精選百科文章</h2>
+      <p class="section-intro">
+        探索地球重要的自然地理概念、大洲、大洋與指標性地貌特徵（不含國家專題）。
+      </p>
+    </div>
+    <div class="card-grid">
+      {
+        featuredArticles.map((article) => (
+          <CategoryCard
+            title={article.title}
+            description={article.description}
+            href={article.href}
+            linkLabel={article.linkLabel}
+            heading="h3"
+          />
+        ))
+      }
+    </div>
+  </section>
+</MainLayout>

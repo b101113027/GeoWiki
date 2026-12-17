@@ -134,11 +134,11 @@ Route: /quiz/
 Sub-routes:
 - /quiz/taiwan/ (Taiwan Counties Challenge - 22 administrative divisions)
 - /quiz/japan/ (Japan Prefectures Challenge - 47 prefectures)
-- /quiz/uk/ (United Kingdom Nations & Counties Challenge - 40 areas)
+- /quiz/uk/ (United Kingdom Counties Challenge - 89 areas: 37 England, 33 Scotland, 13 Wales, 6 Northern Ireland)
 - /quiz/us/ (US 50 States Challenge)
 
 Content:
-- Interactive map (Taiwan 22 counties/cities, Japan 47 prefectures, UK 40 nations & counties, or US 50 states).
+- Interactive map (Taiwan 22 counties/cities, Japan 47 prefectures, UK 89 counties & areas, or US 50 states).
 - Random region selection.
 - Point and click or keyboard activation.
 - Answer validation and miss feedback.

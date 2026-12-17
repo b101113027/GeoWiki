@@ -1,0 +1,106 @@
+[
+  {
+    "name": "British Columbia",
+    "chineseName": "卑詩省（英屬哥倫比亞省）",
+    "code": "BC",
+    "capital": "維多利亞（Victoria）",
+    "aliases": ["British Columbia", "BC", "卑詩省", "英屬哥倫比亞"],
+    "region": "西岸"
+  },
+  {
+    "name": "Alberta",
+    "chineseName": "亞伯達省",
+    "code": "AB",
+    "capital": "愛德蒙頓（Edmonton）",
+    "aliases": ["Alberta", "AB", "亞伯達"],
+    "region": "草原省分"
+  },
+  {
+    "name": "Saskatchewan",
+    "chineseName": "薩斯喀徹溫省",
+    "code": "SK",
+    "capital": "里賈納（Regina）",
+    "aliases": ["Saskatchewan", "SK", "薩斯喀徹溫"],
+    "region": "草原省分"
+  },
+  {
+    "name": "Manitoba",
+    "chineseName": "曼尼托巴省",
+    "code": "MB",
+    "capital": "溫尼伯（Winnipeg）",
+    "aliases": ["Manitoba", "MB", "曼尼托巴"],
+    "region": "草原省分"
+  },
+  {
+    "name": "Ontario",
+    "chineseName": "安大略省",
+    "code": "ON",
+    "capital": "多倫多（Toronto）",
+    "aliases": ["Ontario", "ON", "安大略"],
+    "region": "中部省分"
+  },
+  {
+    "name": "Quebec",
+    "chineseName": "魁北克省",
+    "code": "QC",
+    "capital": "魁北克市（Québec City）",
+    "aliases": ["Quebec", "Québec", "QC", "魁北克"],
+    "region": "中部省分"
+  },
+  {
+    "name": "New Brunswick",
+    "chineseName": "新布藍茲維省",
+    "code": "NB",
+    "capital": "弗雷德里克頓（Fredericton）",
+    "aliases": ["New Brunswick", "NB", "新布藍茲維"],
+    "region": "大西洋省分"
+  },
+  {
+    "name": "Nova Scotia",
+    "chineseName": "新斯科細亞省",
+    "code": "NS",
+    "capital": "哈利法克斯（Halifax）",
+    "aliases": ["Nova Scotia", "NS", "新斯科細亞"],
+    "region": "大西洋省分"
+  },
+  {
+    "name": "Prince Edward Island",
+    "chineseName": "愛德華王子島省",
+    "code": "PE",
+    "capital": "夏洛特敦（Charlottetown）",
+    "aliases": ["Prince Edward Island", "PE", "PEI", "愛德華王子島"],
+    "region": "大西洋省分"
+  },
+  {
+    "name": "Newfoundland and Labrador",
+    "chineseName": "紐芬蘭與拉布拉多省",
+    "code": "NL",
+    "capital": "聖約翰斯（St. John's）",
+    "aliases": ["Newfoundland and Labrador", "NL", "紐芬蘭與拉布拉多"],
+    "region": "大西洋省分"
+  },
+  {
+    "name": "Yukon",
+    "chineseName": "育空地區",
+    "code": "YT",
+    "capital": "白馬市（Whitehorse）",
+    "aliases": ["Yukon", "YT", "Yukon Territory", "育空"],
+    "region": "北部地區"
+  },
+  {
+    "name": "Northwest Territories",
+    "chineseName": "西北地區",
+    "code": "NT",
+    "capital": "黃刀鎮（Yellowknife）",
+    "aliases": ["Northwest Territories", "NT", "NWT", "西北地區"],
+    "region": "北部地區"
+  },
+  {
+    "name": "Nunavut",
+    "chineseName": "努納福特地區",
+    "code": "NU",
+    "capital": "伊卡盧伊特（Iqaluit）",
+    "aliases": ["Nunavut", "NU", "努納福特"],
+    "region": "北部地區"
+  }
+]

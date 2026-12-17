@@ -1,0 +1,314 @@
+[
+  {
+    "name": "Iceland",
+    "chineseName": "冰島",
+    "code": "IS",
+    "capital": "雷克雅維克（Reykjavík）",
+    "aliases": ["Iceland", "IS", "冰島"],
+    "region": "北歐"
+  },
+  {
+    "name": "Norway",
+    "chineseName": "挪威",
+    "code": "NO",
+    "capital": "奧斯陸（Oslo）",
+    "aliases": ["Norway", "NO", "挪威"],
+    "region": "北歐"
+  },
+  {
+    "name": "Sweden",
+    "chineseName": "瑞典",
+    "code": "SE",
+    "capital": "斯德哥爾摩（Stockholm）",
+    "aliases": ["Sweden", "SE", "瑞典"],
+    "region": "北歐"
+  },
+  {
+    "name": "Finland",
+    "chineseName": "芬蘭",
+    "code": "FI",
+    "capital": "赫爾辛基（Helsinki）",
+    "aliases": ["Finland", "FI", "芬蘭"],
+    "region": "北歐"
+  },
+  {
+    "name": "Denmark",
+    "chineseName": "丹麥",
+    "code": "DK",
+    "capital": "哥本哈根（Copenhagen）",
+    "aliases": ["Denmark", "DK", "丹麥"],
+    "region": "北歐"
+  },
+  {
+    "name": "Estonia",
+    "chineseName": "愛沙尼亞",
+    "code": "EE",
+    "capital": "塔林（Tallinn）",
+    "aliases": ["Estonia", "EE", "愛沙尼亞"],
+    "region": "北歐"
+  },
+  {
+    "name": "Latvia",
+    "chineseName": "拉脫維亞",
+    "code": "LV",
+    "capital": "里加（Riga）",
+    "aliases": ["Latvia", "LV", "拉脫維亞"],
+    "region": "北歐"
+  },
+  {
+    "name": "Lithuania",
+    "chineseName": "立陶宛",
+    "code": "LT",
+    "capital": "維爾紐斯（Vilnius）",
+    "aliases": ["Lithuania", "LT", "立陶宛"],
+    "region": "北歐"
+  },
+  {
+    "name": "Ireland",
+    "chineseName": "愛爾蘭",
+    "code": "IE",
+    "capital": "都柏林（Dublin）",
+    "aliases": ["Ireland", "IE", "愛爾蘭"],
+    "region": "西歐"
+  },
+  {
+    "name": "United Kingdom",
+    "chineseName": "英國",
+    "code": "GB",
+    "capital": "倫敦（London）",
+    "aliases": ["United Kingdom", "UK", "GB", "Britain", "英國"],
+    "region": "西歐"
+  },
+  {
+    "name": "France",
+    "chineseName": "法國",
+    "code": "FR",
+    "capital": "巴黎（Paris）",
+    "aliases": ["France", "FR", "法國"],
+    "region": "西歐"
+  },
+  {
+    "name": "Belgium",
+    "chineseName": "比利時",
+    "code": "BE",
+    "capital": "布魯塞爾（Brussels）",
+    "aliases": ["Belgium", "BE", "比利時"],
+    "region": "西歐"
+  },
+  {
+    "name": "Netherlands",
+    "chineseName": "荷蘭",
+    "code": "NL",
+    "capital": "阿姆斯特丹（Amsterdam）",
+    "aliases": ["Netherlands", "NL", "荷蘭"],
+    "region": "西歐"
+  },
+  {
+    "name": "Luxembourg",
+    "chineseName": "盧森堡",
+    "code": "LU",
+    "capital": "盧森堡市（Luxembourg City）",
+    "aliases": ["Luxembourg", "LU", "盧森堡"],
+    "region": "西歐"
+  },
+  {
+    "name": "Germany",
+    "chineseName": "德國",
+    "code": "DE",
+    "capital": "柏林（Berlin）",
+    "aliases": ["Germany", "DE", "德國"],
+    "region": "西歐"
+  },
+  {
+    "name": "Switzerland",
+    "chineseName": "瑞士",
+    "code": "CH",
+    "capital": "伯恩（Bern，聯邦城市）",
+    "aliases": ["Switzerland", "CH", "瑞士"],
+    "region": "西歐"
+  },
+  {
+    "name": "Austria",
+    "chineseName": "奧地利",
+    "code": "AT",
+    "capital": "維也納（Vienna）",
+    "aliases": ["Austria", "AT", "奧地利"],
+    "region": "西歐"
+  },
+  {
+    "name": "Portugal",
+    "chineseName": "葡萄牙",
+    "code": "PT",
+    "capital": "里斯本（Lisbon）",
+    "aliases": ["Portugal", "PT", "葡萄牙"],
+    "region": "南歐"
+  },
+  {
+    "name": "Spain",
+    "chineseName": "西班牙",
+    "code": "ES",
+    "capital": "馬德里（Madrid）",
+    "aliases": ["Spain", "ES", "西班牙"],
+    "region": "南歐"
+  },
+  {
+    "name": "Italy",
+    "chineseName": "義大利",
+    "code": "IT",
+    "capital": "羅馬（Rome）",
+    "aliases": ["Italy", "IT", "義大利"],
+    "region": "南歐"
+  },
+  {
+    "name": "Malta",
+    "chineseName": "馬爾他",
+    "code": "MT",
+    "capital": "瓦萊塔（Valletta）",
+    "aliases": ["Malta", "MT", "馬爾他"],
+    "region": "南歐"
+  },
+  {
+    "name": "Slovenia",
+    "chineseName": "斯洛維尼亞",
+    "code": "SI",
+    "capital": "盧比安納（Ljubljana）",
+    "aliases": ["Slovenia", "SI", "斯洛維尼亞"],
+    "region": "南歐"
+  },
+  {
+    "name": "Croatia",
+    "chineseName": "克羅埃西亞",
+    "code": "HR",
+    "capital": "薩格勒布（Zagreb）",
+    "aliases": ["Croatia", "HR", "克羅埃西亞"],
+    "region": "南歐"
+  },
+  {
+    "name": "Bosnia and Herzegovina",
+    "chineseName": "波士尼亞與赫塞哥維納",
+    "code": "BA",
+    "capital": "塞拉耶佛（Sarajevo）",
+    "aliases": ["Bosnia and Herzegovina", "BA", "波士尼亞", "波赫"],
+    "region": "南歐"
+  },
+  {
+    "name": "Serbia",
+    "chineseName": "塞爾維亞",
+    "code": "RS",
+    "capital": "貝爾格勒（Belgrade）",
+    "aliases": ["Serbia", "RS", "塞爾維亞"],
+    "region": "南歐"
+  },
+  {
+    "name": "Montenegro",
+    "chineseName": "蒙特內哥羅",
+    "code": "ME",
+    "capital": "波德戈里察（Podgorica）",
+    "aliases": ["Montenegro", "ME", "蒙特內哥羅", "黑山"],
+    "region": "南歐"
+  },
+  {
+    "name": "Albania",
+    "chineseName": "阿爾巴尼亞",
+    "code": "AL",
+    "capital": "地拉那（Tirana）",
+    "aliases": ["Albania", "AL", "阿爾巴尼亞"],
+    "region": "南歐"
+  },
+  {
+    "name": "North Macedonia",
+    "chineseName": "北馬其頓",
+    "code": "MK",
+    "capital": "史高比耶（Skopje）",
+    "aliases": ["North Macedonia", "Macedonia", "MK", "北馬其頓"],
+    "region": "南歐"
+  },
+  {
+    "name": "Greece",
+    "chineseName": "希臘",
+    "code": "GR",
+    "capital": "雅典（Athens）",
+    "aliases": ["Greece", "GR", "希臘"],
+    "region": "南歐"
+  },
+  {
+    "name": "Poland",
+    "chineseName": "波蘭",
+    "code": "PL",
+    "capital": "華沙（Warsaw）",
+    "aliases": ["Poland", "PL", "波蘭"],
+    "region": "中歐與東歐"
+  },
+  {
+    "name": "Czechia",
+    "chineseName": "捷克",
+    "code": "CZ",
+    "capital": "布拉格（Prague）",
+    "aliases": ["Czechia", "Czech Republic", "CZ", "捷克"],
+    "region": "中歐與東歐"
+  },
+  {
+    "name": "Slovakia",
+    "chineseName": "斯洛伐克",
+    "code": "SK",
+    "capital": "布拉提斯拉瓦（Bratislava）",
+    "aliases": ["Slovakia", "SK", "斯洛伐克"],
+    "region": "中歐與東歐"
+  },
+  {
+    "name": "Hungary",
+    "chineseName": "匈牙利",
+    "code": "HU",
+    "capital": "布達佩斯（Budapest）",
+    "aliases": ["Hungary", "HU", "匈牙利"],
+    "region": "中歐與東歐"
+  },
+  {
+    "name": "Romania",
+    "chineseName": "羅馬尼亞",
+    "code": "RO",
+    "capital": "布加勒斯特（Bucharest）",
+    "aliases": ["Romania", "RO", "羅馬尼亞"],
+    "region": "中歐與東歐"
+  },
+  {
+    "name": "Bulgaria",
+    "chineseName": "保加利亞",
+    "code": "BG",
+    "capital": "索菲亞（Sofia）",
+    "aliases": ["Bulgaria", "BG", "保加利亞"],
+    "region": "中歐與東歐"
+  },
+  {
+    "name": "Moldova",
+    "chineseName": "摩爾多瓦",
+    "code": "MD",
+    "capital": "基希訥烏（Chișinău）",
+    "aliases": ["Moldova", "MD", "摩爾多瓦"],
+    "region": "中歐與東歐"
+  },
+  {
+    "name": "Belarus",
+    "chineseName": "白俄羅斯",
+    "code": "BY",
+    "capital": "明斯克（Minsk）",
+    "aliases": ["Belarus", "BY", "白俄羅斯"],
+    "region": "中歐與東歐"
+  },
+  {
+    "name": "Ukraine",
+    "chineseName": "烏克蘭",
+    "code": "UA",
+    "capital": "基輔（Kyiv）",
+    "aliases": ["Ukraine", "UA", "烏克蘭"],
+    "region": "中歐與東歐"
+  },
+  {
+    "name": "Russia",
+    "chineseName": "俄羅斯",
+    "code": "RU",
+    "capital": "莫斯科（Moscow）",
+    "aliases": ["Russia", "Russian Federation", "RU", "俄羅斯"],
+    "region": "中歐與東歐"
+  }
+]

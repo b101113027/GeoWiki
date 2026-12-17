@@ -1,24 +1,537 @@
 [
   {
-    "code": "GB-SCT",
-    "chineseName": "蘇格蘭",
-    "name": "Scotland",
-    "capital": "愛丁堡",
+    "code": "GB-CAI",
+    "chineseName": "凱斯內斯郡",
+    "name": "Caithness",
+    "capital": "威克",
     "region": "蘇格蘭",
     "aliases": [
-      "Scotland",
-      "蘇格蘭"
+      "Caithness",
+      "凱斯內斯"
     ]
   },
   {
-    "code": "GB-WLS",
-    "chineseName": "威爾斯",
-    "name": "Wales",
+    "code": "GB-SUT",
+    "chineseName": "薩瑟蘭郡",
+    "name": "Sutherland",
+    "capital": "多諾赫",
+    "region": "蘇格蘭",
+    "aliases": [
+      "Sutherland",
+      "薩瑟蘭"
+    ]
+  },
+  {
+    "code": "GB-ROC",
+    "chineseName": "羅斯-克羅默蒂郡",
+    "name": "Ross and Cromarty",
+    "capital": "丁沃爾",
+    "region": "蘇格蘭",
+    "aliases": [
+      "Ross and Cromarty",
+      "Ross-shire",
+      "羅斯-克羅默蒂"
+    ]
+  },
+  {
+    "code": "GB-INV",
+    "chineseName": "因弗內斯郡",
+    "name": "Inverness-shire",
+    "capital": "因弗內斯",
+    "region": "蘇格蘭",
+    "aliases": [
+      "Inverness-shire",
+      "Inverness",
+      "因弗內斯"
+    ]
+  },
+  {
+    "code": "GB-NAI",
+    "chineseName": "奈恩郡",
+    "name": "Nairnshire",
+    "capital": "奈恩",
+    "region": "蘇格蘭",
+    "aliases": [
+      "Nairnshire",
+      "Nairn",
+      "奈恩郡"
+    ]
+  },
+  {
+    "code": "GB-MOR",
+    "chineseName": "馬里郡",
+    "name": "Morayshire",
+    "capital": "埃爾金",
+    "region": "蘇格蘭",
+    "aliases": [
+      "Morayshire",
+      "Moray",
+      "Elginshire",
+      "馬里郡"
+    ]
+  },
+  {
+    "code": "GB-BAN",
+    "chineseName": "班夫郡",
+    "name": "Banffshire",
+    "capital": "班夫",
+    "region": "蘇格蘭",
+    "aliases": [
+      "Banffshire",
+      "班夫郡"
+    ]
+  },
+  {
+    "code": "GB-ABD",
+    "chineseName": "亞伯丁郡",
+    "name": "Aberdeenshire",
+    "capital": "亞伯丁",
+    "region": "蘇格蘭",
+    "aliases": [
+      "Aberdeenshire",
+      "亞伯丁"
+    ]
+  },
+  {
+    "code": "GB-KCD",
+    "chineseName": "金卡丁郡",
+    "name": "Kincardineshire",
+    "capital": "斯通黑文",
+    "region": "蘇格蘭",
+    "aliases": [
+      "Kincardineshire",
+      "The Mearns",
+      "金卡丁"
+    ]
+  },
+  {
+    "code": "GB-ANS",
+    "chineseName": "安格斯",
+    "name": "Angus",
+    "capital": "福弗爾",
+    "region": "蘇格蘭",
+    "aliases": [
+      "Angus",
+      "Forfarshire",
+      "安格斯"
+    ]
+  },
+  {
+    "code": "GB-PER",
+    "chineseName": "珀斯郡",
+    "name": "Perthshire",
+    "capital": "珀斯",
+    "region": "蘇格蘭",
+    "aliases": [
+      "Perthshire",
+      "Perth",
+      "珀斯郡"
+    ]
+  },
+  {
+    "code": "GB-ARL",
+    "chineseName": "阿蓋爾郡",
+    "name": "Argyllshire",
+    "capital": "因弗雷里",
+    "region": "蘇格蘭",
+    "aliases": [
+      "Argyllshire",
+      "Argyll",
+      "阿蓋爾"
+    ]
+  },
+  {
+    "code": "GB-FIF",
+    "chineseName": "法夫",
+    "name": "Fife",
+    "capital": "庫珀",
+    "region": "蘇格蘭",
+    "aliases": [
+      "Fife",
+      "Fifeshire",
+      "法夫"
+    ]
+  },
+  {
+    "code": "GB-KRS",
+    "chineseName": "金羅斯郡",
+    "name": "Kinross-shire",
+    "capital": "金羅斯",
+    "region": "蘇格蘭",
+    "aliases": [
+      "Kinross-shire",
+      "Kinross",
+      "金羅斯"
+    ]
+  },
+  {
+    "code": "GB-CLK",
+    "chineseName": "克拉克曼南郡",
+    "name": "Clackmannanshire",
+    "capital": "阿洛厄",
+    "region": "蘇格蘭",
+    "aliases": [
+      "Clackmannanshire",
+      "Clackmannan",
+      "克拉克曼南"
+    ]
+  },
+  {
+    "code": "GB-STI",
+    "chineseName": "斯特靈郡",
+    "name": "Stirlingshire",
+    "capital": "斯特靈",
+    "region": "蘇格蘭",
+    "aliases": [
+      "Stirlingshire",
+      "Stirling",
+      "斯特靈"
+    ]
+  },
+  {
+    "code": "GB-DNB",
+    "chineseName": "鄧巴頓郡",
+    "name": "Dunbartonshire",
+    "capital": "鄧巴頓",
+    "region": "蘇格蘭",
+    "aliases": [
+      "Dunbartonshire",
+      "Dumbartonshire",
+      "鄧巴頓"
+    ]
+  },
+  {
+    "code": "GB-RFW",
+    "chineseName": "倫弗魯郡",
+    "name": "Renfrewshire",
+    "capital": "倫弗魯",
+    "region": "蘇格蘭",
+    "aliases": [
+      "Renfrewshire",
+      "倫弗魯"
+    ]
+  },
+  {
+    "code": "GB-WLN",
+    "chineseName": "西洛錫安",
+    "name": "West Lothian",
+    "capital": "林利斯哥",
+    "region": "蘇格蘭",
+    "aliases": [
+      "West Lothian",
+      "Linlithgowshire",
+      "西洛錫安"
+    ]
+  },
+  {
+    "code": "GB-MLN",
+    "chineseName": "中洛錫安",
+    "name": "Midlothian",
+    "capital": "愛丁堡",
+    "region": "蘇格蘭",
+    "aliases": [
+      "Midlothian",
+      "Edinburghshire",
+      "中洛錫安"
+    ]
+  },
+  {
+    "code": "GB-ELN",
+    "chineseName": "東洛錫安",
+    "name": "East Lothian",
+    "capital": "哈丁頓",
+    "region": "蘇格蘭",
+    "aliases": [
+      "East Lothian",
+      "Haddingtonshire",
+      "東洛錫安"
+    ]
+  },
+  {
+    "code": "GB-LKS",
+    "chineseName": "拉納克郡",
+    "name": "Lanarkshire",
+    "capital": "拉納克",
+    "region": "蘇格蘭",
+    "aliases": [
+      "Lanarkshire",
+      "拉納克"
+    ]
+  },
+  {
+    "code": "GB-AYR",
+    "chineseName": "艾爾郡",
+    "name": "Ayrshire",
+    "capital": "艾爾",
+    "region": "蘇格蘭",
+    "aliases": [
+      "Ayrshire",
+      "艾爾郡"
+    ]
+  },
+  {
+    "code": "GB-PEE",
+    "chineseName": "皮布爾斯郡",
+    "name": "Peeblesshire",
+    "capital": "皮布爾斯",
+    "region": "蘇格蘭",
+    "aliases": [
+      "Peeblesshire",
+      "Tweeddale",
+      "皮布爾斯"
+    ]
+  },
+  {
+    "code": "GB-BEW",
+    "chineseName": "貝里克郡",
+    "name": "Berwickshire",
+    "capital": "鄧斯",
+    "region": "蘇格蘭",
+    "aliases": [
+      "Berwickshire",
+      "貝里克"
+    ]
+  },
+  {
+    "code": "GB-SEL",
+    "chineseName": "塞爾扣克郡",
+    "name": "Selkirkshire",
+    "capital": "塞爾扣克",
+    "region": "蘇格蘭",
+    "aliases": [
+      "Selkirkshire",
+      "塞爾扣克"
+    ]
+  },
+  {
+    "code": "GB-ROX",
+    "chineseName": "羅克斯堡郡",
+    "name": "Roxburghshire",
+    "capital": "傑德堡",
+    "region": "蘇格蘭",
+    "aliases": [
+      "Roxburghshire",
+      "羅克斯堡"
+    ]
+  },
+  {
+    "code": "GB-DFS",
+    "chineseName": "鄧弗里斯郡",
+    "name": "Dumfriesshire",
+    "capital": "鄧弗里斯",
+    "region": "蘇格蘭",
+    "aliases": [
+      "Dumfriesshire",
+      "鄧弗里斯"
+    ]
+  },
+  {
+    "code": "GB-KCB",
+    "chineseName": "柯庫布里郡",
+    "name": "Kirkcudbrightshire",
+    "capital": "柯庫布里",
+    "region": "蘇格蘭",
+    "aliases": [
+      "Kirkcudbrightshire",
+      "柯庫布里"
+    ]
+  },
+  {
+    "code": "GB-WIG",
+    "chineseName": "威格敦郡",
+    "name": "Wigtownshire",
+    "capital": "威格敦",
+    "region": "蘇格蘭",
+    "aliases": [
+      "Wigtownshire",
+      "威格敦"
+    ]
+  },
+  {
+    "code": "GB-ZET",
+    "chineseName": "設得蘭群島",
+    "name": "Shetland",
+    "capital": "勒威克",
+    "region": "蘇格蘭",
+    "aliases": [
+      "Shetland",
+      "Shetland Islands",
+      "Zetland",
+      "設得蘭"
+    ]
+  },
+  {
+    "code": "GB-ORK",
+    "chineseName": "奧克尼群島",
+    "name": "Orkney",
+    "capital": "柯克沃爾",
+    "region": "蘇格蘭",
+    "aliases": [
+      "Orkney",
+      "Orkney Islands",
+      "奧克尼"
+    ]
+  },
+  {
+    "code": "GB-BUT",
+    "chineseName": "比特郡",
+    "name": "Buteshire",
+    "capital": "羅撒西",
+    "region": "蘇格蘭",
+    "aliases": [
+      "Buteshire",
+      "Bute",
+      "比特郡"
+    ]
+  },
+  {
+    "code": "GB-AGY",
+    "chineseName": "安格爾西郡",
+    "name": "Anglesey",
+    "capital": "蘭蓋夫尼",
+    "region": "威爾斯",
+    "aliases": [
+      "Anglesey",
+      "Ynys Môn",
+      "安格爾西"
+    ]
+  },
+  {
+    "code": "GB-CAE",
+    "chineseName": "卡那封郡",
+    "name": "Caernarfonshire",
+    "capital": "卡那封",
+    "region": "威爾斯",
+    "aliases": [
+      "Caernarfonshire",
+      "Carnarvonshire",
+      "卡那封"
+    ]
+  },
+  {
+    "code": "GB-FLN",
+    "chineseName": "弗林特郡",
+    "name": "Flintshire",
+    "capital": "莫爾德",
+    "region": "威爾斯",
+    "aliases": [
+      "Flintshire",
+      "弗林特"
+    ]
+  },
+  {
+    "code": "GB-DEN",
+    "chineseName": "登比郡",
+    "name": "Denbighshire",
+    "capital": "魯辛",
+    "region": "威爾斯",
+    "aliases": [
+      "Denbighshire",
+      "登比郡"
+    ]
+  },
+  {
+    "code": "GB-MER",
+    "chineseName": "梅里奧尼斯郡",
+    "name": "Merionethshire",
+    "capital": "多爾蓋萊",
+    "region": "威爾斯",
+    "aliases": [
+      "Merionethshire",
+      "Merioneth",
+      "梅里奧尼斯"
+    ]
+  },
+  {
+    "code": "GB-MGY",
+    "chineseName": "蒙哥馬利郡",
+    "name": "Montgomeryshire",
+    "capital": "蒙哥馬利",
+    "region": "威爾斯",
+    "aliases": [
+      "Montgomeryshire",
+      "蒙哥馬利"
+    ]
+  },
+  {
+    "code": "GB-CGN",
+    "chineseName": "卡迪根郡",
+    "name": "Cardiganshire",
+    "capital": "阿伯里斯特威斯",
+    "region": "威爾斯",
+    "aliases": [
+      "Cardiganshire",
+      "Ceredigion",
+      "卡迪根",
+      "錫爾迪金"
+    ]
+  },
+  {
+    "code": "GB-RAD",
+    "chineseName": "拉德諾郡",
+    "name": "Radnorshire",
+    "capital": "普雷斯廷",
+    "region": "威爾斯",
+    "aliases": [
+      "Radnorshire",
+      "拉德諾"
+    ]
+  },
+  {
+    "code": "GB-PEM",
+    "chineseName": "彭布羅克郡",
+    "name": "Pembrokeshire",
+    "capital": "哈弗福韋斯特",
+    "region": "威爾斯",
+    "aliases": [
+      "Pembrokeshire",
+      "彭布羅克"
+    ]
+  },
+  {
+    "code": "GB-CMN",
+    "chineseName": "卡馬森郡",
+    "name": "Carmarthenshire",
+    "capital": "卡馬森",
+    "region": "威爾斯",
+    "aliases": [
+      "Carmarthenshire",
+      "卡馬森"
+    ]
+  },
+  {
+    "code": "GB-BRE",
+    "chineseName": "布雷克諾克郡",
+    "name": "Brecknockshire",
+    "capital": "布雷肯",
+    "region": "威爾斯",
+    "aliases": [
+      "Brecknockshire",
+      "Breconshire",
+      "布雷克諾克"
+    ]
+  },
+  {
+    "code": "GB-GLA",
+    "chineseName": "格拉摩根郡",
+    "name": "Glamorgan",
     "capital": "卡地夫",
     "region": "威爾斯",
     "aliases": [
-      "Wales",
-      "威爾斯"
+      "Glamorgan",
+      "Glamorganshire",
+      "格拉摩根"
+    ]
+  },
+  {
+    "code": "GB-MON",
+    "chineseName": "蒙茅斯郡",
+    "name": "Monmouthshire",
+    "capital": "蒙茅斯",
+    "region": "威爾斯",
+    "aliases": [
+      "Monmouthshire",
+      "蒙茅斯"
     ]
   },
   {
@@ -289,14 +802,78 @@
     ]
   },
   {
-    "code": "GB-NIR",
-    "chineseName": "北愛爾蘭",
-    "name": "Northern Ireland",
-    "capital": "貝爾法斯特",
+    "code": "GB-LDY",
+    "chineseName": "倫敦德里郡",
+    "name": "Londonderry",
+    "capital": "倫敦德里（德里）",
     "region": "北愛爾蘭",
     "aliases": [
-      "Northern Ireland",
-      "北愛爾蘭"
+      "Londonderry",
+      "County Londonderry",
+      "Derry",
+      "County Derry",
+      "倫敦德里",
+      "德里郡"
+    ]
+  },
+  {
+    "code": "GB-ANT",
+    "chineseName": "安特里姆郡",
+    "name": "Antrim",
+    "capital": "安特里姆",
+    "region": "北愛爾蘭",
+    "aliases": [
+      "Antrim",
+      "County Antrim",
+      "安特里姆"
+    ]
+  },
+  {
+    "code": "GB-TYR",
+    "chineseName": "蒂龍郡",
+    "name": "Tyrone",
+    "capital": "奧馬",
+    "region": "北愛爾蘭",
+    "aliases": [
+      "Tyrone",
+      "County Tyrone",
+      "蒂龍"
+    ]
+  },
+  {
+    "code": "GB-FER",
+    "chineseName": "弗馬納郡",
+    "name": "Fermanagh",
+    "capital": "恩尼斯基林",
+    "region": "北愛爾蘭",
+    "aliases": [
+      "Fermanagh",
+      "County Fermanagh",
+      "弗馬納"
+    ]
+  },
+  {
+    "code": "GB-ARM",
+    "chineseName": "阿馬郡",
+    "name": "Armagh",
+    "capital": "阿馬",
+    "region": "北愛爾蘭",
+    "aliases": [
+      "Armagh",
+      "County Armagh",
+      "阿馬"
+    ]
+  },
+  {
+    "code": "GB-DOW",
+    "chineseName": "唐郡",
+    "name": "Down",
+    "capital": "唐帕特里克",
+    "region": "北愛爾蘭",
+    "aliases": [
+      "Down",
+      "County Down",
+      "唐郡"
     ]
   },
   {

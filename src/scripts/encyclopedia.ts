@@ -24,7 +24,6 @@ export interface EncyclopediaCategory {
   id: string;
   name: string;
   description: string;
-  isNewCategory?: boolean;
 }
 
 export const encyclopediaCategories: EncyclopediaCategory[] = [
@@ -32,6 +31,11 @@ export const encyclopediaCategories: EncyclopediaCategory[] = [
     id: "countries-regions",
     name: "國家與地區",
     description: "以國家與行政地區為單元，探索各地的地理疆域、行政分區與人文特色。",
+  },
+  {
+    id: "continents",
+    name: "各大洲",
+    description: "探索地球七大洲（亞洲、非洲、北美洲、南美洲、南極洲、歐洲、大洋洲）的地理範圍、山川地形與區域特色。",
   },
   {
     id: "geology-landforms",
@@ -52,7 +56,6 @@ export const encyclopediaCategories: EncyclopediaCategory[] = [
     id: "earth-coordinates",
     name: "地球概論與座標",
     description: "補充收錄不屬於單一區域或自然系統的全球大洲劃分與經緯度基準概念。",
-    isNewCategory: true,
   },
 ];
 

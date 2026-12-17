@@ -1,183 +1,63 @@
 ---
-import MainLayout from "../layouts/MainLayout.astro";
-import CategoryCard from "../components/CategoryCard.astro";
+import "../styles/global.css";
+import GlobeBackdrop from "../components/GlobeBackdrop.astro";
 import { sitePath } from "../scripts/site-path";
-
-// 1. 世界地理探索（以國家分類介紹）
-const countryExploration = [
-  {
-    title: "臺灣（Taiwan）",
-    description: "位於東亞的島嶼，西隔臺灣海峽與歐亞大陸相望，東臨太平洋，高山縱貫且生態極為豐富。",
-    href: sitePath("/encyclopedia/taiwan/"),
-    linkLabel: "閱讀臺灣地理",
-  },
-  {
-    title: "日本（Japan）",
-    description: "位於東亞的群島國家，涵蓋四大主島與 47 都道府縣，位處板塊交會處，擁有富士山、火山溫泉與四季分明的季風氣候。",
-    href: sitePath("/encyclopedia/japan/"),
-    linkLabel: "閱讀日本地理",
-  },
-  {
-    title: "英國（United Kingdom）",
-    description: "位於歐洲西北外海的島嶼國家，由英格蘭、蘇格蘭、威爾斯與北愛爾蘭組成，地形呈西北高東南低且氣候溫和濕潤。",
-    href: sitePath("/encyclopedia/united-kingdom/"),
-    linkLabel: "閱讀英國地理",
-  },
-  {
-    title: "美國（United States）",
-    description: "橫跨北美大陸的聯邦制國家，包含本土 48 州以及阿拉斯加與夏威夷，探索 50 州的地理特徵與首府。",
-    href: sitePath("/states/"),
-    linkLabel: "探索美國 50 州",
-  },
-];
-
-// 2. 互動測驗（規則與 50 州挑戰相同）
-const interactiveQuizzes = [
-  {
-    title: "臺灣縣市地圖測驗",
-    description: "挑戰全臺 22 縣市（含 6 直轄市、3 市、13 縣，含澎湖、金門、馬祖連江），在無標記地圖上點出正確位置。",
-    href: sitePath("/quiz/taiwan/"),
-    linkLabel: "開始臺灣挑戰",
-  },
-  {
-    title: "日本 47 都道府縣地圖測驗",
-    description: "挑戰全日本 47 個都道府縣（1 都、1 道、2 府、43 縣），在無標記的日本列島地圖上點出正確位置。",
-    href: sitePath("/quiz/japan/"),
-    linkLabel: "開始日本挑戰",
-  },
-  {
-    title: "英國構成國與郡區地圖測驗",
-    description: "挑戰英國 40 個構成國與傳統郡區（蘇格蘭、威爾斯、北愛爾蘭、大倫敦及英格蘭 36 郡）位置識別。",
-    href: sitePath("/quiz/uk/"),
-    linkLabel: "開始英國挑戰",
-  },
-  {
-    title: "美國 50 州挑戰",
-    description: "在沒有標記州名的美國地圖上找出指定的州。規則相同，點錯要持續尋找，考驗 50 州輪廓與位置識別。",
-    href: sitePath("/quiz/us/"),
-    linkLabel: "開始美國挑戰",
-  },
-];
-
-// 3. 精選百科文章（內容不與世界地理探索重疊）
-const featuredArticles = [
-  {
-    title: "七大洲",
-    description: "地球陸地通常分為亞洲、非洲、北美洲、南美洲、南極洲、歐洲與大洋洲。",
-    href: sitePath("/encyclopedia/seven-continents/"),
-    linkLabel: "閱讀文章",
-  },
-  {
-    title: "五大洋",
-    description: "太平洋、大西洋、印度洋、南冰洋與北冰洋連接世界各地的陸地。",
-    href: sitePath("/encyclopedia/five-oceans/"),
-    linkLabel: "閱讀文章",
-  },
-  {
-    title: "赤道",
-    description: "赤道是緯度 0 度的緯線，把地球分為南半球與北半球。",
-    href: sitePath("/encyclopedia/equator/"),
-    linkLabel: "閱讀文章",
-  },
-  {
-    title: "本初子午線",
-    description: "本初子午線是經度 0 度的基準，通過英國格林威治。",
-    href: sitePath("/encyclopedia/prime-meridian/"),
-    linkLabel: "閱讀文章",
-  },
-  {
-    title: "喜馬拉雅山脈",
-    description: "喜馬拉雅山脈位於亞洲，是世界海拔最高的山脈。",
-    href: sitePath("/encyclopedia/himalayas/"),
-    linkLabel: "閱讀文章",
-  },
-  {
-    title: "尼羅河",
-    description: "世界最長的河流之一，流經非洲東北部多個國家，孕育了古埃及文明。",
-    href: sitePath("/encyclopedia/nile-river/"),
-    linkLabel: "閱讀文章",
-  },
-];
 ---
 
-<MainLayout
-  title="GeoWiki"
-  description="GeoWiki 是互動式地理百科，用文章、地圖與測驗探索世界與各國地理知識。"
->
-  <section class="hero">
-    <h1>GeoWiki</h1>
-    <p class="lead">Explore the World, One Fact at a Time.</p>
-    <p>
-      GeoWiki 是互動式地理百科，透過國家探索、行政區劃地圖與互動測驗，幫助你深入認識世界各地的自然與人文地理。
-    </p>
-  </section>
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="GeoWiki 互動式地理百科，點擊開始探索世界地理、國家分區與互動地圖測驗。"
+    />
+    <link rel="icon" href={sitePath("/favicon.svg")} type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>GeoWiki — Explore the World, One Fact at a Time.</title>
+  </head>
+  <body class="start-body">
+    <div class="start-screen">
+      <div class="start-backdrop" aria-hidden="true">
+        <GlobeBackdrop />
+      </div>
 
-  <!-- 1. 世界地理探索（以國家分類介紹） -->
-  <section class="home-section" aria-labelledby="world-exploration-title">
-    <div class="section-header">
-      <h2 id="world-exploration-title">世界地理探索</h2>
-      <p class="section-intro">
-        以國家分類介紹世界各地，深入探索個別國家的地理位置、行政分區、地形特徵與自然生態。
-      </p>
+      <main class="start-main">
+        <div class="start-content">
+          <p class="start-kicker">互動式地理百科圖鑑</p>
+          <h1 class="start-title">GeoWiki</h1>
+          <p class="start-tagline">Explore the World, One Fact at a Time.</p>
+          <p class="start-description">
+            認識世界各國地理、探索地球自然地貌，並透過無標記行政區地圖測驗挑戰空間記憶。
+          </p>
+          <div class="start-actions">
+            <a class="start-cta" href={sitePath("/home/")}>
+              <span>開始探索</span>
+              <svg
+                class="start-cta-arrow"
+                viewBox="0 0 20 20"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <path
+                  d="M4.5 10H15.5M15.5 10L10.75 5.25M15.5 10L10.75 14.75"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </main>
     </div>
-    <div class="card-grid">
-      {
-        countryExploration.map((country) => (
-          <CategoryCard
-            title={country.title}
-            description={country.description}
-            href={country.href}
-            linkLabel={country.linkLabel}
-            heading="h3"
-          />
-        ))
-      }
-    </div>
-  </section>
-
-  <!-- 2. 互動測驗 -->
-  <section class="home-section" aria-labelledby="interactive-quiz-title">
-    <div class="section-header">
-      <h2 id="interactive-quiz-title">互動測驗</h2>
-      <p class="section-intro">
-        在無地名標記的地圖上隨機點選指定區域，點錯需持續嘗試直到選出正確答案，支援鍵盤與滑鼠點擊。
-      </p>
-    </div>
-    <div class="card-grid">
-      {
-        interactiveQuizzes.map((quiz) => (
-          <CategoryCard
-            title={quiz.title}
-            description={quiz.description}
-            href={quiz.href}
-            linkLabel={quiz.linkLabel}
-            heading="h3"
-          />
-        ))
-      }
-    </div>
-  </section>
-
-  <!-- 3. 精選百科文章 -->
-  <section class="home-section" aria-labelledby="featured-title">
-    <div class="section-header">
-      <h2 id="featured-title">精選百科文章</h2>
-      <p class="section-intro">
-        探索地球重要的自然地理概念、大洲、大洋與指標性地貌特徵（不含國家專題）。
-      </p>
-    </div>
-    <div class="card-grid">
-      {
-        featuredArticles.map((article) => (
-          <CategoryCard
-            title={article.title}
-            description={article.description}
-            href={article.href}
-            linkLabel={article.linkLabel}
-            heading="h3"
-          />
-        ))
-      }
-    </div>
-  </section>
-</MainLayout>
+  </body>
+</html>

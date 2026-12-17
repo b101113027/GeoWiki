@@ -20,16 +20,16 @@ const groupedCategories = encyclopediaCategories.map((category) => ({
 
 <MainLayout
   title="地理百科"
-  description="GeoWiki 地理百科：依國家與地區、地質與地形、水系與海洋、氣候與生態及地球概論與座標分類探索世界。"
+  description="GeoWiki 地理百科：依國家與地區、各大洲、地質與地形、水系與海洋、氣候與生態及地球概論與座標分類探索世界。"
 >
   <h1>地理百科</h1>
   <p class="section-intro">
-    依「國家與地區」、「地質與地形」、「水系與海洋」、「氣候與生態」及補充收錄全球基準概念的「地球概論與座標」五大分類整理。可直接使用搜尋列或點選下方分類快速前往閱讀。
+    依「國家與地區」、「各大洲」、「地質與地形」、「水系與海洋」、「氣候與生態」及補充收錄全球基準概念的「地球概論與座標」六大分類整理。可直接使用搜尋列或點選下方分類快速前往閱讀。
   </p>
 
   <SearchBar
     id="encyclopedia-search"
-    placeholder="搜尋地理百科文章或分類（例如：臺灣、美國、50州、喜馬拉雅、五大洋、季風、赤道）..."
+    placeholder="搜尋地理百科文章或分類（例如：臺灣、加拿大、南非、亞洲、歐洲、五大洋、赤道）..."
   />
 
   <nav class="encyclopedia-toc" aria-label="地理百科分類目錄">
@@ -54,7 +54,6 @@ const groupedCategories = encyclopediaCategories.map((category) => ({
         >
           <div class="encyclopedia-category-heading">
             <h2 id={`${cat.id}-title`}>{cat.name}</h2>
-            {cat.isNewCategory && <span class="category-badge">新增分類</span>}
           </div>
           <p class="section-intro">{cat.description}</p>
 

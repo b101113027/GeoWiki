@@ -2,48 +2,141 @@
 import { sitePath } from "../scripts/site-path";
 
 interface Props {
-  current: "taiwan" | "japan" | "uk" | "us";
+  current:
+    | "taiwan"
+    | "japan"
+    | "korea"
+    | "uk"
+    | "us"
+    | "canada"
+    | "brazil"
+    | "south-africa"
+    | "australia"
+    | "asia"
+    | "africa"
+    | "north-america"
+    | "south-america"
+    | "europe"
+    | "oceania";
 }
 
 const { current } = Astro.props;
 
-const quizzes = [
+const countryQuizzes = [
   {
     id: "taiwan",
     href: sitePath("/quiz/taiwan/"),
-    label: "🇹🇼 臺灣縣市地圖測驗 (22 縣市)",
+    label: "🇹🇼 臺灣 (22)",
   },
   {
     id: "japan",
     href: sitePath("/quiz/japan/"),
-    label: "🇯🇵 日本都道府縣地圖測驗 (47 都道府縣)",
+    label: "🇯🇵 日本 (47)",
+  },
+  {
+    id: "korea",
+    href: sitePath("/quiz/korea/"),
+    label: "🇰🇷 韓國 (17)",
   },
   {
     id: "uk",
     href: sitePath("/quiz/uk/"),
-    label: "🇬🇧 英國構成國與郡區測驗 (40 區)",
+    label: "🇬🇧 英國 (89)",
   },
   {
     id: "us",
     href: sitePath("/quiz/us/"),
-    label: "🇺🇸 美國 50 州挑戰 (50 州)",
+    label: "🇺🇸 美國 (50)",
+  },
+  {
+    id: "canada",
+    href: sitePath("/quiz/canada/"),
+    label: "🇨🇦 加拿大 (13)",
+  },
+  {
+    id: "brazil",
+    href: sitePath("/quiz/brazil/"),
+    label: "🇧🇷 巴西 (27)",
+  },
+  {
+    id: "south-africa",
+    href: sitePath("/quiz/south-africa/"),
+    label: "🇿🇦 南非 (9)",
+  },
+  {
+    id: "australia",
+    href: sitePath("/quiz/australia/"),
+    label: "🇦🇺 澳洲 (8)",
+  },
+] as const;
+
+const continentQuizzes = [
+  {
+    id: "asia",
+    href: sitePath("/quiz/asia/"),
+    label: "🌏 亞洲 (49 國)",
+  },
+  {
+    id: "africa",
+    href: sitePath("/quiz/africa/"),
+    label: "🌍 非洲 (54 國)",
+  },
+  {
+    id: "north-america",
+    href: sitePath("/quiz/north-america/"),
+    label: "🌎 北美洲 (16 國)",
+  },
+  {
+    id: "south-america",
+    href: sitePath("/quiz/south-america/"),
+    label: "🌎 南美洲 (12 國)",
+  },
+  {
+    id: "europe",
+    href: sitePath("/quiz/europe/"),
+    label: "🌍 歐洲 (39 國)",
+  },
+  {
+    id: "oceania",
+    href: sitePath("/quiz/oceania/"),
+    label: "🌏 大洋洲 (14 國)",
   },
 ] as const;
 ---
 
 <nav class="quiz-nav-switcher" aria-label="測驗地圖切換">
-  {
-    quizzes.map((quiz) => {
-      const isActive = quiz.id === current;
-      return (
-        <a
-          href={quiz.href}
-          class={isActive ? "quiz-nav-link active" : "quiz-nav-link"}
-          aria-current={isActive ? "page" : undefined}
-        >
-          {quiz.label}
-        </a>
-      );
-    })
-  }
+  <div class="quiz-nav-group">
+    <span class="quiz-nav-group-label">國家行政區</span>
+    {
+      countryQuizzes.map((quiz) => {
+        const isActive = quiz.id === current;
+        return (
+          <a
+            href={quiz.href}
+            class={isActive ? "quiz-nav-link active" : "quiz-nav-link"}
+            aria-current={isActive ? "page" : undefined}
+          >
+            {quiz.label}
+          </a>
+        );
+      })
+    }
+  </div>
+  <div class="quiz-nav-group">
+    <span class="quiz-nav-group-label">各大洲國家</span>
+    {
+      continentQuizzes.map((quiz) => {
+        const isActive = quiz.id === current;
+        return (
+          <a
+            href={quiz.href}
+            class={isActive ? "quiz-nav-link active" : "quiz-nav-link"}
+            aria-current={isActive ? "page" : undefined}
+          >
+            {quiz.label}
+          </a>
+        );
+      })
+    }
+  </div>
 </nav>

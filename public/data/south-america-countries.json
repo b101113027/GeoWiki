@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Colombia",
+    "chineseName": "哥倫比亞",
+    "code": "CO",
+    "capital": "波哥大（Bogotá）",
+    "aliases": ["Colombia", "CO", "哥倫比亞"],
+    "region": "安第斯與西北部"
+  },
+  {
+    "name": "Venezuela",
+    "chineseName": "委內瑞拉",
+    "code": "VE",
+    "capital": "卡拉卡斯（Caracas）",
+    "aliases": ["Venezuela", "VE", "委內瑞拉"],
+    "region": "安第斯與西北部"
+  },
+  {
+    "name": "Guyana",
+    "chineseName": "蓋亞那",
+    "code": "GY",
+    "capital": "喬治敦（Georgetown）",
+    "aliases": ["Guyana", "GY", "蓋亞那"],
+    "region": "圭亞那與東部"
+  },
+  {
+    "name": "Suriname",
+    "chineseName": "蘇利南",
+    "code": "SR",
+    "capital": "巴拉馬利波（Paramaribo）",
+    "aliases": ["Suriname", "SR", "蘇利南"],
+    "region": "圭亞那與東部"
+  },
+  {
+    "name": "Ecuador",
+    "chineseName": "厄瓜多",
+    "code": "EC",
+    "capital": "基多（Quito）",
+    "aliases": ["Ecuador", "EC", "厄瓜多"],
+    "region": "安第斯與西北部"
+  },
+  {
+    "name": "Peru",
+    "chineseName": "秘魯",
+    "code": "PE",
+    "capital": "利馬（Lima）",
+    "aliases": ["Peru", "PE", "秘魯"],
+    "region": "安第斯與西北部"
+  },
+  {
+    "name": "Brazil",
+    "chineseName": "巴西",
+    "code": "BR",
+    "capital": "巴西利亞（Brasília）",
+    "aliases": ["Brazil", "BR", "巴西"],
+    "region": "圭亞那與東部"
+  },
+  {
+    "name": "Bolivia",
+    "chineseName": "玻利維亞",
+    "code": "BO",
+    "capital": "蘇克雷／拉巴斯（Sucre / La Paz）",
+    "aliases": ["Bolivia", "BO", "玻利維亞"],
+    "region": "安第斯與西北部"
+  },
+  {
+    "name": "Paraguay",
+    "chineseName": "巴拉圭",
+    "code": "PY",
+    "capital": "亞松森（Asunción）",
+    "aliases": ["Paraguay", "PY", "巴拉圭"],
+    "region": "南錐地區"
+  },
+  {
+    "name": "Uruguay",
+    "chineseName": "烏拉圭",
+    "code": "UY",
+    "capital": "蒙特維多（Montevideo）",
+    "aliases": ["Uruguay", "UY", "烏拉圭"],
+    "region": "南錐地區"
+  },
+  {
+    "name": "Chile",
+    "chineseName": "智利",
+    "code": "CL",
+    "capital": "聖地牙哥（Santiago）",
+    "aliases": ["Chile", "CL", "智利"],
+    "region": "南錐地區"
+  },
+  {
+    "name": "Argentina",
+    "chineseName": "阿根廷",
+    "code": "AR",
+    "capital": "布宜諾斯艾利斯（Buenos Aires）",
+    "aliases": ["Argentina", "AR", "阿根廷"],
+    "region": "南錐地區"
+  }
+]

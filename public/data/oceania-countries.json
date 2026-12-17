@@ -1,0 +1,114 @@
+[
+  {
+    "name": "Australia",
+    "chineseName": "澳大利亞",
+    "code": "AU",
+    "capital": "坎培拉（Canberra）",
+    "aliases": ["Australia", "AU", "澳大利亞", "澳洲"],
+    "region": "澳紐大陸區"
+  },
+  {
+    "name": "New Zealand",
+    "chineseName": "紐西蘭",
+    "code": "NZ",
+    "capital": "威靈頓（Wellington）",
+    "aliases": ["New Zealand", "NZ", "紐西蘭"],
+    "region": "澳紐大陸區"
+  },
+  {
+    "name": "Papua New Guinea",
+    "chineseName": "巴布亞新幾內亞",
+    "code": "PG",
+    "capital": "莫士比港（Port Moresby）",
+    "aliases": ["Papua New Guinea", "PG", "PNG", "巴布亞新幾內亞"],
+    "region": "美拉尼西亞"
+  },
+  {
+    "name": "Solomon Islands",
+    "chineseName": "索羅門群島",
+    "code": "SB",
+    "capital": "荷尼阿拉（Honiara）",
+    "aliases": ["Solomon Islands", "SB", "索羅門群島"],
+    "region": "美拉尼西亞"
+  },
+  {
+    "name": "Vanuatu",
+    "chineseName": "萬那杜",
+    "code": "VU",
+    "capital": "維拉港（Port Vila）",
+    "aliases": ["Vanuatu", "VU", "萬那杜"],
+    "region": "美拉尼西亞"
+  },
+  {
+    "name": "Fiji",
+    "chineseName": "斐濟",
+    "code": "FJ",
+    "capital": "蘇瓦（Suva）",
+    "aliases": ["Fiji", "FJ", "斐濟"],
+    "region": "美拉尼西亞"
+  },
+  {
+    "name": "Palau",
+    "chineseName": "帛琉",
+    "code": "PW",
+    "capital": "恩吉魯穆德（Ngerulmud）",
+    "aliases": ["Palau", "PW", "帛琉"],
+    "region": "密克羅尼西亞"
+  },
+  {
+    "name": "Micronesia",
+    "chineseName": "密克羅尼西亞聯邦",
+    "code": "FM",
+    "capital": "帕利基爾（Palikir）",
+    "aliases": ["Micronesia", "Federated States of Micronesia", "FM", "密克羅尼西亞"],
+    "region": "密克羅尼西亞"
+  },
+  {
+    "name": "Marshall Islands",
+    "chineseName": "馬紹爾群島",
+    "code": "MH",
+    "capital": "馬久羅（Majuro）",
+    "aliases": ["Marshall Islands", "MH", "馬紹爾群島"],
+    "region": "密克羅尼西亞"
+  },
+  {
+    "name": "Nauru",
+    "chineseName": "諾魯",
+    "code": "NR",
+    "capital": "亞倫（Yaren，實際行政中心）",
+    "aliases": ["Nauru", "NR", "諾魯"],
+    "region": "密克羅尼西亞"
+  },
+  {
+    "name": "Kiribati",
+    "chineseName": "吉里巴斯",
+    "code": "KI",
+    "capital": "南塔拉瓦（South Tarawa）",
+    "aliases": ["Kiribati", "KI", "吉里巴斯"],
+    "region": "密克羅尼西亞"
+  },
+  {
+    "name": "Tuvalu",
+    "chineseName": "吐瓦魯",
+    "code": "TV",
+    "capital": "富納富提（Funafuti）",
+    "aliases": ["Tuvalu", "TV", "吐瓦魯"],
+    "region": "玻里尼西亞"
+  },
+  {
+    "name": "Samoa",
+    "chineseName": "薩摩亞",
+    "code": "WS",
+    "capital": "阿皮亞（Apia）",
+    "aliases": ["Samoa", "WS", "薩摩亞"],
+    "region": "玻里尼西亞"
+  },
+  {
+    "name": "Tonga",
+    "chineseName": "東加",
+    "code": "TO",
+    "capital": "努瓜婁發（Nukuʻalofa）",
+    "aliases": ["Tonga", "TO", "東加"],
+    "region": "玻里尼西亞"
+  }
+]

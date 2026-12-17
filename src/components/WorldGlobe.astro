@@ -1,0 +1,323 @@
+---
+import { sitePath } from "../scripts/site-path";
+import type { GlobeCountryInfo } from "../scripts/world-globe";
+
+const globeCountries: GlobeCountryInfo[] = [
+  {
+    id: "158",
+    slug: "taiwan",
+    name: "Taiwan",
+    chineseName: "臺灣",
+    capital: "臺北",
+    region: "東亞",
+    description:
+      "位於歐亞大陸板塊與菲律賓海板塊交界處的島嶼，包含 22 縣市與豐富山地及垂直生態系。",
+    coordinates: [120.96, 23.7],
+    encyclopediaPath: sitePath("/encyclopedia/taiwan/"),
+    quizPath: sitePath("/quiz/taiwan/"),
+    quizLabel: "臺灣縣市測驗",
+  },
+  {
+    id: "392",
+    slug: "japan",
+    name: "Japan",
+    chineseName: "日本",
+    capital: "東京",
+    region: "東亞",
+    description:
+      "由北海道、本州、四國、九州四大主島及附屬島嶼組成的太平洋島國，全國劃分為 47 個都道府縣。",
+    coordinates: [138.25, 36.2],
+    encyclopediaPath: sitePath("/encyclopedia/japan/"),
+    quizPath: sitePath("/quiz/japan/"),
+    quizLabel: "日本都道府縣測驗",
+  },
+  {
+    id: "410",
+    slug: "south-korea",
+    name: "South Korea",
+    chineseName: "韓國",
+    capital: "首爾",
+    region: "東亞",
+    description:
+      "位於朝鮮半島南半部的東亞國家，三面環海、地勢東高西低，全國劃分為 17 個一級行政區。",
+    coordinates: [127.77, 35.91],
+    encyclopediaPath: sitePath("/encyclopedia/south-korea/"),
+    quizPath: sitePath("/quiz/korea/"),
+    quizLabel: "韓國 17 道市測驗",
+  },
+  {
+    id: "826",
+    slug: "united-kingdom",
+    name: "United Kingdom",
+    chineseName: "英國",
+    capital: "倫敦",
+    region: "西歐（不列顛群島）",
+    description:
+      "由英格蘭、蘇格蘭、威爾斯與北愛爾蘭四個構成國組成，涵蓋 89 個傳統郡與行政區。",
+    coordinates: [-2.5, 54.0],
+    encyclopediaPath: sitePath("/encyclopedia/united-kingdom/"),
+    quizPath: sitePath("/quiz/uk/"),
+    quizLabel: "英國郡區測驗",
+  },
+  {
+    id: "840",
+    slug: "united-states",
+    name: "United States",
+    chineseName: "美國",
+    capital: "華盛頓哥倫比亞特區",
+    region: "北美洲",
+    description:
+      "橫跨北美大陸的聯邦制國家，包含本土 48 州及阿拉斯加、夏威夷共 50 州，地貌多元遼闊。",
+    coordinates: [-98.58, 39.83],
+    encyclopediaPath: sitePath("/encyclopedia/united-states/"),
+    quizPath: sitePath("/quiz/us/"),
+    quizLabel: "美國 50 州測驗",
+    extraPath: sitePath("/states/"),
+    extraLabel: "瀏覽 50 州列表",
+  },
+  {
+    id: "124",
+    slug: "canada",
+    name: "Canada",
+    chineseName: "加拿大",
+    capital: "渥太華",
+    region: "北美洲",
+    description:
+      "全球總面積第二大的國家，橫跨北美洲北部並三面環海，全國劃分為 10 個省與 3 個地區。",
+    coordinates: [-106.35, 56.13],
+    encyclopediaPath: sitePath("/encyclopedia/canada/"),
+    quizPath: sitePath("/quiz/canada/"),
+    quizLabel: "加拿大 13 省區測驗",
+  },
+  {
+    id: "076",
+    slug: "brazil",
+    name: "Brazil",
+    chineseName: "巴西",
+    capital: "巴西利亞",
+    region: "南美洲",
+    description:
+      "南美洲面積與人口最大的聯邦制國家，涵蓋亞馬遜盆地與巴西高原，全國劃分為 26 個州與 1 個聯邦特區。",
+    coordinates: [-51.93, -14.24],
+    encyclopediaPath: sitePath("/encyclopedia/brazil/"),
+    quizPath: sitePath("/quiz/brazil/"),
+    quizLabel: "巴西 27 州與聯邦特區測驗",
+  },
+  {
+    id: "710",
+    slug: "south-africa",
+    name: "South Africa",
+    chineseName: "南非",
+    capital: "普勒托利亞／開普敦／布隆泉",
+    region: "南部非洲",
+    description:
+      "位於非洲最南端、瀕臨印度洋與大西洋的國家，採行三首都制度並劃分為 9 個省。",
+    coordinates: [25.08, -28.48],
+    encyclopediaPath: sitePath("/encyclopedia/south-africa/"),
+    quizPath: sitePath("/quiz/south-africa/"),
+    quizLabel: "南非 9 省測驗",
+  },
+  {
+    id: "036",
+    slug: "australia",
+    name: "Australia",
+    chineseName: "澳大利亞",
+    capital: "坎培拉",
+    region: "大洋洲",
+    description:
+      "獨佔澳洲大陸的南半球島嶼國家，劃分為 6 個州與 2 個大陸領地，擁有大分水嶺與大堡礁。",
+    coordinates: [133.77, -25.27],
+    encyclopediaPath: sitePath("/encyclopedia/australia/"),
+    quizPath: sitePath("/quiz/australia/"),
+    quizLabel: "澳大利亞測驗",
+  },
+];
+---
+
+<section class="home-globe-hero" data-world-globe aria-labelledby="home-globe-title">
+  <script type="application/json" data-globe-countries set:html={JSON.stringify(globeCountries)} />
+
+  <div class="world-globe-stage" data-globe-stage>
+    <svg
+      class="world-globe-svg"
+      data-globe-svg
+      viewBox="0 0 600 600"
+      role="group"
+      aria-label="可旋轉與縮放的全球互動地圖"
+    >
+      <defs>
+        <clipPath id="home-globe-clip">
+          <circle data-globe-clip-circle cx="300" cy="300" r="236" />
+        </clipPath>
+        <radialGradient id="home-globe-ocean" cx="40%" cy="34%" r="68%">
+          <stop offset="0%" stop-color="#F8F7F2" />
+          <stop offset="68%" stop-color="#E7F0F7" />
+          <stop offset="100%" stop-color="#DCEAF4" />
+        </radialGradient>
+        <radialGradient id="home-globe-vignette" cx="50%" cy="50%" r="50%">
+          <stop offset="72%" stop-color="#234B70" stop-opacity="0" />
+          <stop offset="100%" stop-color="#234B70" stop-opacity="0.1" />
+        </radialGradient>
+      </defs>
+
+      <!-- Outer atlas compass ring -->
+      <g data-globe-compass>
+        <circle
+          cx="300"
+          cy="300"
+          r="268"
+          fill="none"
+          stroke="#234B70"
+          stroke-opacity="0.14"
+          stroke-width="1"
+          stroke-dasharray="4 7"
+          vector-effect="non-scaling-stroke"
+        />
+        <circle
+          cx="300"
+          cy="300"
+          r="252"
+          fill="none"
+          stroke="#234B70"
+          stroke-opacity="0.2"
+          stroke-width="1"
+          vector-effect="non-scaling-stroke"
+        />
+        <g stroke="#E8A94B" stroke-opacity="0.65" stroke-width="1.8" stroke-linecap="round">
+          <line x1="300" y1="36" x2="300" y2="52" vector-effect="non-scaling-stroke" />
+          <line x1="300" y1="548" x2="300" y2="564" vector-effect="non-scaling-stroke" />
+          <line x1="36" y1="300" x2="52" y2="300" vector-effect="non-scaling-stroke" />
+          <line x1="548" y1="300" x2="564" y2="300" vector-effect="non-scaling-stroke" />
+        </g>
+      </g>
+
+      <!-- Sphere base -->
+      <circle data-globe-ocean cx="300" cy="300" r="236" fill="url(#home-globe-ocean)" />
+
+      <!-- Clipped globe layers -->
+      <g clip-path="url(#home-globe-clip)">
+        <!-- Graticule & Equator / Prime Meridian -->
+        <path class="globe-graticule" data-globe-graticule d="" />
+        <path class="globe-reference" data-globe-reference d="" />
+
+        <!-- Countries & markers populated by world-globe.ts -->
+        <g data-globe-countries-layer></g>
+        <circle
+          data-globe-vignette
+          cx="300"
+          cy="300"
+          r="236"
+          fill="url(#home-globe-vignette)"
+          pointer-events="none"
+        />
+        <g data-globe-markers-layer></g>
+      </g>
+
+      <!-- Crisp sphere outline -->
+      <circle
+        data-globe-outline
+        cx="300"
+        cy="300"
+        r="236"
+        fill="none"
+        stroke="#234B70"
+        stroke-opacity="0.45"
+        stroke-width="1.6"
+        pointer-events="none"
+      />
+    </svg>
+
+    <div class="world-globe-tooltip" data-globe-tooltip role="status" aria-live="polite" hidden>
+      <strong data-globe-tooltip-title></strong>
+      <span data-globe-tooltip-sub></span>
+    </div>
+
+    <div class="world-globe-footer">
+      <div class="quiz-legend world-globe-legend">
+        <span><i class="swatch swatch-done"></i>已收錄資料國家</span>
+        <span><i class="swatch swatch-open"></i>其他國家與地區</span>
+        <span><i class="swatch swatch-active"></i>選取 / 懸停</span>
+      </div>
+      <div class="world-globe-controls">
+        <div class="world-globe-zoom-group" role="group" aria-label="地圖縮放">
+          <button
+            class="world-globe-ctrl-btn world-globe-zoom-btn"
+            data-globe-zoom-out
+            type="button"
+            aria-label="縮小地圖"
+            title="縮小地圖"
+          >
+            −
+          </button>
+          <span class="world-globe-zoom-level" data-globe-zoom-level aria-live="off">100%</span>
+          <button
+            class="world-globe-ctrl-btn world-globe-zoom-btn"
+            data-globe-zoom-in
+            type="button"
+            aria-label="放大地圖"
+            title="放大地圖"
+          >
+            +
+          </button>
+        </div>
+        <button class="world-globe-ctrl-btn" data-globe-spin-toggle type="button" aria-pressed="true">
+          暫停自轉
+        </button>
+        <button class="world-globe-ctrl-btn" data-globe-reset type="button">
+          重設視角
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="world-globe-panel">
+    <h1 id="home-globe-title">GeoWiki</h1>
+    <p class="lead">Explore the World, One Fact at a Time.</p>
+    <p class="world-globe-intro">
+      拖曳左側球體即可 360° 旋轉地球，並支援滾輪或按鈕放大縮小視角；深藍色為目前已有完整資料的國家，點擊國家或下方按鈕即可快速查看與進入測驗。
+    </p>
+
+    <div class="world-globe-tabs" role="group" aria-label="快速定位已收錄國家">
+      {
+        globeCountries.map((country) => (
+          <button
+            class="world-globe-tab"
+            type="button"
+            data-globe-country-btn={country.id}
+            aria-pressed="false"
+          >
+            {country.chineseName}
+          </button>
+        ))
+      }
+    </div>
+
+    <div class="world-globe-card" aria-live="polite">
+      <p class="country-atlas-status" data-globe-status>全球互動檢視 · 已收錄 9 國</p>
+      <h2 class="world-globe-card-title" data-globe-name>點選深藍色國家探索地理</h2>
+      <p class="world-globe-card-meta" data-globe-meta>
+        支援拖曳 360° 旋轉、滾輪／按鈕縮放與一鍵聚焦國家
+      </p>
+      <p class="world-globe-card-desc" data-globe-desc>
+        深藍色標示目前已有完整百科與互動測驗的國家（臺灣、日本、韓國、英國、美國、加拿大、巴西、南非、澳大利亞）；淡藍色為其他國家與地區。
+      </p>
+      <div class="world-globe-card-links" data-globe-links hidden>
+        <a class="world-globe-primary-link" data-globe-encyc-link href={sitePath("/encyclopedia/")}>
+          閱讀國家百科
+        </a>
+        <a class="world-globe-secondary-link" data-globe-quiz-link href={sitePath("/quiz/")}>
+          開始互動測驗 →
+        </a>
+        <a class="world-globe-secondary-link" data-globe-extra-link href={sitePath("/states/")} hidden>
+          瀏覽 50 州列表
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  import { initAllWorldGlobes } from "../scripts/world-globe";
+
+  initAllWorldGlobes();
+</script>

@@ -45,11 +45,11 @@ export const ukRegions: UkRegionItem[] = regions.map((item) => {
   };
 });
 
-if (ukRegions.length !== 40) {
-  throw new Error(`Expected 40 UK areas, found ${ukRegions.length}.`);
+if (ukRegions.length !== 89) {
+  throw new Error(`Expected 89 UK areas, found ${ukRegions.length}.`);
 }
 
 const codes = new Set(ukRegions.map((r) => r.code));
-if (codes.size !== 40) {
+if (codes.size !== 89) {
   throw new Error("UK region codes must be unique.");
 }

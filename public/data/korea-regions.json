@@ -1,0 +1,138 @@
+[
+  {
+    "name": "Gyeonggi-do",
+    "chineseName": "京畿道",
+    "code": "GYG",
+    "capital": "水原市",
+    "aliases": ["Gyeonggi", "Gyeonggi-do", "京畿", "京畿道", "GYG"],
+    "region": "首都圈"
+  },
+  {
+    "name": "Gangwon State",
+    "chineseName": "江原特別自治道",
+    "code": "GWN",
+    "capital": "春川市",
+    "aliases": ["Gangwon", "Gangwon-do", "Gangwon State", "江原", "江原道", "江原特別自治道", "GWN"],
+    "region": "江原"
+  },
+  {
+    "name": "Chungcheongbuk-do",
+    "chineseName": "忠清北道",
+    "code": "CCB",
+    "capital": "清州市",
+    "aliases": ["North Chungcheong", "Chungcheongbuk-do", "Chungbuk", "忠清北道", "忠北", "CCB"],
+    "region": "忠清"
+  },
+  {
+    "name": "Chungcheongnam-do",
+    "chineseName": "忠清南道",
+    "code": "CCN",
+    "capital": "洪城郡",
+    "aliases": ["South Chungcheong", "Chungcheongnam-do", "Chungnam", "忠清南道", "忠南", "CCN"],
+    "region": "忠清"
+  },
+  {
+    "name": "Jeonbuk State",
+    "chineseName": "全北特別自治道",
+    "code": "JBB",
+    "capital": "全州市",
+    "aliases": ["Jeonbuk", "Jeollabuk-do", "North Jeolla", "Jeonbuk State", "全北", "全羅北道", "全北特別自治道", "JBB"],
+    "region": "全羅"
+  },
+  {
+    "name": "Jeollanam-do",
+    "chineseName": "全羅南道",
+    "code": "JNN",
+    "capital": "務安郡",
+    "aliases": ["South Jeolla", "Jeollanam-do", "Jeonnam", "全羅南道", "全南", "JNN"],
+    "region": "全羅"
+  },
+  {
+    "name": "Gyeongsangbuk-do",
+    "chineseName": "慶尚北道",
+    "code": "GSB",
+    "capital": "安東市",
+    "aliases": ["North Gyeongsang", "Gyeongsangbuk-do", "Gyeongbuk", "慶尚北道", "慶北", "GSB"],
+    "region": "慶尚"
+  },
+  {
+    "name": "Gyeongsangnam-do",
+    "chineseName": "慶尚南道",
+    "code": "GSN",
+    "capital": "昌原市",
+    "aliases": ["South Gyeongsang", "Gyeongsangnam-do", "Gyeongnam", "慶尚南道", "慶南", "GSN"],
+    "region": "慶尚"
+  },
+  {
+    "name": "Jeju Special Self-Governing Province",
+    "chineseName": "濟州特別自治道",
+    "code": "JEJ",
+    "capital": "濟州市",
+    "aliases": ["Jeju", "Jeju-do", "Jeju Special Self-Governing Province", "濟州", "濟州道", "濟州特別自治道", "JEJ"],
+    "region": "濟州"
+  },
+  {
+    "name": "Seoul",
+    "chineseName": "首爾特別市",
+    "code": "SEO",
+    "capital": "首爾（中區）",
+    "aliases": ["Seoul", "Seoul Special City", "首爾", "首爾特別市", "SEO"],
+    "region": "首都圈"
+  },
+  {
+    "name": "Incheon",
+    "chineseName": "仁川廣域市",
+    "code": "INC",
+    "capital": "仁川（南洞區）",
+    "aliases": ["Incheon", "Incheon Metropolitan City", "仁川", "仁川廣域市", "INC"],
+    "region": "首都圈"
+  },
+  {
+    "name": "Daejeon",
+    "chineseName": "大田廣域市",
+    "code": "DJN",
+    "capital": "大田（西區）",
+    "aliases": ["Daejeon", "Daejeon Metropolitan City", "大田", "大田廣域市", "DJN"],
+    "region": "忠清"
+  },
+  {
+    "name": "Sejong",
+    "chineseName": "世宗特別自治市",
+    "code": "SEJ",
+    "capital": "世宗（寶藍洞）",
+    "aliases": ["Sejong", "Sejongsi", "Sejong Special Self-Governing City", "世宗", "世宗特別自治市", "SEJ"],
+    "region": "忠清"
+  },
+  {
+    "name": "Gwangju",
+    "chineseName": "光州廣域市",
+    "code": "GWJ",
+    "capital": "光州（西區）",
+    "aliases": ["Gwangju", "Gwangju Metropolitan City", "光州", "光州廣域市", "GWJ"],
+    "region": "全羅"
+  },
+  {
+    "name": "Daegu",
+    "chineseName": "大邱廣域市",
+    "code": "DAG",
+    "capital": "大邱（中區）",
+    "aliases": ["Daegu", "Daegu Metropolitan City", "大邱", "大邱廣域市", "DAG"],
+    "region": "慶尚"
+  },
+  {
+    "name": "Ulsan",
+    "chineseName": "蔚山廣域市",
+    "code": "ULS",
+    "capital": "蔚山（南區）",
+    "aliases": ["Ulsan", "Ulsan Metropolitan City", "蔚山", "蔚山廣域市", "ULS"],
+    "region": "慶尚"
+  },
+  {
+    "name": "Busan",
+    "chineseName": "釜山廣域市",
+    "code": "BUS",
+    "capital": "釜山（蓮堤區）",
+    "aliases": ["Busan", "Busan Metropolitan City", "釜山", "釜山廣域市", "BUS"],
+    "region": "慶尚"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Western Cape",
+    "chineseName": "西開普省",
+    "code": "WC",
+    "capital": "開普敦（Cape Town）",
+    "aliases": ["Western Cape", "WC", "西開普"],
+    "region": "開普地區"
+  },
+  {
+    "name": "Eastern Cape",
+    "chineseName": "東開普省",
+    "code": "EC",
+    "capital": "比紹（Bhisho）",
+    "aliases": ["Eastern Cape", "EC", "東開普"],
+    "region": "開普地區"
+  },
+  {
+    "name": "Northern Cape",
+    "chineseName": "北開普省",
+    "code": "NC",
+    "capital": "金伯利（Kimberley）",
+    "aliases": ["Northern Cape", "NC", "北開普"],
+    "region": "開普地區"
+  },
+  {
+    "name": "Free State",
+    "chineseName": "自由邦省",
+    "code": "FS",
+    "capital": "布隆泉（Bloemfontein）",
+    "aliases": ["Free State", "Orange Free State", "FS", "自由邦"],
+    "region": "中部高原"
+  },
+  {
+    "name": "Gauteng",
+    "chineseName": "豪登省",
+    "code": "GP",
+    "capital": "約翰尼斯堡（Johannesburg）",
+    "aliases": ["Gauteng", "GP", "豪登"],
+    "region": "中部高原"
+  },
+  {
+    "name": "North West",
+    "chineseName": "西北省",
+    "code": "NW",
+    "capital": "梅菲肯（Mahikeng）",
+    "aliases": ["North West", "NW", "西北省"],
+    "region": "北部地區"
+  },
+  {
+    "name": "Limpopo",
+    "chineseName": "林波波省",
+    "code": "LP",
+    "capital": "波洛夸內（Polokwane）",
+    "aliases": ["Limpopo", "LP", "林波波"],
+    "region": "北部地區"
+  },
+  {
+    "name": "Mpumalanga",
+    "chineseName": "普馬蘭加省",
+    "code": "MP",
+    "capital": "姆邦貝拉（Mbombela）",
+    "aliases": ["Mpumalanga", "MP", "普馬蘭加"],
+    "region": "北部地區"
+  },
+  {
+    "name": "KwaZulu-Natal",
+    "chineseName": "夸祖魯-納塔爾省",
+    "code": "KZN",
+    "capital": "彼得馬里茨堡（Pietermaritzburg）",
+    "aliases": ["KwaZulu-Natal", "KwaZulu Natal", "KZN", "夸祖魯納塔爾"],
+    "region": "東部沿海"
+  }
+]

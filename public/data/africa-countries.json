@@ -1,0 +1,434 @@
+[
+  {
+    "name": "Morocco",
+    "chineseName": "摩洛哥",
+    "code": "MA",
+    "capital": "拉巴特（Rabat）",
+    "aliases": ["Morocco", "MA", "摩洛哥"],
+    "region": "北非"
+  },
+  {
+    "name": "Algeria",
+    "chineseName": "阿爾及利亞",
+    "code": "DZ",
+    "capital": "阿爾及爾（Algiers）",
+    "aliases": ["Algeria", "DZ", "阿爾及利亞"],
+    "region": "北非"
+  },
+  {
+    "name": "Tunisia",
+    "chineseName": "突尼西亞",
+    "code": "TN",
+    "capital": "突尼斯（Tunis）",
+    "aliases": ["Tunisia", "TN", "突尼西亞"],
+    "region": "北非"
+  },
+  {
+    "name": "Libya",
+    "chineseName": "利比亞",
+    "code": "LY",
+    "capital": "的黎波里（Tripoli）",
+    "aliases": ["Libya", "LY", "利比亞"],
+    "region": "北非"
+  },
+  {
+    "name": "Egypt",
+    "chineseName": "埃及",
+    "code": "EG",
+    "capital": "開羅（Cairo）",
+    "aliases": ["Egypt", "EG", "埃及"],
+    "region": "北非"
+  },
+  {
+    "name": "Sudan",
+    "chineseName": "蘇丹",
+    "code": "SD",
+    "capital": "喀土穆（Khartoum）",
+    "aliases": ["Sudan", "SD", "蘇丹"],
+    "region": "北非"
+  },
+  {
+    "name": "Mauritania",
+    "chineseName": "茅利塔尼亞",
+    "code": "MR",
+    "capital": "諾克少（Nouakchott）",
+    "aliases": ["Mauritania", "MR", "茅利塔尼亞"],
+    "region": "西非"
+  },
+  {
+    "name": "Senegal",
+    "chineseName": "塞內加爾",
+    "code": "SN",
+    "capital": "達卡（Dakar）",
+    "aliases": ["Senegal", "SN", "塞內加爾"],
+    "region": "西非"
+  },
+  {
+    "name": "The Gambia",
+    "chineseName": "甘比亞",
+    "code": "GM",
+    "capital": "班竹（Banjul）",
+    "aliases": ["Gambia", "The Gambia", "GM", "甘比亞"],
+    "region": "西非"
+  },
+  {
+    "name": "Guinea-Bissau",
+    "chineseName": "幾內亞比索",
+    "code": "GW",
+    "capital": "比索（Bissau）",
+    "aliases": ["Guinea-Bissau", "GW", "幾內亞比索"],
+    "region": "西非"
+  },
+  {
+    "name": "Guinea",
+    "chineseName": "幾內亞",
+    "code": "GN",
+    "capital": "科納克里（Conakry）",
+    "aliases": ["Guinea", "GN", "幾內亞"],
+    "region": "西非"
+  },
+  {
+    "name": "Sierra Leone",
+    "chineseName": "獅子山",
+    "code": "SL",
+    "capital": "自由城（Freetown）",
+    "aliases": ["Sierra Leone", "SL", "獅子山"],
+    "region": "西非"
+  },
+  {
+    "name": "Liberia",
+    "chineseName": "賴比瑞亞",
+    "code": "LR",
+    "capital": "蒙羅維亞（Monrovia）",
+    "aliases": ["Liberia", "LR", "賴比瑞亞"],
+    "region": "西非"
+  },
+  {
+    "name": "Côte d'Ivoire",
+    "chineseName": "象牙海岸",
+    "code": "CI",
+    "capital": "雅穆蘇克羅（Yamoussoukro）",
+    "aliases": ["Côte d'Ivoire", "Ivory Coast", "CI", "象牙海岸"],
+    "region": "西非"
+  },
+  {
+    "name": "Mali",
+    "chineseName": "馬利",
+    "code": "ML",
+    "capital": "巴馬科（Bamako）",
+    "aliases": ["Mali", "ML", "馬利"],
+    "region": "西非"
+  },
+  {
+    "name": "Burkina Faso",
+    "chineseName": "布吉納法索",
+    "code": "BF",
+    "capital": "瓦加杜古（Ouagadougou）",
+    "aliases": ["Burkina Faso", "BF", "布吉納法索"],
+    "region": "西非"
+  },
+  {
+    "name": "Ghana",
+    "chineseName": "迦納",
+    "code": "GH",
+    "capital": "阿克拉（Accra）",
+    "aliases": ["Ghana", "GH", "迦納"],
+    "region": "西非"
+  },
+  {
+    "name": "Togo",
+    "chineseName": "多哥",
+    "code": "TG",
+    "capital": "洛美（Lomé）",
+    "aliases": ["Togo", "TG", "多哥"],
+    "region": "西非"
+  },
+  {
+    "name": "Benin",
+    "chineseName": "貝南",
+    "code": "BJ",
+    "capital": "新港（Porto-Novo）",
+    "aliases": ["Benin", "BJ", "貝南"],
+    "region": "西非"
+  },
+  {
+    "name": "Niger",
+    "chineseName": "尼日",
+    "code": "NE",
+    "capital": "尼阿美（Niamey）",
+    "aliases": ["Niger", "NE", "尼日"],
+    "region": "西非"
+  },
+  {
+    "name": "Nigeria",
+    "chineseName": "奈及利亞",
+    "code": "NG",
+    "capital": "阿布賈（Abuja）",
+    "aliases": ["Nigeria", "NG", "奈及利亞"],
+    "region": "西非"
+  },
+  {
+    "name": "Cabo Verde",
+    "chineseName": "維德角",
+    "code": "CV",
+    "capital": "培亞（Praia）",
+    "aliases": ["Cabo Verde", "Cape Verde", "CV", "維德角"],
+    "region": "西非"
+  },
+  {
+    "name": "Chad",
+    "chineseName": "查德",
+    "code": "TD",
+    "capital": "恩將納（N'Djamena）",
+    "aliases": ["Chad", "TD", "查德"],
+    "region": "中非"
+  },
+  {
+    "name": "Cameroon",
+    "chineseName": "喀麥隆",
+    "code": "CM",
+    "capital": "雅溫得（Yaoundé）",
+    "aliases": ["Cameroon", "CM", "喀麥隆"],
+    "region": "中非"
+  },
+  {
+    "name": "Central African Republic",
+    "chineseName": "中非共和國",
+    "code": "CF",
+    "capital": "班基（Bangui）",
+    "aliases": ["Central African Republic", "CAR", "CF", "中非共和國"],
+    "region": "中非"
+  },
+  {
+    "name": "Equatorial Guinea",
+    "chineseName": "赤道幾內亞",
+    "code": "GQ",
+    "capital": "馬拉博（Malabo）",
+    "aliases": ["Equatorial Guinea", "GQ", "赤道幾內亞"],
+    "region": "中非"
+  },
+  {
+    "name": "São Tomé and Príncipe",
+    "chineseName": "聖多美普林西比",
+    "code": "ST",
+    "capital": "聖多美（São Tomé）",
+    "aliases": ["São Tomé and Príncipe", "Sao Tome and Principe", "ST", "聖多美普林西比"],
+    "region": "中非"
+  },
+  {
+    "name": "Gabon",
+    "chineseName": "加彭",
+    "code": "GA",
+    "capital": "自由市（Libreville）",
+    "aliases": ["Gabon", "GA", "加彭"],
+    "region": "中非"
+  },
+  {
+    "name": "Republic of the Congo",
+    "chineseName": "剛果共和國",
+    "code": "CG",
+    "capital": "布拉柴維爾（Brazzaville）",
+    "aliases": ["Republic of the Congo", "Congo", "CG", "剛果共和國"],
+    "region": "中非"
+  },
+  {
+    "name": "Democratic Republic of the Congo",
+    "chineseName": "剛果民主共和國",
+    "code": "CD",
+    "capital": "金夏沙（Kinshasa）",
+    "aliases": ["Democratic Republic of the Congo", "DRC", "CD", "剛果民主共和國"],
+    "region": "中非"
+  },
+  {
+    "name": "Angola",
+    "chineseName": "安哥拉",
+    "code": "AO",
+    "capital": "魯安達（Luanda）",
+    "aliases": ["Angola", "AO", "安哥拉"],
+    "region": "中非"
+  },
+  {
+    "name": "South Sudan",
+    "chineseName": "南蘇丹",
+    "code": "SS",
+    "capital": "朱巴（Juba）",
+    "aliases": ["South Sudan", "SS", "南蘇丹"],
+    "region": "東非"
+  },
+  {
+    "name": "Eritrea",
+    "chineseName": "厄利垂亞",
+    "code": "ER",
+    "capital": "阿斯馬拉（Asmara）",
+    "aliases": ["Eritrea", "ER", "厄利垂亞"],
+    "region": "東非"
+  },
+  {
+    "name": "Djibouti",
+    "chineseName": "吉布地",
+    "code": "DJ",
+    "capital": "吉布地市（Djibouti）",
+    "aliases": ["Djibouti", "DJ", "吉布地"],
+    "region": "東非"
+  },
+  {
+    "name": "Ethiopia",
+    "chineseName": "衣索比亞",
+    "code": "ET",
+    "capital": "阿迪斯阿貝巴（Addis Ababa）",
+    "aliases": ["Ethiopia", "ET", "衣索比亞"],
+    "region": "東非"
+  },
+  {
+    "name": "Somalia",
+    "chineseName": "索馬利亞",
+    "code": "SO",
+    "capital": "摩加迪休（Mogadishu）",
+    "aliases": ["Somalia", "SO", "索馬利亞"],
+    "region": "東非"
+  },
+  {
+    "name": "Kenya",
+    "chineseName": "肯亞",
+    "code": "KE",
+    "capital": "奈洛比（Nairobi）",
+    "aliases": ["Kenya", "KE", "肯亞"],
+    "region": "東非"
+  },
+  {
+    "name": "Uganda",
+    "chineseName": "烏干達",
+    "code": "UG",
+    "capital": "坎帕拉（Kampala）",
+    "aliases": ["Uganda", "UG", "烏干達"],
+    "region": "東非"
+  },
+  {
+    "name": "Rwanda",
+    "chineseName": "盧安達",
+    "code": "RW",
+    "capital": "基加利（Kigali）",
+    "aliases": ["Rwanda", "RW", "盧安達"],
+    "region": "東非"
+  },
+  {
+    "name": "Burundi",
+    "chineseName": "蒲隆地",
+    "code": "BI",
+    "capital": "基特加（Gitega）",
+    "aliases": ["Burundi", "BI", "蒲隆地"],
+    "region": "東非"
+  },
+  {
+    "name": "Tanzania",
+    "chineseName": "坦尚尼亞",
+    "code": "TZ",
+    "capital": "杜篤瑪（Dodoma）",
+    "aliases": ["Tanzania", "TZ", "坦尚尼亞"],
+    "region": "東非"
+  },
+  {
+    "name": "Malawi",
+    "chineseName": "馬拉威",
+    "code": "MW",
+    "capital": "里朗威（Lilongwe）",
+    "aliases": ["Malawi", "MW", "馬拉威"],
+    "region": "東非"
+  },
+  {
+    "name": "Mozambique",
+    "chineseName": "莫三比克",
+    "code": "MZ",
+    "capital": "馬布多（Maputo）",
+    "aliases": ["Mozambique", "MZ", "莫三比克"],
+    "region": "東非"
+  },
+  {
+    "name": "Zambia",
+    "chineseName": "尚比亞",
+    "code": "ZM",
+    "capital": "路沙卡（Lusaka）",
+    "aliases": ["Zambia", "ZM", "尚比亞"],
+    "region": "東非"
+  },
+  {
+    "name": "Zimbabwe",
+    "chineseName": "辛巴威",
+    "code": "ZW",
+    "capital": "哈拉雷（Harare）",
+    "aliases": ["Zimbabwe", "ZW", "辛巴威"],
+    "region": "東非"
+  },
+  {
+    "name": "Madagascar",
+    "chineseName": "馬達加斯加",
+    "code": "MG",
+    "capital": "安塔那那利佛（Antananarivo）",
+    "aliases": ["Madagascar", "MG", "馬達加斯加"],
+    "region": "東非"
+  },
+  {
+    "name": "Comoros",
+    "chineseName": "葛摩",
+    "code": "KM",
+    "capital": "莫洛尼（Moroni）",
+    "aliases": ["Comoros", "KM", "葛摩"],
+    "region": "東非"
+  },
+  {
+    "name": "Mauritius",
+    "chineseName": "模里西斯",
+    "code": "MU",
+    "capital": "路易港（Port Louis）",
+    "aliases": ["Mauritius", "MU", "模里西斯"],
+    "region": "東非"
+  },
+  {
+    "name": "Seychelles",
+    "chineseName": "塞席爾",
+    "code": "SC",
+    "capital": "維多利亞（Victoria）",
+    "aliases": ["Seychelles", "SC", "塞席爾"],
+    "region": "東非"
+  },
+  {
+    "name": "Namibia",
+    "chineseName": "納米比亞",
+    "code": "NA",
+    "capital": "溫得和克（Windhoek）",
+    "aliases": ["Namibia", "NA", "納米比亞"],
+    "region": "南部非洲"
+  },
+  {
+    "name": "Botswana",
+    "chineseName": "波札那",
+    "code": "BW",
+    "capital": "嘉伯隆里（Gaborone）",
+    "aliases": ["Botswana", "BW", "波札那"],
+    "region": "南部非洲"
+  },
+  {
+    "name": "South Africa",
+    "chineseName": "南非",
+    "code": "ZA",
+    "capital": "普勒托利亞／開普敦／布隆泉",
+    "aliases": ["South Africa", "ZA", "南非"],
+    "region": "南部非洲"
+  },
+  {
+    "name": "Lesotho",
+    "chineseName": "賴索托",
+    "code": "LS",
+    "capital": "馬塞盧（Maseru）",
+    "aliases": ["Lesotho", "LS", "賴索托"],
+    "region": "南部非洲"
+  },
+  {
+    "name": "Eswatini",
+    "chineseName": "史瓦帝尼",
+    "code": "SZ",
+    "capital": "墨巴本（Mbabane）",
+    "aliases": ["Eswatini", "Swaziland", "SZ", "史瓦帝尼"],
+    "region": "南部非洲"
+  }
+]

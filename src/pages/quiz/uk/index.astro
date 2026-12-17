@@ -5,8 +5,8 @@ import QuizSwitcher from "../../../components/QuizSwitcher.astro";
 ---
 
 <MainLayout
-  title="英國構成國與郡區地圖測驗"
-  description="在沒有地名的英國地圖上點出蘇格蘭、威爾斯、北愛爾蘭與英格蘭各郡的位置，挑戰你對英國地理分區的熟悉度。"
+  title="英國各郡區地圖測驗"
+  description="在沒有地名的英國地圖上點出英格蘭 37 區、蘇格蘭 33 郡、威爾斯 13 郡與北愛爾蘭 6 郡（共 89 區）的位置，挑戰你對英國郡級地理的熟悉度。"
 >
   <QuizSwitcher current="uk" />
 
@@ -14,7 +14,7 @@ import QuizSwitcher from "../../../components/QuizSwitcher.astro";
     <div class="quiz-map-wrap">
       <UkMap />
       <p class="map-note">
-        此地圖包含蘇格蘭、威爾斯、北愛爾蘭，以及大倫敦與英格蘭 36 個傳統郡區（共 40 區）；西側灰色區塊為愛爾蘭共和國背景輪廓。
+        此地圖依傳統郡級區劃呈現全英國 89 個區域，包含英格蘭 37 區（大倫敦與 36 郡）、蘇格蘭 33 郡、威爾斯 13 郡及北愛爾蘭 6 郡；西側灰色區塊為愛爾蘭共和國背景輪廓。
       </p>
       <p class="map-credit">
         英國地圖輪廓來自
@@ -23,20 +23,20 @@ import QuizSwitcher from "../../../components/QuizSwitcher.astro";
     </div>
 
     <section class="quiz-panel" aria-labelledby="quiz-title">
-      <h1 id="quiz-title">英國構成國與郡區地圖測驗</h1>
+      <h1 id="quiz-title">英國各郡區地圖測驗</h1>
       <p class="section-intro">
-        挑戰英國 40 個地理分區（蘇格蘭、威爾斯、北愛爾蘭、大倫敦及英格蘭 36 郡）。畫面上會隨機出現一個地區或郡名，請在地圖上點出它的正確位置。點錯不會換題，要一直點到正確為止；點錯越多，正確率越低。
+        挑戰英國 89 個傳統郡與行政區（英格蘭 37 區、蘇格蘭 33 郡、威爾斯 13 郡、北愛爾蘭 6 郡）。畫面上會隨機出現一個郡名，請在地圖上點出它的正確位置。點錯不會換題，要一直點到正確為止；點錯越多，正確率越低。
       </p>
 
       <div class="quiz-progress-block">
-        <p id="quiz-count">0 / 40</p>
+        <p id="quiz-count">0 / 89</p>
         <div
           id="quiz-bar"
           class="quiz-bar"
           role="progressbar"
           aria-label="完成進度"
           aria-valuemin="0"
-          aria-valuemax="40"
+          aria-valuemax="89"
           aria-valuenow="0"
         >
           <span id="quiz-bar-fill"></span>
@@ -63,7 +63,7 @@ import QuizSwitcher from "../../../components/QuizSwitcher.astro";
       <dl class="quiz-stats">
         <div>
           <dt>剩餘</dt>
-          <dd id="quiz-remaining">40</dd>
+          <dd id="quiz-remaining">89</dd>
         </div>
         <div>
           <dt>完成比例</dt>

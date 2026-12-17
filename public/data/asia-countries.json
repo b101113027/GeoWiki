@@ -1,0 +1,394 @@
+[
+  {
+    "name": "Japan",
+    "chineseName": "日本",
+    "code": "JP",
+    "capital": "東京（Tokyo）",
+    "aliases": ["Japan", "JP", "日本"],
+    "region": "東亞"
+  },
+  {
+    "name": "South Korea",
+    "chineseName": "韓國",
+    "code": "KR",
+    "capital": "首爾（Seoul）",
+    "aliases": ["South Korea", "Republic of Korea", "KR", "韓國", "南韓"],
+    "region": "東亞"
+  },
+  {
+    "name": "North Korea",
+    "chineseName": "北韓",
+    "code": "KP",
+    "capital": "平壤（Pyongyang）",
+    "aliases": ["North Korea", "KP", "北韓", "朝鮮"],
+    "region": "東亞"
+  },
+  {
+    "name": "China",
+    "chineseName": "中國",
+    "code": "CN",
+    "capital": "北京（Beijing）",
+    "aliases": ["China", "CN", "中國"],
+    "region": "東亞"
+  },
+  {
+    "name": "Taiwan",
+    "chineseName": "臺灣",
+    "code": "TW",
+    "capital": "臺北（Taipei）",
+    "aliases": ["Taiwan", "TW", "臺灣", "台灣"],
+    "region": "東亞"
+  },
+  {
+    "name": "Mongolia",
+    "chineseName": "蒙古",
+    "code": "MN",
+    "capital": "烏蘭巴托（Ulaanbaatar）",
+    "aliases": ["Mongolia", "MN", "蒙古"],
+    "region": "東亞"
+  },
+  {
+    "name": "Myanmar",
+    "chineseName": "緬甸",
+    "code": "MM",
+    "capital": "奈比多（Naypyidaw）",
+    "aliases": ["Myanmar", "Burma", "MM", "緬甸"],
+    "region": "東南亞"
+  },
+  {
+    "name": "Thailand",
+    "chineseName": "泰國",
+    "code": "TH",
+    "capital": "曼谷（Bangkok）",
+    "aliases": ["Thailand", "TH", "泰國"],
+    "region": "東南亞"
+  },
+  {
+    "name": "Laos",
+    "chineseName": "寮國",
+    "code": "LA",
+    "capital": "永珍（Vientiane）",
+    "aliases": ["Laos", "LA", "寮國", "老撾"],
+    "region": "東南亞"
+  },
+  {
+    "name": "Vietnam",
+    "chineseName": "越南",
+    "code": "VN",
+    "capital": "河內（Hanoi）",
+    "aliases": ["Vietnam", "Viet Nam", "VN", "越南"],
+    "region": "東南亞"
+  },
+  {
+    "name": "Cambodia",
+    "chineseName": "柬埔寨",
+    "code": "KH",
+    "capital": "金邊（Phnom Penh）",
+    "aliases": ["Cambodia", "KH", "柬埔寨"],
+    "region": "東南亞"
+  },
+  {
+    "name": "Malaysia",
+    "chineseName": "馬來西亞",
+    "code": "MY",
+    "capital": "吉隆坡（Kuala Lumpur）",
+    "aliases": ["Malaysia", "MY", "馬來西亞"],
+    "region": "東南亞"
+  },
+  {
+    "name": "Singapore",
+    "chineseName": "新加坡",
+    "code": "SG",
+    "capital": "新加坡市（Singapore）",
+    "aliases": ["Singapore", "SG", "新加坡"],
+    "region": "東南亞"
+  },
+  {
+    "name": "Brunei",
+    "chineseName": "汶萊",
+    "code": "BN",
+    "capital": "斯里巴卡旺（Bandar Seri Begawan）",
+    "aliases": ["Brunei", "Brunei Darussalam", "BN", "汶萊"],
+    "region": "東南亞"
+  },
+  {
+    "name": "Indonesia",
+    "chineseName": "印度尼西亞",
+    "code": "ID",
+    "capital": "雅加達（Jakarta）",
+    "aliases": ["Indonesia", "ID", "印尼", "印度尼西亞"],
+    "region": "東南亞"
+  },
+  {
+    "name": "Timor-Leste",
+    "chineseName": "東帝汶",
+    "code": "TL",
+    "capital": "狄力（Dili）",
+    "aliases": ["Timor-Leste", "East Timor", "TL", "東帝汶"],
+    "region": "東南亞"
+  },
+  {
+    "name": "Philippines",
+    "chineseName": "菲律賓",
+    "code": "PH",
+    "capital": "馬尼拉（Manila）",
+    "aliases": ["Philippines", "PH", "菲律賓"],
+    "region": "東南亞"
+  },
+  {
+    "name": "India",
+    "chineseName": "印度",
+    "code": "IN",
+    "capital": "新德里（New Delhi）",
+    "aliases": ["India", "IN", "印度"],
+    "region": "南亞"
+  },
+  {
+    "name": "Pakistan",
+    "chineseName": "巴基斯坦",
+    "code": "PK",
+    "capital": "伊斯蘭瑪巴德（Islamabad）",
+    "aliases": ["Pakistan", "PK", "巴基斯坦"],
+    "region": "南亞"
+  },
+  {
+    "name": "Bangladesh",
+    "chineseName": "孟加拉",
+    "code": "BD",
+    "capital": "達卡（Dhaka）",
+    "aliases": ["Bangladesh", "BD", "孟加拉"],
+    "region": "南亞"
+  },
+  {
+    "name": "Nepal",
+    "chineseName": "尼泊爾",
+    "code": "NP",
+    "capital": "加德滿都（Kathmandu）",
+    "aliases": ["Nepal", "NP", "尼泊爾"],
+    "region": "南亞"
+  },
+  {
+    "name": "Bhutan",
+    "chineseName": "不丹",
+    "code": "BT",
+    "capital": "廷布（Thimphu）",
+    "aliases": ["Bhutan", "BT", "不丹"],
+    "region": "南亞"
+  },
+  {
+    "name": "Sri Lanka",
+    "chineseName": "斯里蘭卡",
+    "code": "LK",
+    "capital": "斯里賈亞瓦德納普拉科特（行政）／可倫坡",
+    "aliases": ["Sri Lanka", "LK", "斯里蘭卡"],
+    "region": "南亞"
+  },
+  {
+    "name": "Maldives",
+    "chineseName": "馬爾地夫",
+    "code": "MV",
+    "capital": "馬列（Malé）",
+    "aliases": ["Maldives", "MV", "馬爾地夫"],
+    "region": "南亞"
+  },
+  {
+    "name": "Afghanistan",
+    "chineseName": "阿富汗",
+    "code": "AF",
+    "capital": "喀布爾（Kabul）",
+    "aliases": ["Afghanistan", "AF", "阿富汗"],
+    "region": "南亞"
+  },
+  {
+    "name": "Kazakhstan",
+    "chineseName": "哈薩克",
+    "code": "KZ",
+    "capital": "阿斯塔納（Astana）",
+    "aliases": ["Kazakhstan", "KZ", "哈薩克"],
+    "region": "中亞"
+  },
+  {
+    "name": "Uzbekistan",
+    "chineseName": "烏茲別克",
+    "code": "UZ",
+    "capital": "塔什干（Tashkent）",
+    "aliases": ["Uzbekistan", "UZ", "烏茲別克"],
+    "region": "中亞"
+  },
+  {
+    "name": "Turkmenistan",
+    "chineseName": "土庫曼",
+    "code": "TM",
+    "capital": "阿什哈巴德（Ashgabat）",
+    "aliases": ["Turkmenistan", "TM", "土庫曼"],
+    "region": "中亞"
+  },
+  {
+    "name": "Kyrgyzstan",
+    "chineseName": "吉爾吉斯",
+    "code": "KG",
+    "capital": "比什凱克（Bishkek）",
+    "aliases": ["Kyrgyzstan", "KG", "吉爾吉斯"],
+    "region": "中亞"
+  },
+  {
+    "name": "Tajikistan",
+    "chineseName": "塔吉克",
+    "code": "TJ",
+    "capital": "杜尚貝（Dushanbe）",
+    "aliases": ["Tajikistan", "TJ", "塔吉克"],
+    "region": "中亞"
+  },
+  {
+    "name": "Turkey",
+    "chineseName": "土耳其",
+    "code": "TR",
+    "capital": "安卡拉（Ankara）",
+    "aliases": ["Turkey", "Türkiye", "TR", "土耳其"],
+    "region": "西亞"
+  },
+  {
+    "name": "Cyprus",
+    "chineseName": "賽普勒斯",
+    "code": "CY",
+    "capital": "尼古西亞（Nicosia）",
+    "aliases": ["Cyprus", "CY", "賽普勒斯"],
+    "region": "西亞"
+  },
+  {
+    "name": "Georgia",
+    "chineseName": "喬治亞",
+    "code": "GE",
+    "capital": "提比里斯（Tbilisi）",
+    "aliases": ["Georgia", "GE", "喬治亞"],
+    "region": "西亞"
+  },
+  {
+    "name": "Armenia",
+    "chineseName": "亞美尼亞",
+    "code": "AM",
+    "capital": "葉里溫（Yerevan）",
+    "aliases": ["Armenia", "AM", "亞美尼亞"],
+    "region": "西亞"
+  },
+  {
+    "name": "Azerbaijan",
+    "chineseName": "亞塞拜然",
+    "code": "AZ",
+    "capital": "巴庫（Baku）",
+    "aliases": ["Azerbaijan", "AZ", "亞塞拜然"],
+    "region": "西亞"
+  },
+  {
+    "name": "Syria",
+    "chineseName": "敘利亞",
+    "code": "SY",
+    "capital": "大馬士革（Damascus）",
+    "aliases": ["Syria", "SY", "敘利亞"],
+    "region": "西亞"
+  },
+  {
+    "name": "Lebanon",
+    "chineseName": "黎巴嫩",
+    "code": "LB",
+    "capital": "貝魯特（Beirut）",
+    "aliases": ["Lebanon", "LB", "黎巴嫩"],
+    "region": "西亞"
+  },
+  {
+    "name": "Israel",
+    "chineseName": "以色列",
+    "code": "IL",
+    "capital": "耶路撒冷（Jerusalem，宣示首都）／特拉維夫",
+    "aliases": ["Israel", "IL", "以色列"],
+    "region": "西亞"
+  },
+  {
+    "name": "Palestine",
+    "chineseName": "巴勒斯坦",
+    "code": "PS",
+    "capital": "拉姆安拉（Ramallah，行政中心）",
+    "aliases": ["Palestine", "PS", "巴勒斯坦"],
+    "region": "西亞"
+  },
+  {
+    "name": "Jordan",
+    "chineseName": "約旦",
+    "code": "JO",
+    "capital": "安曼（Amman）",
+    "aliases": ["Jordan", "JO", "約旦"],
+    "region": "西亞"
+  },
+  {
+    "name": "Iraq",
+    "chineseName": "伊拉克",
+    "code": "IQ",
+    "capital": "巴格達（Baghdad）",
+    "aliases": ["Iraq", "IQ", "伊拉克"],
+    "region": "西亞"
+  },
+  {
+    "name": "Iran",
+    "chineseName": "伊朗",
+    "code": "IR",
+    "capital": "德黑蘭（Tehran）",
+    "aliases": ["Iran", "IR", "伊朗"],
+    "region": "西亞"
+  },
+  {
+    "name": "Kuwait",
+    "chineseName": "科威特",
+    "code": "KW",
+    "capital": "科威特市（Kuwait City）",
+    "aliases": ["Kuwait", "KW", "科威特"],
+    "region": "西亞"
+  },
+  {
+    "name": "Saudi Arabia",
+    "chineseName": "沙烏地阿拉伯",
+    "code": "SA",
+    "capital": "利雅德（Riyadh）",
+    "aliases": ["Saudi Arabia", "SA", "沙烏地阿拉伯"],
+    "region": "西亞"
+  },
+  {
+    "name": "Bahrain",
+    "chineseName": "巴林",
+    "code": "BH",
+    "capital": "麥納瑪（Manama）",
+    "aliases": ["Bahrain", "BH", "巴林"],
+    "region": "西亞"
+  },
+  {
+    "name": "Qatar",
+    "chineseName": "卡達",
+    "code": "QA",
+    "capital": "杜哈（Doha）",
+    "aliases": ["Qatar", "QA", "卡達"],
+    "region": "西亞"
+  },
+  {
+    "name": "United Arab Emirates",
+    "chineseName": "阿拉伯聯合大公國",
+    "code": "AE",
+    "capital": "阿布達比（Abu Dhabi）",
+    "aliases": ["United Arab Emirates", "UAE", "AE", "阿聯", "阿拉伯聯合大公國"],
+    "region": "西亞"
+  },
+  {
+    "name": "Oman",
+    "chineseName": "阿曼",
+    "code": "OM",
+    "capital": "馬斯喀特（Muscat）",
+    "aliases": ["Oman", "OM", "阿曼"],
+    "region": "西亞"
+  },
+  {
+    "name": "Yemen",
+    "chineseName": "葉門",
+    "code": "YE",
+    "capital": "沙那（Sanaa）",
+    "aliases": ["Yemen", "YE", "葉門"],
+    "region": "西亞"
+  }
+]
