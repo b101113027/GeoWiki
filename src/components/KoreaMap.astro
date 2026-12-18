@@ -1,8 +1,10 @@
 ---
 // South Korea Map outlines derived from southkorea/southkorea-maps (KOSTAT 2018 boundaries, Apache-2.0).
 // Contains 17 first-level administrative divisions (1 special city, 6 metropolitan cities, 1 special self-governing city, 6 provinces, 3 special self-governing provinces).
+import ZoomableMapStage from "./ZoomableMapStage.astro";
 ---
 
+<ZoomableMapStage>
 <svg
   class="korea-map"
   viewBox="0 60 680 640"
@@ -165,3 +167,4 @@
     ></path>
   </g>
 </svg>
+</ZoomableMapStage>

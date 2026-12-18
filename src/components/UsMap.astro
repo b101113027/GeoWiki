@@ -2,8 +2,10 @@
 // Map outlines: Blank US Map (states only).svg by Heitordp, CC0.
 // https://commons.wikimedia.org/wiki/File:Blank_US_Map_(states_only).svg
 // Alaska is drawn at a reduced scale and moved closer to the mainland.
+import ZoomableMapStage from "./ZoomableMapStage.astro";
 ---
 
+<ZoomableMapStage>
 <svg
   class="us-map"
   viewBox="0 0 959 593"
@@ -173,3 +175,4 @@
     <path class="map-separator" d="m 215,493 v 55 l 36,45 m -251,-168 h 147 l 68,68 h 85 l 54,54 v 46" />
   </g>
 </svg>
+</ZoomableMapStage>

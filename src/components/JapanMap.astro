@@ -1,8 +1,10 @@
 ---
 // Japan Map outlines adapted from geolonia/japanese-prefectures (MIT License).
 // Contains 47 prefectures (1 To, 1 Do, 2 Fu, 43 Ken) with Okinawa inset in the top-left.
+import ZoomableMapStage from "./ZoomableMapStage.astro";
 ---
 
+<ZoomableMapStage>
 <svg
   class="japan-map"
   viewBox="0 0 1000 1000"
@@ -652,3 +654,4 @@
     </g>
   </g>
 </svg>
+</ZoomableMapStage>

@@ -655,15 +655,19 @@ a:hover {
   stroke-width: 1.1;
 }
 
+.map-zoom-stage svg,
 .continent-map {
   touch-action: none;
   user-select: none;
 }
 
+.map-zoom-stage svg.is-zoomed,
 .continent-map.is-zoomed {
   cursor: grab;
 }
 
+.map-zoom-stage svg.is-panning,
+.map-zoom-stage svg.is-panning *,
 .continent-map.is-panning {
   cursor: grabbing;
 }
@@ -1102,6 +1106,18 @@ a:hover {
   letter-spacing: 0.04em;
   background: var(--color-secondary);
   border-radius: var(--radius-sm);
+}
+
+#quiz-prompt-code:empty {
+  display: none;
+}
+
+.quiz-start-wrap {
+  margin-top: var(--space-md);
+}
+
+.quiz-start-btn {
+  min-width: 9rem;
 }
 
 .quiz-button {

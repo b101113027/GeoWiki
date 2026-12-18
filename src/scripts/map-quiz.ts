@@ -109,10 +109,28 @@ export function startMapQuiz<T extends QuizRegionItem>(
   const byCode = new Map(items.map((item) => [item.code, item]));
   const shapes = map.querySelectorAll<SVGElement>(config.shapeSelector);
   const completed = new Set<string>();
+  const playLabel = play.querySelector<HTMLElement>(".quiz-label");
+
+  let startWrap = play.querySelector<HTMLElement>("#quiz-start-wrap");
+  let startBtn = play.querySelector<HTMLButtonElement>("#quiz-start");
+  if (!startWrap || !startBtn) {
+    startWrap = document.createElement("div");
+    startWrap.id = "quiz-start-wrap";
+    startWrap.className = "quiz-start-wrap";
+    startBtn = document.createElement("button");
+    startBtn.id = "quiz-start";
+    startBtn.type = "button";
+    startBtn.className = "quiz-button quiz-start-btn";
+    startBtn.textContent = "開始測驗";
+    startWrap.append(startBtn);
+    play.insertBefore(startWrap, feedback);
+  }
+
   let current: T | null = null;
+  let isStarted = false;
   let correctCount = 0;
   let wrongCount = 0;
-  let startedAt = Date.now();
+  let startedAt = 0;
   let timer = 0;
 
   const itemForShape = (shape: SVGElement): T | undefined => {
@@ -143,7 +161,7 @@ export function startMapQuiz<T extends QuizRegionItem>(
     correctEl.textContent = String(correctCount);
     wrongEl.textContent = String(wrongCount);
     accuracyEl.textContent = accuracy === null ? "—" : `${accuracy}%`;
-    timeEl.textContent = formatDuration(Date.now() - startedAt);
+    timeEl.textContent = isStarted ? formatDuration(Date.now() - startedAt) : "0:00";
   };
 
   const setFeedback = (message: string, kind: "correct" | "wrong" | "neutral") => {
@@ -193,7 +211,12 @@ export function startMapQuiz<T extends QuizRegionItem>(
   };
 
   const guess = (item: T, shape: SVGElement) => {
-    if (!current) return;
+    if (!isStarted || !current) {
+      if (!isStarted) {
+        setFeedback("尚未開始測驗，請先點擊「開始測驗」按鈕再於地圖上作答。", "neutral");
+      }
+      return;
+    }
 
     if (item.code === current.code) {
       const solved = current;
@@ -223,13 +246,39 @@ export function startMapQuiz<T extends QuizRegionItem>(
     setFeedback(config.missHint, "wrong");
   };
 
+  const prepareLobby = () => {
+    isStarted = false;
+    current = null;
+    completed.clear();
+    correctCount = 0;
+    wrongCount = 0;
+    startedAt = 0;
+    window.clearInterval(timer);
+    timer = 0;
+    play.hidden = false;
+    done.hidden = true;
+    startWrap.hidden = false;
+    restart.hidden = true;
+    if (playLabel) playLabel.textContent = "準備就緒";
+    promptZh.textContent = "尚未開始測驗";
+    promptEn.textContent = "可先瀏覽或縮放地圖，點擊「開始測驗」後計時作答";
+    promptCode.textContent = "";
+    setFeedback("", "neutral");
+    paint();
+    renderStats();
+  };
+
   const begin = () => {
+    isStarted = true;
     completed.clear();
     correctCount = 0;
     wrongCount = 0;
     startedAt = Date.now();
     play.hidden = false;
     done.hidden = true;
+    startWrap.hidden = true;
+    restart.hidden = false;
+    if (playLabel) playLabel.textContent = "目前題目";
     setFeedback("", "neutral");
     paint();
     renderStats();
@@ -238,6 +287,7 @@ export function startMapQuiz<T extends QuizRegionItem>(
     timer = window.setInterval(renderStats, 1000);
   };
 
+  startBtn.addEventListener("click", begin);
   restart.addEventListener("click", begin);
 
   const shapeFromEvent = (event: Event): SVGElement | null => {
@@ -264,5 +314,5 @@ export function startMapQuiz<T extends QuizRegionItem>(
     guess(item, shape);
   });
 
-  begin();
+  prepareLobby();
 }

@@ -1,8 +1,10 @@
 ---
 // Canada Map outlines for 10 provinces and 3 territories (13 divisions total).
 // Prince Edward Island (PE) includes both its true position and an enlarged inset in the bottom-right.
+import ZoomableMapStage from "./ZoomableMapStage.astro";
 ---
 
+<ZoomableMapStage>
 <svg
   class="canada-map"
   viewBox="0 0 720 620"
@@ -163,3 +165,4 @@
     </g>
   </g>
 </svg>
+</ZoomableMapStage>

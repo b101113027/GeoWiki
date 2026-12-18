@@ -1,8 +1,10 @@
 ---
 // Australia Map outlines for 6 states and 2 mainland territories (WA, NT, SA, QLD, NSW, VIC, TAS, ACT).
 // ACT (Australian Capital Territory) includes both its true enclave position inside NSW and an enlarged inset in the bottom-right.
+import ZoomableMapStage from "./ZoomableMapStage.astro";
 ---
 
+<ZoomableMapStage>
 <svg
   class="australia-map"
   viewBox="60 40 940 770"
@@ -119,3 +121,4 @@
     </g>
   </g>
 </svg>
+</ZoomableMapStage>
